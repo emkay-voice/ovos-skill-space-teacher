@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-space-teacher"
-version = "0.1.0a6"
+version = "0.1.0a7"
 description = "Alpha, not reviewed yet. The sky where you are, by voice: what you can see tonight, when the sun sets, the Moon's phase and the next full moon, the planets, shooting stars and eclipses – worked out on the device for your place and time, no network. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}

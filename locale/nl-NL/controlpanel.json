@@ -28,5 +28,9 @@
  "space.not_reviewed": "De teksten zijn nog niet gelezen door een sterrenkundige of een natuurkundeleraar, en 12 van de 14 talen zijn machinaal vertaald. Het is een alfaversie: lees de gids, en laat het ons weten als er iets niet klopt. De Emkay-winkel markeert hem als niet nagekeken.",
  "space.place": "De plek is de locatie van dit apparaat (Locatie in de instellingen). Zonder locatie – of met de standaard van OpenVoiceOS, Lawrence in Kansas, die niemand heeft gekozen – zegt de leraar dat hij niet weet waar je bent, in plaats van te antwoorden voor de verkeerde hemel. Er wordt niets bewaard over waar je woont of kijkt.",
  "space.iss": "Het Internationale Ruimtestation",
- "space.iss.hint": "Zoek de overkomsten van het ruimtestation. Haalt één keer per dag de baan van het station op bij CelesTrak (celestrak.org) – er wordt niets over dit apparaat of de plek verstuurd – en het verzoek staat in het netwerklogboek. Standaard uit."
+ "space.iss.hint": "Zoek de overkomsten van het ruimtestation. Haalt één keer per dag de baan van het station op bij CelesTrak (celestrak.org) – er wordt niets over dit apparaat of de plek verstuurd – en het verzoek staat in het netwerklogboek. Standaard uit.",
+ "space.news": "Lanceringen, landingen en wie er in de ruimte is",
+ "space.news.hint": "Haalt raketlanceringen, landingen, ruimtewandelingen, live-uitzendingen en wie er in de ruimte is op bij Launch Library 2 (thespacedevs.com) en bewaart ze een paar uur – er wordt niets over dit apparaat of de plek verstuurd, en de verzoeken staan in het netwerklogboek. Standaard uit.",
+ "space.probes": "De ruimtesondes daarbuiten",
+ "space.probes.hint": "Haalt één keer per dag op hoe ver Voyager en de andere sondes weg zijn bij Horizons van NASA/JPL (ssd.jpl.nasa.gov) – er wordt niets over dit apparaat of de plek verstuurd, en de verzoeken staan in het netwerklogboek. Standaard uit."
 }

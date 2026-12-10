@@ -4,15 +4,24 @@
 {"utterance": "quando é o próximo eclipse", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "quando é o próximo eclipse do sol", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "quando é o próximo eclipse da lua", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "o que acontece no céu este mês", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "events.intent", "machine_generated": true}
+{"utterance": "o que acontece em breve no céu", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "events.intent", "machine_generated": true}
+{"utterance": "alguma coisa interessante no céu", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "events.intent", "machine_generated": true}
 {"utterance": "o que posso encontrar no céu esta noite", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "vamos lá fora encontrar alguma coisa no céu", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "ajuda-me a encontrar alguma coisa no céu", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "quando posso ver a estação espacial", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
 {"utterance": "quando passa a estação espacial", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
 {"utterance": "consigo ver a estação espacial esta noite", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
+{"utterance": "quando é o próximo lançamento de foguetão", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "launches.intent", "machine_generated": true}
+{"utterance": "o que se passa no espaço", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "launches.intent", "machine_generated": true}
+{"utterance": "fala-me de lançamentos de foguetões", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "launches.intent", "machine_generated": true}
 {"utterance": "ensina-me sobre o espaço", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "ensina-me astronomia", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "começa o professor do espaço", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "o que dá na nasa tv", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "live.intent", "machine_generated": true}
+{"utterance": "há alguma coisa em direto do espaço", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "live.intent", "machine_generated": true}
+{"utterance": "o que transmite a nasa", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "live.intent", "machine_generated": true}
 {"utterance": "mostra-me o mapa do céu", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
 {"utterance": "mostra-me as estrelas", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
 {"utterance": "mostra-me o céu", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
@@ -22,9 +31,15 @@
 {"utterance": "em que fase está a lua", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
 {"utterance": "quando é lua cheia", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
 {"utterance": "quando é a próxima lua cheia", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "quem está no espaço agora", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "people.intent", "machine_generated": true}
+{"utterance": "quem está na estação espacial", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "people.intent", "machine_generated": true}
+{"utterance": "quantas pessoas estão no espaço", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "people.intent", "machine_generated": true}
 {"utterance": "que planetas posso ver esta noite", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
 {"utterance": "que planetas há no céu", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
 {"utterance": "posso ver júpiter esta noite", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "onde está a voyager 1", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "probes.intent", "machine_generated": true}
+{"utterance": "onde estão as sondas espaciais", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "probes.intent", "machine_generated": true}
+{"utterance": "quão longe está a voyager", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "probes.intent", "machine_generated": true}
 {"utterance": "o que vimos com o professor do espaço", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
 {"utterance": "o que aprendi sobre o espaço", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
 {"utterance": "qual é o meu signo", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sign.intent", "machine_generated": true}

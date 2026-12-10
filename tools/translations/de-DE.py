@@ -1199,3 +1199,80 @@ TJ.update({
 F.update({"q_iss.voc": ["raumstation", "die iss", "iss", "internationale raumstation", "wann kann ich die raumstation sehen", "wann fliegt die iss vorbei", "kann ich heute abend die raumstation sehen", "wo ist die raumstation"], "iss.intent": ["wann kann ich die raumstation sehen", "wann fliegt die iss vorbei", "kann ich heute abend die raumstation sehen", "wo ist die raumstation"]})
 PANEL.update({"space.iss": "Die Internationale Raumstation", "space.iss.hint": "Die Überflüge der Raumstation finden. Holt einmal am Tag die Bahn der Station von CelesTrak (celestrak.org) – nichts über dieses Gerät oder den Ort wird gesendet – und die Anfrage steht im Netzwerkprotokoll. Anfangs ausgeschaltet."})
 TJ["iss_one_more"] = "In den nächsten {days} Tagen fliegt sie noch einmal vorbei."
+
+
+# Milestone 6: what's happening in the sky – machine translated from English, not reviewed
+TJ.update({
+ "title_events": "Was am Himmel passiert",
+ "events_intro": "Das passiert in den nächsten {days} Tagen am Himmel.",
+ "events_none": "In den nächsten {days} Tagen passiert am Himmel nichts Besonderes – aber die Planeten und der Mond sind immer einen Blick wert.",
+ "ev_opposition": "{Day} steht {Planet} der Sonne genau gegenüber: Er ist die ganze Nacht zu sehen und so hell wie sonst nicht im Jahr.",
+ "ev_elong_evening": "{Day} steht {Planet} am weitesten von der Sonne entfernt und ist nach Sonnenuntergang tief im Westen gut zu sehen.",
+ "ev_elong_morning": "{Day} steht {Planet} am weitesten von der Sonne entfernt und ist vor Sonnenaufgang tief im Osten gut zu sehen.",
+ "ev_pair": "{Day} stehen {Planet} und {other} dicht beieinander – nur {deg} Grad auseinander.",
+ "ev_moon_near": "{Day} steht der Mond direkt neben {Planet}.",
+ "ev_supermoon": "{Day} ist der Vollmond ein Supermond – näher als sonst, etwa {km} Kilometer entfernt, und etwas größer und heller.",
+ "ev_equinox": "{Day} ist Tagundnachtgleiche: Tag und Nacht sind überall auf der Erde gleich lang.",
+ "ev_solstice_long": "{Day} ist Sonnenwende und hier der längste Tag des Jahres.",
+ "ev_solstice_short": "{Day} ist Sonnenwende und hier der kürzeste Tag des Jahres – danach werden die Tage länger.",
+ "ev_eclipse_moon": "{Day} gibt es eine Mondfinsternis, die man von hier sehen kann – frag mich nach Finsternissen, um mehr zu hören.",
+ "ev_eclipse_sun": "{Day} gibt es eine Sonnenfinsternis, die man von hier sehen kann – schau nie direkt in die Sonne. Frag mich nach Finsternissen, um mehr zu hören.",
+ "ev_shower": "{Day} sind die Sternschnuppen der {shower} am stärksten."
+})
+F.update({"q_events.voc": ["was passiert diesen monat am himmel", "was passiert bald am himmel", "was ist demnächst am himmel los", "etwas spannendes am himmel", "himmelsereignisse"], "events.intent": ["was passiert diesen monat am himmel", "was passiert bald am himmel", "was ist demnächst am himmel los", "etwas spannendes am himmel"]})
+
+
+# Milestone 6: launches, people in space, live and the probes – machine translated from English, not reviewed
+TJ.update({
+ "title_launches": "Starts und Landungen",
+ "title_people": "Wer ist im Weltraum",
+ "title_live": "Live aus dem Weltraum",
+ "title_probes": "Die Sonden da draußen",
+ "news_off": "Ich kann dir von Starts, Landungen und den Menschen im Weltraum erzählen, aber dafür muss ich es aus dem Internet holen, und das ist ausgeschaltet. Ein Erwachsener kann es im Kontrollzentrum beim Weltraumlehrer einschalten.",
+ "news_no_net": "Ich konnte gerade keine Neuigkeiten aus dem Weltraum holen – vielleicht gibt es kein Internet. Versuch es später noch einmal.",
+ "news_source": "Aus Launch Library 2 von The Space Devs.",
+ "launch_exact": "{Day} um {time} startet eine {rocket} von {where} mit {mission}.",
+ "launch_day": "{Day} soll eine {rocket} von {where} mit {mission} starten – die Uhrzeit steht noch nicht fest.",
+ "launch_crewed": "Es sind Menschen an Bord!",
+ "happening": "{Day}: {name}.",
+ "people_count": "Gerade sind {n} Menschen im Weltraum.",
+ "people_iss": "Auf der Internationalen Raumstation: {names}.",
+ "people_tiangong": "Auf der chinesischen Raumstation Tiangong: {names}.",
+ "live_now": "Gerade live: {name}.",
+ "live_next": "Das Nächste, was live übertragen wird, ist {Day} um {time}: {name}.",
+ "live_none": "Ich weiß von nichts, was in den nächsten Tagen live aus dem Weltraum übertragen wird.",
+ "live_where": "Die Übertragungen kannst du im Internet sehen, zum Beispiel auf NASA+ oder den YouTube-Kanälen der Raumfahrtagenturen.",
+ "probes_off": "Ich kann dir sagen, wie weit Voyager und die anderen Sonden weg sind, aber dafür muss ich es einmal am Tag bei der NASA holen, und das ist ausgeschaltet. Ein Erwachsener kann es im Kontrollzentrum einschalten. Den Mars kann ich selbst ausrechnen:",
+ "probes_no_net": "Ich konnte gerade nicht holen, wo die Sonden sind – vielleicht gibt es kein Internet. Versuch es später noch einmal.",
+ "probes_source": "Die Entfernungen rechnet Horizons von NASA/JPL aus.",
+ "probes_more": "Es sind noch mehr da draußen – frag mich nach Juice, Psyche, der Parker Solar Probe oder dem James-Webb-Teleskop.",
+ "probe_where": "{probe} ist {dist} von der Erde entfernt – die Funksignale brauchen {light} bis zu uns.",
+ "probe_mars": "Der Mars ist gerade {dist} von der Erde entfernt. Dort fahren die Roboter Perseverance und Curiosity herum, und ihre Funksignale brauchen {light} bis zu uns.",
+ "probe_voyager_1_what": "Voyager 1 wurde 1977 gestartet. Sie ist das Entfernteste, was Menschen je gebaut haben, und hat die Blase der Sonne verlassen.",
+ "probe_voyager_2_what": "Voyager 2 wurde auch 1977 gestartet. Sie ist die einzige Sonde, die Uranus und Neptun besucht hat.",
+ "probe_new_horizons_what": "New Horizons ist 2015 an Pluto vorbeigeflogen und hat die ersten Nahaufnahmen von ihm gemacht.",
+ "probe_europa_clipper_what": "Europa Clipper wurde 2024 gestartet. Sie ist unterwegs zum Jupitermond Europa, der unter seinem Eis einen Ozean hat.",
+ "probe_juice_what": "Juice ist Europas Sonde zu den Eismonden des Jupiter. Sie wurde 2023 gestartet.",
+ "probe_psyche_what": "Psyche ist unterwegs zu einem Asteroiden, der vielleicht aus Metall ist. Sie wurde 2023 gestartet.",
+ "probe_parker_what": "Die Parker Solar Probe fliegt näher an die Sonne als alles vor ihr – und schneller als alles, was Menschen gebaut haben.",
+ "probe_jwst_what": "Das James-Webb-Weltraumteleskop schaut auf die ersten Galaxien und auf Planeten um andere Sterne. Es wurde 2021 gestartet.",
+ "probe_name_voyager_1": "Voyager 1",
+ "probe_name_voyager_2": "Voyager 2",
+ "probe_name_new_horizons": "New Horizons",
+ "probe_name_europa_clipper": "Europa Clipper",
+ "probe_name_juice": "Juice",
+ "probe_name_psyche": "Psyche",
+ "probe_name_parker": "Die Parker Solar Probe",
+ "probe_name_jwst": "Das James-Webb-Teleskop",
+ "dist_billion": "{n} Milliarden Kilometer",
+ "dist_million": "{n} Millionen Kilometer",
+ "decimal_sep": ",",
+ "dur_seconds": "{n} Sekunden"
+})
+F.update({"q_launches.voc": ["raketenstart", "raketenstarts", "nächster start", "landungen", "weltraumspaziergang", "neues aus dem weltraum"], "q_people.voc": ["wer ist im weltraum", "wer ist auf der raumstation", "wie viele menschen sind im weltraum"], "q_live.voc": ["nasa tv", "nasa live", "live aus dem weltraum"], "q_probes.voc": ["raumsonden", "sonden", "voyager", "new horizons", "europa clipper", "parker solar probe", "james webb", "wie weit ist der mars", "perseverance", "curiosity", "marsrover"], "probe_voyager_1.voc": ["voyager 1", "voyager eins"], "probe_voyager_2.voc": ["voyager 2", "voyager zwei"], "probe_new_horizons.voc": ["new horizons"], "probe_europa_clipper.voc": ["europa clipper"], "probe_juice.voc": ["juice"], "probe_psyche.voc": ["psyche"], "probe_parker.voc": ["parker"], "probe_jwst.voc": ["james webb", "webb teleskop", "jwst"], "probe_mars.voc": ["perseverance", "curiosity", "marsrover", "wie weit ist der mars", "wie weit weg ist der mars"], "launches.intent": ["wann ist der nächste raketenstart", "was passiert im weltraum", "erzähl mir von raketenstarts", "gibt es weltraumspaziergänge"], "people.intent": ["wer ist gerade im weltraum", "wer ist auf der raumstation", "wie viele menschen sind im weltraum"], "live.intent": ["was läuft auf nasa tv", "wird gerade etwas live aus dem weltraum übertragen", "was überträgt die nasa"], "probes.intent": ["wo ist voyager 1", "wo sind die raumsonden", "wie weit weg ist voyager", "wie weit ist der mars"]})
+PANEL.update({"space.news": "Starts, Landungen und wer im Weltraum ist", "space.news.hint": "Holt Raketenstarts, Landungen, Weltraumspaziergänge, Live-Übertragungen und wer im Weltraum ist von Launch Library 2 (thespacedevs.com) und behält sie ein paar Stunden – nichts über dieses Gerät oder den Ort wird gesendet, und die Anfragen stehen im Netzwerkprotokoll. Anfangs ausgeschaltet.", "space.probes": "Die Sonden da draußen", "space.probes.hint": "Holt einmal am Tag, wie weit Voyager und die anderen Sonden weg sind, von Horizons von NASA/JPL (ssd.jpl.nasa.gov) – nichts über dieses Gerät oder den Ort wird gesendet, und die Anfragen stehen im Netzwerkprotokoll. Anfangs ausgeschaltet."})
+
+# every sentence of the intent files is also heard as the question itself
+for _v, _i in (("q_launches.voc", "launches.intent"), ("q_people.voc", "people.intent"),
+               ("q_live.voc", "live.intent"), ("q_probes.voc", "probes.intent")):
+    F[_v] = F[_v] + [x for x in F[_i] if x not in F[_v]]

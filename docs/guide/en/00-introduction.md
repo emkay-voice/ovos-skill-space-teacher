@@ -96,6 +96,29 @@ panel. Then the station's orbit is fetched from CelesTrak at most once a day;
 nothing about the device or the place is sent, and the request shows in the
 network log.
 
+## What's happening in the sky – and news from space
+
+"What's happening in the sky?" tells you about the next 31 days: a planet
+opposite the Sun, Mercury or Venus farthest from the Sun, planets close
+together, the Moon next to a planet, supermoons, equinoxes and solstices,
+eclipses you can see from here, and shooting stars. It is worked out on the
+device, with no network. So is "how far is it to Mars?".
+
+Two more things need the network, and each is off until a grown-up turns it
+on in the control panel:
+
+- **Launches, landings and who is in space** – rocket launches, spacewalks,
+  dockings and landings, who is on the ISS and on Tiangong, and what's streamed
+  live. From Launch Library 2 by The Space Devs, kept for 3 to 12 hours.
+- **The probes out there** – how far Voyager 1 and 2, New Horizons, Europa
+  Clipper, Juice, Psyche, the Parker Solar Probe and the James Webb telescope
+  are, and how long their radio signals take. From NASA/JPL's Horizons,
+  fetched at most once a day.
+
+Only facts, times, names and numbers are used – no texts or pictures from
+these services. Nothing about the device or the place is sent, and the
+requests show in the network log.
+
 ## What it isn't
 
 It can't see the weather. It always says the answer holds if the sky is

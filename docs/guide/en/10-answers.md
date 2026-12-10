@@ -100,6 +100,20 @@ This is what the teacher answers – worked out by the teacher itself for fixed 
 > Ophiuchus isn't even one of the twelve signs, although the Sun passes through it every year at the end of November and in December.  
 > Horoscopes are built on the star signs. It's an old tradition that many people know and enjoy, but it isn't science: the stars don't decide who you are or what will happen to you.  
 
+**Question: "What's happening in the sky?"**
+
+> This is what's happening in the sky in the next 31 days.  
+> Monday, December 14, the Geminids shooting stars are at their best.  
+> Monday, December 21 is the solstice and the shortest day of the year here – from then on the days get longer.  
+> Thursday, December 24, the full moon is a supermoon – closer than usual, about 357 000 kilometres away, and a little bigger and brighter.  
+> Sunday, December 27, the Moon is right next to Jupiter.  
+> Sunday, January 3, 2027, Venus is as far from the Sun as it gets, so it's easy to see low in the east before sunrise.  
+
+**Question: "Where is voyager 1?"**
+
+> I can tell you how far away Voyager and the other probes are, but I need to fetch that from NASA once a day, and that is turned off. A grown-up can turn it on in the control panel. Mars I can work out myself:  
+> Mars is 163 million kilometres from Earth right now. The robots Perseverance and Curiosity drive around there, and their radio signals take 9 minutes to reach us.  
+
 ## Kvistgård, Monday, June 21, 2027 · 11:00 PM
 
 **Question: "Show the night sky?"**

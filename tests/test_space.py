@@ -136,6 +136,9 @@ QUESTIONS = {
               "hvornår er der solformørkelse": "q_eclipse_sun", "hvornår er den næste måneformørkelse": "q_eclipse_moon",
               "vis mig stjernekortet": "q_map", "hvilke stjernebilleder kan jeg se": "q_map",
               "hvad er mit stjernetegn": "q_sun_sign", "hvor står solen blandt stjernerne": "q_sun_sign",
+              "hvad sker der på himlen den næste tid": "q_events", "hvem er i rummet lige nu": "q_people",
+              "hvornår er den næste raketopsendelse": "q_launches", "hvad sender nasa tv": "q_live",
+              "hvor er voyager 1": "q_probes", "hvor langt er der til mars": "q_probes",
               "hvordan bliver vejret i morgen": None, "hvad er klokken": None},
     "en-US": {"what can I see in the sky tonight": "q_tonight", "when does the sun set": "q_sunset",
               "when is sunrise tomorrow": "q_sunrise", "what phase is the moon in": "q_moon_phase",
@@ -143,6 +146,8 @@ QUESTIONS = {
               "can I see Saturn tonight": "planet:saturn", "when are there shooting stars": "q_meteors",
               "when is the next solar eclipse": "q_eclipse_sun", "when is the next lunar eclipse": "q_eclipse_moon",
               "what is my star sign": "q_sun_sign", "when can I see the space station": "q_iss",
+              "who is in space right now": "q_people", "when is the next rocket launch": "q_launches",
+              "what's on nasa tv": "q_live", "where is voyager 1": "q_probes",
               "what's the weather like tomorrow": None, "what time is it": None},
 }
 
@@ -539,3 +544,147 @@ def test_the_station_is_in_the_earths_shadow_on_the_night_side():
     n = (s.x ** 2 + s.y ** 2 + s.z ** 2) ** 0.5
     toward = [6800 * c / n for c in (s.x, s.y, s.z)]
     assert iss._sunlit(toward, when) and not iss._sunlit([-c for c in toward], when)
+
+
+# ---- what's happening (milestone 6): the sky offline, the news only when turned on ----------
+
+def test_whats_happening_in_the_sky_is_worked_out_offline(skill):
+    skill.clock = dt.datetime(2027, 2, 5, 20, tzinfo=CPH)
+    a = skill.sky_answer("", "q_events")
+    assert "står Jupiter lige over for Solen" in a.said
+
+
+def test_the_oppositions_in_february_2027():
+    from ovos_skill_space_teacher import events
+    place = sky.Place(56.0015, 12.4986, CPH, "Kvistgård")
+    found = {(e.kind, e.data.get("planet")): e.when.date()
+             for e in events.coming(place, dt.datetime(2027, 1, 30, tzinfo=CPH), 31)}
+    assert found[("opposition", "jupiter")] == dt.date(2027, 2, 11)
+    assert found[("opposition", "mars")] == dt.date(2027, 2, 19)
+
+
+NOW = dt.datetime(2026, 12, 10, 20, 45, tzinfo=CPH)
+LL2_LAUNCHES = {"results": [
+    {"net": "2026-12-12T14:30:00Z", "net_precision": {"abbrev": "MIN"}, "name": "Falcon 9 Block 5 | Crew-13",
+     "rocket": {"configuration": {"name": "Falcon 9"}}, "mission": {"name": "Crew-13", "type": "Human Exploration"},
+     "pad": {"location": {"name": "Kennedy Space Center, FL, USA"}}, "webcast_live": False},
+    {"net": "2026-12-15T00:00:00Z", "net_precision": {"abbrev": "DAY"}, "name": "Ariane 6 | Galileo",
+     "rocket": {"configuration": {"name": "Ariane 6"}}, "mission": {"name": "Galileo L14", "type": "Navigation"},
+     "pad": {"location": {"name": "Guiana Space Centre, French Guiana"}}, "webcast_live": False}]}
+LL2_EVENTS = {"results": [{"date": "2026-12-11T12:00:00Z", "date_precision": {"abbrev": "HR"},
+                           "name": "Rumvandring fra ISS", "type": {"name": "Spacewalk"}, "vid_urls": [{"url": "x"}]}]}
+LL2_PEOPLE = {"results": [{"name": "Andreas Mogensen", "agency": {"abbrev": "ESA"}, "type": {"name": "Government"}},
+                          {"name": "Ye Guangfu", "agency": {"abbrev": "CMSA"}, "type": {"name": "Government"}},
+                          {"name": "Fedor", "agency": {"abbrev": "RFSA"}, "type": {"name": "Non-Human"}}]}
+
+
+def _ll2(url):
+    import json
+    if "/launches/" in url:
+        return json.dumps(LL2_LAUNCHES)
+    if "/events/" in url:
+        return json.dumps(LL2_EVENTS)
+    if "/astronauts/" in url:
+        return json.dumps(LL2_PEOPLE)
+    raise AssertionError(url)
+
+
+def _horizons(url):
+    import json
+    km = {"'-31'": 25.9e9, "'-32'": 21.6e9, "'-98'": 9.3e9, "'-159'": 600e6}
+    for hid, d in km.items():
+        if hid in url:
+            au = d / 149_597_870.7
+            return json.dumps({"result": f"header\n$$SOE\n 2026-Dec-10 00:00  {au:.9f}  1.2345678\n$$EOE\n"})
+    raise OSError("not this one")
+
+
+@pytest.mark.parametrize("kind", ["q_launches", "q_people", "q_live"])
+def test_the_news_is_off_and_fetches_nothing(skill, kind, monkeypatch):
+    from ovos_skill_space_teacher import spacenews
+    monkeypatch.setattr(spacenews, "_get_json", lambda *a, **k: _no_network("anything"))
+    a = skill.sky_answer("", kind)
+    assert "slået fra" in a.said and "kontrolpanelet" in a.said
+
+
+def test_launches_and_happenings(skill, tmp_path):
+    skill.settings["space_news"] = True
+    skill.iss_dir = lambda: str(tmp_path)
+    skill.news_get = _ll2
+    said = skill.sky_answer("hvornår er den næste raketopsendelse").said
+    assert "Falcon 9" in said and "Kennedy Space Center" in said and "mennesker om bord" in said
+    assert "Ariane 6" in said and "tidspunktet er ikke fastlagt" in said
+    assert "Rumvandring fra ISS" in said and "Launch Library 2" in said
+
+
+def test_who_is_in_space(skill, tmp_path):
+    skill.settings["space_news"] = True
+    skill.iss_dir = lambda: str(tmp_path)
+    skill.news_get = _ll2
+    said = skill.sky_answer("hvem er i rummet lige nu").said
+    assert "2 mennesker" in said and "Andreas Mogensen" in said and "Tiangong" in said and "Fedor" not in said
+
+
+def test_whats_live(skill, tmp_path):
+    skill.settings["space_news"] = True
+    skill.iss_dir = lambda: str(tmp_path)
+    skill.news_get = _ll2
+    said = skill.sky_answer("hvad sender nasa tv").said
+    assert "Rumvandring fra ISS" in said and "NASA+" in said
+
+
+def test_the_news_is_kept_for_hours(tmp_path):
+    from ovos_skill_space_teacher import spacenews
+    calls = []
+    get = lambda url: (calls.append(url), _ll2(url))[1]      # noqa: E731
+    assert spacenews.launches(str(tmp_path), NOW, get) and spacenews.launches(str(tmp_path), NOW, get)
+    assert len(calls) == 1 and calls[0].startswith("https://ll.thespacedevs.com/")
+
+
+def test_the_news_without_network(skill, tmp_path):
+    skill.settings["space_news"] = True
+    skill.iss_dir = lambda: str(tmp_path)
+    skill.news_get = lambda url: (_ for _ in ()).throw(OSError("no network"))
+    assert "kunne ikke hente" in skill.sky_answer("", "q_launches").said
+
+
+def test_mars_is_worked_out_without_the_network(skill, monkeypatch):
+    from ovos_skill_space_teacher import spacenews
+    monkeypatch.setattr(spacenews, "_get_json", lambda *a, **k: _no_network("anything"))
+    said = skill.sky_answer("hvor langt er der til mars").said
+    assert "Mars er" in said and "millioner kilometer" in said and "Perseverance" in said
+
+
+def test_the_probes_off_still_tells_about_mars(skill, monkeypatch):
+    from ovos_skill_space_teacher import spacenews
+    monkeypatch.setattr(spacenews, "_get_json", lambda *a, **k: _no_network("anything"))
+    said = skill.sky_answer("hvor er rumsonderne").said
+    assert "slået fra" in said and "Mars er" in said
+
+
+def test_voyager_when_the_probes_are_on(skill, tmp_path):
+    skill.settings["probes"] = True
+    skill.iss_dir = lambda: str(tmp_path)
+    skill.probes_get = _horizons
+    said = skill.sky_answer("hvor er voyager 1").said
+    assert "26 milliarder kilometer" in said and "1977" in said and "timer" in said
+    assert "Voyager 2" not in said and "NASA/JPL" in said
+
+
+def test_the_light_time_to_voyager():
+    from ovos_skill_space_teacher import spacenews
+    assert 23.5 < spacenews.light_time(25.9e9).total_seconds() / 3600 < 24.5
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_the_news_and_probes_in_every_language(skill, lang, tmp_path):
+    skill.state["lang"] = lang
+    skill.iss_dir = lambda: str(tmp_path)
+    skill.news_get, skill.probes_get = _ll2, _horizons
+    for on in (False, True):
+        skill.settings["space_news"] = skill.settings["probes"] = on
+        for kind in ("q_events", "q_launches", "q_people", "q_live", "q_probes"):
+            a = skill.sky_answer("", kind)
+            assert a.lines, (lang, kind)
+            for said, written in a.lines:
+                assert said.strip() and written.strip() and "{" not in said and "}" not in written, (lang, kind, said)

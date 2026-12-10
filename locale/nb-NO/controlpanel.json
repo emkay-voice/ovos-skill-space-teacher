@@ -28,5 +28,9 @@
  "space.not_reviewed": "Tekstene er ennå ikke lest gjennom av en astronom eller en naturfaglærer, og 12 av de 14 språkene er maskinoversatt. Det er en alfaversjon: les veiledningen, og si fra hvis noe er feil. Emkay-butikken markerer den som ikke gjennomgått.",
  "space.place": "Stedet er enhetens plassering (Plassering i innstillingene). Uten en plassering – eller med OpenVoiceOS' standard, Lawrence i Kansas, som ingen har valgt – sier læreren at den ikke vet hvor du er, i stedet for å svare for feil himmel. Ingenting om hvor du bor eller ser, blir lagret.",
  "space.iss": "Den internasjonale romstasjonen",
- "space.iss.hint": "Finn romstasjonens passeringer. Henter stasjonens bane fra CelesTrak (celestrak.org) én gang om dagen – ingenting om enheten eller stedet sendes – og hentingen vises i nettverksloggen. Av fra start."
+ "space.iss.hint": "Finn romstasjonens passeringer. Henter stasjonens bane fra CelesTrak (celestrak.org) én gang om dagen – ingenting om enheten eller stedet sendes – og hentingen vises i nettverksloggen. Av fra start.",
+ "space.news": "Oppskytinger, landinger og hvem som er i verdensrommet",
+ "space.news.hint": "Henter rakettoppskytinger, landinger, romvandringer, direktesendinger og hvem som er i verdensrommet fra Launch Library 2 (thespacedevs.com) og tar vare på dem i noen timer – ingenting om enheten eller stedet sendes, og hentingene vises i nettverksloggen. Av fra start.",
+ "space.probes": "Sondene der ute",
+ "space.probes.hint": "Henter hvor langt unna Voyager og de andre sondene er fra NASA/JPLs Horizons (ssd.jpl.nasa.gov) én gang om dagen – ingenting om enheten eller stedet sendes, og hentingene vises i nettverksloggen. Av fra start."
 }

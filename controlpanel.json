@@ -176,6 +176,20 @@
      "hint": "space.iss.hint",
      "type": "checkbox",
      "default": false
+    },
+    {
+     "name": "space_news",
+     "label": "space.news",
+     "hint": "space.news.hint",
+     "type": "checkbox",
+     "default": false
+    },
+    {
+     "name": "probes",
+     "label": "space.probes",
+     "hint": "space.probes.hint",
+     "type": "checkbox",
+     "default": false
     }
    ]
   }

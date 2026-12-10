@@ -90,10 +90,34 @@ hvor man skal kigge, spørger "fandt du den?" og giver et tip, hvis ikke.
 
 "Hvornår kan jeg se rumstationen?" siger, hvornår den næste gang flyver over,
 så du kan se den – højt nok, oplyst af Solen, mens din himmel er mørk – hvor
-den dukker op og forsvinder, og hvor højt den kommer. Det er den eneste del,
-der skal bruge netværk, så den er slået fra, til en voksen slår den til i
+den dukker op og forsvinder, og hvor højt den kommer. Den skal bruge
+netværk, så den er slået fra, til en voksen slår den til i
 kontrolpanelet. Så hentes stationens bane fra CelesTrak højst én gang om
 dagen; der sendes intet om enheden eller stedet, og hentningen kan ses i
+netværksloggen.
+
+## Det sker på himlen – og nyt fra rummet
+
+"Hvad sker der på himlen?" fortæller om de næste 31 dage: når en planet står
+lige over for Solen, når Merkur eller Venus står længst fra Solen, planeter
+tæt sammen, Månen ved siden af en planet, supermåner, jævndøgn og solhverv,
+formørkelser, der kan ses herfra, og stjerneskud. Det regnes ud på enheden,
+uden netværk. Det gør "hvor langt er der til Mars?" også.
+
+To ting mere skal bruge netværk, og hver af dem er slået fra, til en voksen
+slår den til i kontrolpanelet:
+
+- **Opsendelser, landinger og hvem der er i rummet** – raketopsendelser,
+  rumvandringer, dockinger og landinger, hvem der er på ISS og Tiangong, og
+  hvad der sendes live. Fra Launch Library 2 af The Space Devs, gemt i 3 til
+  12 timer.
+- **Sonderne derude** – hvor langt væk Voyager 1 og 2, New Horizons, Europa
+  Clipper, Juice, Psyche, Parker Solar Probe og James Webb-teleskopet er, og
+  hvor længe deres radiosignaler er om at nå hertil. Fra NASA/JPL's Horizons,
+  hentet højst én gang om dagen.
+
+Der bruges kun fakta, tider, navne og tal – ingen tekster eller billeder fra
+tjenesterne. Der sendes intet om enheden eller stedet, og hentningerne ses i
 netværksloggen.
 
 ## Hvad den ikke er

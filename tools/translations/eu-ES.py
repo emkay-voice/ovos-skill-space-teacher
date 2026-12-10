@@ -1184,3 +1184,80 @@ TJ.update({
 F.update({"q_iss.voc": ["espazio-estazioa", "espazio estazioa", "iss", "noiz ikus dezaket espazio-estazioa", "noiz pasatzen da espazio-estazioa", "ikus dezaket espazio-estazioa gaur gauean", "non dago espazio-estazioa"], "iss.intent": ["noiz ikus dezaket espazio-estazioa", "noiz pasatzen da espazio-estazioa", "ikus dezaket espazio-estazioa gaur gauean", "non dago espazio-estazioa"]})
 PANEL.update({"space.iss": "Nazioarteko Espazio Estazioa", "space.iss.hint": "Aurkitu espazio-estazioaren igarotzeak. Estazioaren orbita CelesTrak-etik (celestrak.org) jaisten du egunean behin – ez da ezer bidaltzen gailu honi edo lekuari buruz – eta eskaera sare-erregistroan agertzen da. Hasieran desaktibatuta."})
 TJ["iss_one_more"] = "Beste behin pasatzen da hurrengo {days} egunetan."
+
+
+# Milestone 6: what's happening in the sky – machine translated from English, not reviewed
+TJ.update({
+ "title_events": "Zeruan gertatzen dena",
+ "events_intro": "Hau gertatzen da zeruan hurrengo {days} egunetan.",
+ "events_none": "Hurrengo {days} egunetan ez da ezer berezirik gertatzen zeruan – baina planetek eta ilargiak beti merezi dute begirada bat.",
+ "ev_opposition": "{Day}, {Planet} eguzkiaren parez pare dago: gau osoan ikusten da eta urteko distiratsuena da.",
+ "ev_elong_evening": "{Day}, {Planet} eguzkitik ahalik eta urrunen dago: erraz ikusten da behean, mendebaldean, eguzkia sartu ondoren.",
+ "ev_elong_morning": "{Day}, {Planet} eguzkitik ahalik eta urrunen dago: erraz ikusten da behean, ekialdean, eguzkia atera aurretik.",
+ "ev_pair": "{Day}, {Planet} eta {other} oso elkarren ondoan daude zeruan – {deg} gradura bakarrik.",
+ "ev_moon_near": "{Day}, ilargia {Planet} planetaren ondo-ondoan dago.",
+ "ev_supermoon": "{Day}, ilbetea superilargia da – ohi baino hurbilago, {km} kilometro ingurura, eta pixka bat handiagoa eta distiratsuagoa.",
+ "ev_equinox": "{Day} ekinokzioa da: eguna eta gaua berdin luzeak dira Lur osoan.",
+ "ev_solstice_long": "{Day} solstizioa da eta hemen urteko egunik luzeena.",
+ "ev_solstice_short": "{Day} solstizioa da eta hemen urteko egunik laburrena – handik aurrera egunak luzatzen dira.",
+ "ev_eclipse_moon": "{Day} hemendik ikus daitekeen ilargi-eklipse bat dago – galdetu eklipseei buruz gehiago jakiteko.",
+ "ev_eclipse_sun": "{Day} hemendik ikus daitekeen eguzki-eklipse bat dago – ez begiratu inoiz zuzenean eguzkira. Galdetu eklipseei buruz gehiago jakiteko.",
+ "ev_shower": "{Day}, {shower} izar iheskorrak gorenean daude."
+})
+F.update({"q_events.voc": ["zer gertatzen da zeruan hilabete honetan", "zer gertatuko da laster zeruan", "zerbait interesgarria zeruan", "zeruko gertaerak"], "events.intent": ["zer gertatzen da zeruan hilabete honetan", "zer gertatuko da laster zeruan", "zerbait interesgarria zeruan", "zeruko gertaerak"]})
+
+
+# Milestone 6: launches, people in space, live and the probes – machine translated from English, not reviewed
+TJ.update({
+ "title_launches": "Jaurtiketak eta lurreratzeak",
+ "title_people": "Nor dago espazioan",
+ "title_live": "Zuzenean espaziotik",
+ "title_probes": "Kanpoko zundak",
+ "news_off": "Jaurtiketei, lurreratzeei eta espazioan nor dagoen buruz kontatu diezazuket, baina internetetik ekarri behar dut, eta hori itzalita dago. Heldu batek piztu dezake kontrol-panelean, Espazioko irakaslean.",
+ "news_no_net": "Ezin izan dut espazioko berririk ekarri oraintxe – agian ez dago internetik. Saiatu berriro geroago.",
+ "news_source": "The Space Devs-en Launch Library 2tik.",
+ "launch_exact": "{Day}, {time}etan, {rocket} bat aireratuko da {where}tik, {mission} daramala.",
+ "launch_day": "{Day}, {rocket} bat aireratu behar da {where}tik, {mission} daramala – ordua ez dago finkatuta oraindik.",
+ "launch_crewed": "Pertsonak daude barruan!",
+ "happening": "{Day}: {name}.",
+ "people_count": "Oraintxe {n} pertsona daude espazioan.",
+ "people_iss": "Nazioarteko Espazio Estazioan: {names}.",
+ "people_tiangong": "Txinako Tiangong espazio estazioan: {names}.",
+ "live_now": "Zuzenean orain: {name}.",
+ "live_next": "Zuzenean emango den hurrengoa {Day} da, {time}etan: {name}.",
+ "live_none": "Ez dakit hurrengo egunetan espaziotik zuzenean ezer emango denik.",
+ "live_where": "Emanaldiak internetez ikus ditzakezu, adibidez NASA+en edo espazio agentzien YouTube kanaletan.",
+ "probes_off": "Voyager eta beste zundak zein urrun dauden esan diezazuket, baina egunean behin NASAri eskatu behar diot, eta hori itzalita dago. Heldu batek piztu dezake kontrol-panelean. Marte neuk kalkula dezaket:",
+ "probes_no_net": "Ezin izan dut jakin zundak non dauden oraintxe – agian ez dago internetik. Saiatu berriro geroago.",
+ "probes_source": "Distantziak NASA/JPLren Horizonsek kalkulatzen ditu.",
+ "probes_more": "Gehiago daude – galdetu Juice, Psyche, Parker eguzki-zunda edo James Webb teleskopioari buruz.",
+ "probe_where": "{probe} Lurretik {dist}ra dago – bere irrati-seinaleek {light} behar dute gugana iristeko.",
+ "probe_mars": "Marte Lurretik {dist}ra dago orain. Han dabiltza Perseverance eta Curiosity robotak, eta haien irrati-seinaleek {light} behar dute gugana iristeko.",
+ "probe_voyager_1_what": "Voyager 1 1977an jaurti zuten. Gizakiak inoiz egin duen gauzarik urrunena da, eta Eguzkiaren burbuilatik irten da.",
+ "probe_voyager_2_what": "Voyager 2 ere 1977an jaurti zuten. Urano eta Neptuno bisitatu dituen zunda bakarra da.",
+ "probe_new_horizons_what": "New Horizons Plutonen ondotik pasatu zen 2015ean eta haren lehen argazkiak gertutik atera zituen.",
+ "probe_europa_clipper_what": "Europa Clipper 2024an jaurti zuten. Jupiterren Europa ilargirantz doa, izotzaren azpian ozeano bat duena.",
+ "probe_juice_what": "Juice Europaren zunda da Jupiterren ilargi izoztuetara. 2023an jaurti zuten.",
+ "probe_psyche_what": "Psyche metalezkoa izan daitekeen asteroide batera doa. 2023an jaurti zuten.",
+ "probe_parker_what": "Parker eguzki-zunda Eguzkitik inoiz ezer baino gertuago pasatzen da – eta gizakiak egindako edozer baino azkarrago.",
+ "probe_jwst_what": "James Webb espazio-teleskopioak lehen galaxiak eta beste izar batzuen inguruko planetak begiratzen ditu. 2021ean jaurti zuten.",
+ "probe_name_voyager_1": "Voyager 1",
+ "probe_name_voyager_2": "Voyager 2",
+ "probe_name_new_horizons": "New Horizons",
+ "probe_name_europa_clipper": "Europa Clipper",
+ "probe_name_juice": "Juice",
+ "probe_name_psyche": "Psyche",
+ "probe_name_parker": "Parker eguzki-zunda",
+ "probe_name_jwst": "James Webb teleskopioa",
+ "dist_billion": "{n} mila milioi kilometro",
+ "dist_million": "{n} milioi kilometro",
+ "decimal_sep": ",",
+ "dur_seconds": "{n} segundo"
+})
+F.update({"q_launches.voc": ["suziri jaurtiketa", "jaurtiketak", "hurrengo jaurtiketa", "lurreratzeak", "espazio ibilaldia", "espazioko berriak"], "q_people.voc": ["nor dago espazioan", "nor dago espazio estazioan", "zenbat pertsona daude espazioan"], "q_live.voc": ["nasa tv", "nasa zuzenean", "zuzenean espaziotik"], "q_probes.voc": ["espazio zundak", "zundak", "voyager", "new horizons", "europa clipper", "parker eguzki zunda", "james webb", "zein urrun dago marte", "perseverance", "curiosity", "marteko robota"], "probe_voyager_1.voc": ["voyager 1", "voyager bat"], "probe_voyager_2.voc": ["voyager 2", "voyager bi"], "probe_new_horizons.voc": ["new horizons"], "probe_europa_clipper.voc": ["europa clipper"], "probe_juice.voc": ["juice"], "probe_psyche.voc": ["psyche"], "probe_parker.voc": ["parker"], "probe_jwst.voc": ["james webb", "webb teleskopioa", "jwst"], "probe_mars.voc": ["perseverance", "curiosity", "marteko robota", "zein urrun dago marte", "zenbat urrun dago marte"], "launches.intent": ["noiz da hurrengo suziri jaurtiketa", "zer gertatzen da espazioan", "kontatu suziri jaurtiketei buruz", "badago espazio ibilaldirik"], "people.intent": ["nor dago espazioan orain", "nor dago espazio estazioan", "zenbat pertsona daude espazioan"], "live.intent": ["zer dago nasa tv-n", "ematen al da ezer zuzenean espaziotik", "zer ematen du nasak"], "probes.intent": ["non dago voyager 1", "non daude espazio zundak", "zein urrun dago voyager", "zein urrun dago marte"]})
+PANEL.update({"space.news": "Jaurtiketak, lurreratzeak eta nor dagoen espazioan", "space.news.hint": "Suziri jaurtiketak, lurreratzeak, espazio ibilaldiak, zuzeneko emanaldiak eta espazioan nor dagoen ekartzen ditu Launch Library 2tik (thespacedevs.com) eta ordu batzuez gordetzen ditu – ez da gailu honi edo lekuari buruzko ezer bidaltzen, eta eskaerak sareko erregistroan agertzen dira. Hasieran itzalita.", "space.probes": "Kanpoko zundak", "space.probes.hint": "Egunean behin ekartzen du Voyager eta beste zundak zein urrun dauden NASA/JPLren Horizonsetik (ssd.jpl.nasa.gov) – ez da gailu honi edo lekuari buruzko ezer bidaltzen, eta eskaerak sareko erregistroan agertzen dira. Hasieran itzalita."})
+
+# every sentence of the intent files is also heard as the question itself
+for _v, _i in (("q_launches.voc", "launches.intent"), ("q_people.voc", "people.intent"),
+               ("q_live.voc", "live.intent"), ("q_probes.voc", "probes.intent")):
+    F[_v] = F[_v] + [x for x in F[_i] if x not in F[_v]]

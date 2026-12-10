@@ -4,15 +4,24 @@
 {"utterance": "hvornår er der formørkelse", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "hvornår er den næste formørkelse", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "hvornår er den næste solformørkelse", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "hvad sker der på himlen den næste tid", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "events.intent", "machine_generated": true}
+{"utterance": "hvad sker der på himlen den næste måned", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "events.intent", "machine_generated": true}
+{"utterance": "hvad sker der på himlen i denne måned", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "events.intent", "machine_generated": true}
 {"utterance": "hvad kan jeg finde på himlen i aften", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "lad os gå ud og finde noget på himlen", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "hjælp mig med at finde noget på himlen", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "hvornår kan jeg se rumstationen", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
 {"utterance": "hvornår flyver rumstationen over", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
 {"utterance": "kan jeg se rumstationen i aften", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
+{"utterance": "hvornår er den næste raketopsendelse", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "launches.intent", "machine_generated": true}
+{"utterance": "hvad sker der i rummet", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "launches.intent", "machine_generated": true}
+{"utterance": "fortæl om raketopsendelser", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "launches.intent", "machine_generated": true}
 {"utterance": "lær mig om rummet", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "lær mig om astronomi", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "start rumlæreren", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "hvad sender nasa tv", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "live.intent", "machine_generated": true}
+{"utterance": "sendes der noget live fra rummet", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "live.intent", "machine_generated": true}
+{"utterance": "hvad sender nasa", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "live.intent", "machine_generated": true}
 {"utterance": "vis mig stjernekortet", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
 {"utterance": "vis mig stjernerne", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
 {"utterance": "vis mig himlen", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
@@ -22,9 +31,15 @@
 {"utterance": "hvilken fase er månen i", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
 {"utterance": "hvordan ser månen ud i aften", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
 {"utterance": "hvornår er det fuldmåne", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "hvem er i rummet lige nu", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "people.intent", "machine_generated": true}
+{"utterance": "hvem er på rumstationen", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "people.intent", "machine_generated": true}
+{"utterance": "hvor mange mennesker er i rummet", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "people.intent", "machine_generated": true}
 {"utterance": "hvilke planeter kan jeg se i aften", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
 {"utterance": "hvilke planeter kan jeg se", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
 {"utterance": "kan jeg se jupiter i aften", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "hvor er voyager 1", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "probes.intent", "machine_generated": true}
+{"utterance": "hvor er rumsonderne", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "probes.intent", "machine_generated": true}
+{"utterance": "hvor langt væk er voyager", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "probes.intent", "machine_generated": true}
 {"utterance": "hvad har vi været igennem i rumlæreren", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
 {"utterance": "hvad har jeg lært om rummet", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
 {"utterance": "hvad er mit stjernetegn", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sign.intent", "machine_generated": true}

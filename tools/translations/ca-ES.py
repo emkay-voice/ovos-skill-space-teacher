@@ -1197,3 +1197,80 @@ TJ.update({
 F.update({"q_iss.voc": ["estació espacial", "l'estació espacial", "la iss", "iss", "quan puc veure l'estació espacial", "quan passa l'estació espacial", "puc veure l'estació espacial aquesta nit", "on és l'estació espacial"], "iss.intent": ["quan puc veure l'estació espacial", "quan passa l'estació espacial", "puc veure l'estació espacial aquesta nit", "on és l'estació espacial"]})
 PANEL.update({"space.iss": "L'Estació Espacial Internacional", "space.iss.hint": "Buscar els passos de l'estació espacial. Descarrega l'òrbita de l'estació de CelesTrak (celestrak.org) un cop al dia – no s'envia res sobre aquest aparell ni el lloc – i la petició apareix al registre de xarxa. Desactivat d'entrada."})
 TJ["iss_one_more"] = "Passa una vegada més els propers {days} dies."
+
+
+# Milestone 6: what's happening in the sky – machine translated from English, not reviewed
+TJ.update({
+ "title_events": "El que passa al cel",
+ "events_intro": "Això és el que passa al cel els propers {days} dies.",
+ "events_none": "Els propers {days} dies no passa res d'especial al cel – però els planetes i la Lluna sempre mereixen una ullada.",
+ "ev_opposition": "{Day}, {Planet} és just davant del sol: es veu tota la nit i brilla més que en tot l'any.",
+ "ev_elong_evening": "{Day}, {Planet} és tan lluny del sol com pot: és fàcil de veure baix, a l'oest, després de la posta de sol.",
+ "ev_elong_morning": "{Day}, {Planet} és tan lluny del sol com pot: és fàcil de veure baix, a l'est, abans que surti el sol.",
+ "ev_pair": "{Day}, {Planet} i {other} són molt a prop al cel – a només {deg} graus.",
+ "ev_moon_near": "{Day}, la Lluna és just al costat de {Planet}.",
+ "ev_supermoon": "{Day}, la lluna plena és una superlluna – més a prop que de costum, a uns {km} quilòmetres, i una mica més gran i brillant.",
+ "ev_equinox": "{Day} és l'equinocci: el dia i la nit duren el mateix a tota la Terra.",
+ "ev_solstice_long": "{Day} és el solstici i el dia més llarg de l'any aquí.",
+ "ev_solstice_short": "{Day} és el solstici i el dia més curt de l'any aquí – després els dies s'allarguen.",
+ "ev_eclipse_moon": "{Day} hi ha un eclipsi de Lluna que es veu des d'aquí – pregunta'm pels eclipsis per saber-ne més.",
+ "ev_eclipse_sun": "{Day} hi ha un eclipsi de sol que es veu des d'aquí – no miris mai directament el sol. Pregunta'm pels eclipsis per saber-ne més.",
+ "ev_shower": "{Day}, els estels fugaços de les {shower} són al seu millor moment."
+})
+F.update({"q_events.voc": ["què passa al cel aquest mes", "què passa aviat al cel", "alguna cosa interessant al cel", "esdeveniments al cel"], "events.intent": ["què passa al cel aquest mes", "què passa aviat al cel", "alguna cosa interessant al cel", "esdeveniments al cel"]})
+
+
+# Milestone 6: launches, people in space, live and the probes – machine translated from English, not reviewed
+TJ.update({
+ "title_launches": "Llançaments i aterratges",
+ "title_people": "Qui és a l'espai",
+ "title_live": "En directe des de l'espai",
+ "title_probes": "Les sondes d'allà fora",
+ "news_off": "Et puc explicar llançaments, aterratges i qui és a l'espai, però ho he d'anar a buscar a internet, i això està desactivat. Un adult ho pot activar al tauler de control, al Professor de l'espai.",
+ "news_no_net": "No he pogut portar notícies de l'espai ara mateix – potser no hi ha internet. Torna-ho a provar més tard.",
+ "news_source": "De Launch Library 2 de The Space Devs.",
+ "launch_exact": "{Day} a les {time} s'enlaira un {rocket} des de {where} amb {mission}.",
+ "launch_day": "{Day} s'ha d'enlairar un {rocket} des de {where} amb {mission} – l'hora encara no està fixada.",
+ "launch_crewed": "Hi ha persones a bord!",
+ "happening": "{Day}: {name}.",
+ "people_count": "Ara mateix hi ha {n} persones a l'espai.",
+ "people_iss": "A l'Estació Espacial Internacional: {names}.",
+ "people_tiangong": "A l'estació espacial xinesa Tiangong: {names}.",
+ "live_now": "En directe ara: {name}.",
+ "live_next": "El pròxim que s'emet en directe és {Day} a les {time}: {name}.",
+ "live_none": "No sé de res que s'emeti en directe des de l'espai els pròxims dies.",
+ "live_where": "Pots veure les emissions a internet, per exemple a NASA+ o als canals de YouTube de les agències espacials.",
+ "probes_off": "Et puc dir com de lluny són la Voyager i les altres sondes, però ho he de demanar a la NASA un cop al dia, i això està desactivat. Un adult ho pot activar al tauler de control. Mart el puc calcular jo:",
+ "probes_no_net": "No he pogut saber on són les sondes ara mateix – potser no hi ha internet. Torna-ho a provar més tard.",
+ "probes_source": "Les distàncies les calcula Horizons de la NASA/JPL.",
+ "probes_more": "N'hi ha més – pregunta'm per Juice, Psyche, la sonda solar Parker o el telescopi James Webb.",
+ "probe_where": "{probe} és a {dist} de la Terra – els seus senyals de ràdio triguen {light} a arribar fins aquí.",
+ "probe_mars": "Mart és ara a {dist} de la Terra. Allà hi circulen els robots Perseverance i Curiosity, i els seus senyals de ràdio triguen {light} a arribar fins aquí.",
+ "probe_voyager_1_what": "La Voyager 1 es va llançar el 1977. És la cosa més llunyana que mai ha fet l'ésser humà, i ha sortit de la bombolla del Sol.",
+ "probe_voyager_2_what": "La Voyager 2 també es va llançar el 1977. És l'única sonda que ha visitat Urà i Neptú.",
+ "probe_new_horizons_what": "New Horizons va passar per Plutó el 2015 i en va fer les primeres fotos de prop.",
+ "probe_europa_clipper_what": "Europa Clipper es va llançar el 2024. Va cap a Europa, una lluna de Júpiter que té un oceà sota el gel.",
+ "probe_juice_what": "Juice és la sonda europea cap a les llunes gelades de Júpiter. Es va llançar el 2023.",
+ "probe_psyche_what": "Psyche va cap a un asteroide que potser és de metall. Es va llançar el 2023.",
+ "probe_parker_what": "La sonda solar Parker passa més a prop del Sol que res abans – i més de pressa que res que hagi fet l'ésser humà.",
+ "probe_jwst_what": "El telescopi espacial James Webb mira les primeres galàxies i planetes al voltant d'altres estrelles. Es va llançar el 2021.",
+ "probe_name_voyager_1": "La Voyager 1",
+ "probe_name_voyager_2": "La Voyager 2",
+ "probe_name_new_horizons": "New Horizons",
+ "probe_name_europa_clipper": "Europa Clipper",
+ "probe_name_juice": "Juice",
+ "probe_name_psyche": "Psyche",
+ "probe_name_parker": "La sonda solar Parker",
+ "probe_name_jwst": "El telescopi James Webb",
+ "dist_billion": "{n} mil milions de quilòmetres",
+ "dist_million": "{n} milions de quilòmetres",
+ "decimal_sep": ",",
+ "dur_seconds": "{n} segons"
+})
+F.update({"q_launches.voc": ["llançament de coet", "llançaments", "pròxim llançament", "aterratges", "passeig espacial", "notícies de l'espai"], "q_people.voc": ["qui és a l'espai", "qui és a l'estació espacial", "quantes persones hi ha a l'espai"], "q_live.voc": ["nasa tv", "nasa en directe", "en directe des de l'espai"], "q_probes.voc": ["sondes espacials", "sondes", "voyager", "new horizons", "europa clipper", "sonda solar parker", "james webb", "a quina distància és mart", "perseverance", "curiosity", "astromòbil de mart"], "probe_voyager_1.voc": ["voyager 1", "voyager u"], "probe_voyager_2.voc": ["voyager 2", "voyager dos"], "probe_new_horizons.voc": ["new horizons"], "probe_europa_clipper.voc": ["europa clipper"], "probe_juice.voc": ["juice"], "probe_psyche.voc": ["psyche"], "probe_parker.voc": ["parker"], "probe_jwst.voc": ["james webb", "telescopi webb", "jwst"], "probe_mars.voc": ["perseverance", "curiosity", "astromòbil de mart", "a quina distància és mart", "que lluny és mart"], "launches.intent": ["quan és el pròxim llançament de coet", "què passa a l'espai", "explica'm llançaments de coets", "hi ha passeigs espacials"], "people.intent": ["qui és a l'espai ara", "qui és a l'estació espacial", "quantes persones hi ha a l'espai"], "live.intent": ["què fan a nasa tv", "s'emet alguna cosa en directe des de l'espai", "què emet la nasa"], "probes.intent": ["on és la voyager 1", "on són les sondes espacials", "que lluny és la voyager", "a quina distància és mart"]})
+PANEL.update({"space.news": "Llançaments, aterratges i qui és a l'espai", "space.news.hint": "Porta llançaments de coets, aterratges, passeigs espacials, emissions en directe i qui és a l'espai de Launch Library 2 (thespacedevs.com) i els guarda unes hores – no s'envia res sobre aquest dispositiu ni el lloc, i les peticions surten al registre de xarxa. Desactivat al principi.", "space.probes": "Les sondes d'allà fora", "space.probes.hint": "Porta un cop al dia com de lluny són la Voyager i les altres sondes des d'Horizons de la NASA/JPL (ssd.jpl.nasa.gov) – no s'envia res sobre aquest dispositiu ni el lloc, i les peticions surten al registre de xarxa. Desactivat al principi."})
+
+# every sentence of the intent files is also heard as the question itself
+for _v, _i in (("q_launches.voc", "launches.intent"), ("q_people.voc", "people.intent"),
+               ("q_live.voc", "live.intent"), ("q_probes.voc", "probes.intent")):
+    F[_v] = F[_v] + [x for x in F[_i] if x not in F[_v]]

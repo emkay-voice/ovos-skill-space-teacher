@@ -28,5 +28,9 @@
  "space.not_reviewed": "Die Texte sind noch nicht von einer Astronomin oder einem Naturwissenschaftslehrer gelesen worden, und 12 der 14 Sprachen sind maschinell übersetzt. Es ist eine Alpha-Version: Lies den Leitfaden und sag uns, wenn etwas falsch ist. Der Emkay-Store markiert sie als nicht geprüft.",
  "space.place": "Der Ort ist der Standort dieses Geräts (Standort in den Einstellungen). Ohne Standort – oder mit dem Standard von OpenVoiceOS, Lawrence in Kansas, den niemand gewählt hat – sagt der Lehrer, dass er nicht weiß, wo du bist, statt für den falschen Himmel zu antworten. Nichts darüber, wo du wohnst oder hinschaust, wird gespeichert.",
  "space.iss": "Die Internationale Raumstation",
- "space.iss.hint": "Die Überflüge der Raumstation finden. Holt einmal am Tag die Bahn der Station von CelesTrak (celestrak.org) – nichts über dieses Gerät oder den Ort wird gesendet – und die Anfrage steht im Netzwerkprotokoll. Anfangs ausgeschaltet."
+ "space.iss.hint": "Die Überflüge der Raumstation finden. Holt einmal am Tag die Bahn der Station von CelesTrak (celestrak.org) – nichts über dieses Gerät oder den Ort wird gesendet – und die Anfrage steht im Netzwerkprotokoll. Anfangs ausgeschaltet.",
+ "space.news": "Starts, Landungen und wer im Weltraum ist",
+ "space.news.hint": "Holt Raketenstarts, Landungen, Weltraumspaziergänge, Live-Übertragungen und wer im Weltraum ist von Launch Library 2 (thespacedevs.com) und behält sie ein paar Stunden – nichts über dieses Gerät oder den Ort wird gesendet, und die Anfragen stehen im Netzwerkprotokoll. Anfangs ausgeschaltet.",
+ "space.probes": "Die Sonden da draußen",
+ "space.probes.hint": "Holt einmal am Tag, wie weit Voyager und die anderen Sonden weg sind, von Horizons von NASA/JPL (ssd.jpl.nasa.gov) – nichts über dieses Gerät oder den Ort wird gesendet, und die Anfragen stehen im Netzwerkprotokoll. Anfangs ausgeschaltet."
 }

@@ -402,3 +402,8 @@ def sun_sign(when: dt.datetime) -> SunSign:
     con = ae.Constellation(eq.ra, eq.dec).symbol
     lon = ae.SunPosition(t).elon                                       # the true ecliptic of the date
     return SunSign(con, SIGNS[int(lon // 30) % 12])
+
+
+def distance_km(body: str, when: dt.datetime) -> float:
+    """How far a body is from the Earth right now, in km."""
+    return ae.GeoVector(BODY[body], to_time(when), True).Length() * ae.KM_PER_AU

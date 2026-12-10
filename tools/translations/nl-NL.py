@@ -1200,3 +1200,80 @@ TJ.update({
 F.update({"q_iss.voc": ["ruimtestation", "het ruimtestation", "iss", "wanneer kan ik het ruimtestation zien", "wanneer komt het ruimtestation over", "kan ik vanavond het ruimtestation zien", "waar is het ruimtestation"], "iss.intent": ["wanneer kan ik het ruimtestation zien", "wanneer komt het ruimtestation over", "kan ik vanavond het ruimtestation zien", "waar is het ruimtestation"]})
 PANEL.update({"space.iss": "Het Internationale Ruimtestation", "space.iss.hint": "Zoek de overkomsten van het ruimtestation. Haalt één keer per dag de baan van het station op bij CelesTrak (celestrak.org) – er wordt niets over dit apparaat of de plek verstuurd – en het verzoek staat in het netwerklogboek. Standaard uit."})
 TJ["iss_one_more"] = "Het komt de komende {days} dagen nog één keer over."
+
+
+# Milestone 6: what's happening in the sky – machine translated from English, not reviewed
+TJ.update({
+ "title_events": "Wat er aan de hemel gebeurt",
+ "events_intro": "Dit gebeurt er de komende {days} dagen aan de hemel.",
+ "events_none": "Er gebeurt de komende {days} dagen niets bijzonders aan de hemel – maar de planeten en de maan zijn altijd de moeite waard.",
+ "ev_opposition": "{Day} staat {Planet} precies tegenover de zon: hij is de hele nacht te zien en het helderst van het jaar.",
+ "ev_elong_evening": "{Day} staat {Planet} het verst van de zon, dus hij is na zonsondergang goed te zien, laag in het westen.",
+ "ev_elong_morning": "{Day} staat {Planet} het verst van de zon, dus hij is voor zonsopgang goed te zien, laag in het oosten.",
+ "ev_pair": "{Day} staan {Planet} en {other} dicht bij elkaar aan de hemel – maar {deg} graden uit elkaar.",
+ "ev_moon_near": "{Day} staat de maan vlak naast {Planet}.",
+ "ev_supermoon": "{Day} is de volle maan een supermaan – dichterbij dan anders, ongeveer {km} kilometer weg, en iets groter en helderder.",
+ "ev_equinox": "{Day} is het equinox: dag en nacht duren overal op aarde even lang.",
+ "ev_solstice_long": "{Day} is het zonnewende en hier de langste dag van het jaar.",
+ "ev_solstice_short": "{Day} is het zonnewende en hier de kortste dag van het jaar – daarna worden de dagen langer.",
+ "ev_eclipse_moon": "{Day} is er een maansverduistering die je hier kunt zien – vraag me naar verduisteringen om meer te horen.",
+ "ev_eclipse_sun": "{Day} is er een zonsverduistering die je hier kunt zien – kijk nooit recht in de zon. Vraag me naar verduisteringen om meer te horen.",
+ "ev_shower": "{Day} zijn de vallende sterren van de {shower} op hun hoogtepunt."
+})
+F.update({"q_events.voc": ["wat gebeurt er deze maand aan de hemel", "wat gebeurt er binnenkort aan de hemel", "iets spannends aan de hemel", "gebeurtenissen aan de hemel"], "events.intent": ["wat gebeurt er deze maand aan de hemel", "wat gebeurt er binnenkort aan de hemel", "iets spannends aan de hemel", "gebeurtenissen aan de hemel"]})
+
+
+# Milestone 6: launches, people in space, live and the probes – machine translated from English, not reviewed
+TJ.update({
+ "title_launches": "Lanceringen en landingen",
+ "title_people": "Wie is er in de ruimte",
+ "title_live": "Live uit de ruimte",
+ "title_probes": "De ruimtesondes daarbuiten",
+ "news_off": "Ik kan je vertellen over lanceringen, landingen en wie er in de ruimte is, maar dan moet ik het van internet halen, en dat staat uit. Een volwassene kan het aanzetten in het bedieningspaneel, bij de ruimteleraar.",
+ "news_no_net": "Ik kon net geen nieuws uit de ruimte ophalen – misschien is er geen internet. Probeer het later nog eens.",
+ "news_source": "Uit Launch Library 2 van The Space Devs.",
+ "launch_exact": "{Day} om {time} vertrekt een {rocket} vanaf {where} met {mission}.",
+ "launch_day": "{Day} moet een {rocket} vertrekken vanaf {where} met {mission} – de tijd ligt nog niet vast.",
+ "launch_crewed": "Er zitten mensen aan boord!",
+ "happening": "{Day}: {name}.",
+ "people_count": "Er zijn nu {n} mensen in de ruimte.",
+ "people_iss": "In het Internationale Ruimtestation: {names}.",
+ "people_tiangong": "In het Chinese ruimtestation Tiangong: {names}.",
+ "live_now": "Nu live: {name}.",
+ "live_next": "Het volgende dat live wordt uitgezonden is {Day} om {time}: {name}.",
+ "live_none": "Ik weet van niets dat de komende dagen live uit de ruimte wordt uitgezonden.",
+ "live_where": "Je kunt de uitzendingen online bekijken, bijvoorbeeld op NASA+ of de YouTube-kanalen van de ruimtevaartorganisaties.",
+ "probes_off": "Ik kan je vertellen hoe ver Voyager en de andere sondes weg zijn, maar dan moet ik dat één keer per dag bij NASA ophalen, en dat staat uit. Een volwassene kan het aanzetten in het bedieningspaneel. Mars kan ik zelf uitrekenen:",
+ "probes_no_net": "Ik kon net niet ophalen waar de sondes zijn – misschien is er geen internet. Probeer het later nog eens.",
+ "probes_source": "De afstanden rekent Horizons van NASA/JPL uit.",
+ "probes_more": "Er zijn er nog meer – vraag me naar Juice, Psyche, de Parker Solar Probe of de James Webb-telescoop.",
+ "probe_where": "{probe} is {dist} van de aarde – de radiosignalen doen er {light} over om hier te komen.",
+ "probe_mars": "Mars is nu {dist} van de aarde. Daar rijden de robots Perseverance en Curiosity rond, en hun radiosignalen doen er {light} over om hier te komen.",
+ "probe_voyager_1_what": "Voyager 1 werd in 1977 gelanceerd. Het is het verste ding dat mensen ooit hebben gemaakt, en het heeft de bel van de zon verlaten.",
+ "probe_voyager_2_what": "Voyager 2 werd ook in 1977 gelanceerd. Het is de enige sonde die Uranus en Neptunus heeft bezocht.",
+ "probe_new_horizons_what": "New Horizons vloog in 2015 langs Pluto en maakte de eerste close-ups ervan.",
+ "probe_europa_clipper_what": "Europa Clipper werd in 2024 gelanceerd. Hij is op weg naar Jupiters maan Europa, die een oceaan onder het ijs heeft.",
+ "probe_juice_what": "Juice is de Europese sonde naar de ijsmanen van Jupiter. Hij werd in 2023 gelanceerd.",
+ "probe_psyche_what": "Psyche is op weg naar een planetoïde die misschien van metaal is. Hij werd in 2023 gelanceerd.",
+ "probe_parker_what": "De Parker Solar Probe vliegt dichter bij de zon dan iets daarvoor – en sneller dan alles wat mensen ooit hebben gemaakt.",
+ "probe_jwst_what": "De James Webb-ruimtetelescoop kijkt naar de eerste sterrenstelsels en naar planeten rond andere sterren. Hij werd in 2021 gelanceerd.",
+ "probe_name_voyager_1": "Voyager 1",
+ "probe_name_voyager_2": "Voyager 2",
+ "probe_name_new_horizons": "New Horizons",
+ "probe_name_europa_clipper": "Europa Clipper",
+ "probe_name_juice": "Juice",
+ "probe_name_psyche": "Psyche",
+ "probe_name_parker": "De Parker Solar Probe",
+ "probe_name_jwst": "De James Webb-telescoop",
+ "dist_billion": "{n} miljard kilometer",
+ "dist_million": "{n} miljoen kilometer",
+ "decimal_sep": ",",
+ "dur_seconds": "{n} seconden"
+})
+F.update({"q_launches.voc": ["lancering", "lanceringen", "volgende lancering", "landingen", "ruimtewandeling", "nieuws uit de ruimte"], "q_people.voc": ["wie is er in de ruimte", "wie zit er in het ruimtestation", "hoeveel mensen zijn er in de ruimte"], "q_live.voc": ["nasa tv", "nasa live", "live uit de ruimte"], "q_probes.voc": ["ruimtesondes", "sondes", "voyager", "new horizons", "europa clipper", "parker solar probe", "james webb", "hoe ver is mars", "perseverance", "curiosity", "marsrover"], "probe_voyager_1.voc": ["voyager 1", "voyager een"], "probe_voyager_2.voc": ["voyager 2", "voyager twee"], "probe_new_horizons.voc": ["new horizons"], "probe_europa_clipper.voc": ["europa clipper"], "probe_juice.voc": ["juice"], "probe_psyche.voc": ["psyche"], "probe_parker.voc": ["parker"], "probe_jwst.voc": ["james webb", "webbtelescoop", "jwst"], "probe_mars.voc": ["perseverance", "curiosity", "marsrover", "hoe ver is mars", "hoe ver weg is mars"], "launches.intent": ["wanneer is de volgende raketlancering", "wat gebeurt er in de ruimte", "vertel over raketlanceringen", "zijn er ruimtewandelingen"], "people.intent": ["wie is er nu in de ruimte", "wie zit er in het ruimtestation", "hoeveel mensen zijn er in de ruimte"], "live.intent": ["wat is er op nasa tv", "wordt er iets live uit de ruimte uitgezonden", "wat zendt nasa uit"], "probes.intent": ["waar is voyager 1", "waar zijn de ruimtesondes", "hoe ver weg is voyager", "hoe ver is mars"]})
+PANEL.update({"space.news": "Lanceringen, landingen en wie er in de ruimte is", "space.news.hint": "Haalt raketlanceringen, landingen, ruimtewandelingen, live-uitzendingen en wie er in de ruimte is op bij Launch Library 2 (thespacedevs.com) en bewaart ze een paar uur – er wordt niets over dit apparaat of de plek verstuurd, en de verzoeken staan in het netwerklogboek. Standaard uit.", "space.probes": "De ruimtesondes daarbuiten", "space.probes.hint": "Haalt één keer per dag op hoe ver Voyager en de andere sondes weg zijn bij Horizons van NASA/JPL (ssd.jpl.nasa.gov) – er wordt niets over dit apparaat of de plek verstuurd, en de verzoeken staan in het netwerklogboek. Standaard uit."})
+
+# every sentence of the intent files is also heard as the question itself
+for _v, _i in (("q_launches.voc", "launches.intent"), ("q_people.voc", "people.intent"),
+               ("q_live.voc", "live.intent"), ("q_probes.voc", "probes.intent")):
+    F[_v] = F[_v] + [x for x in F[_i] if x not in F[_v]]

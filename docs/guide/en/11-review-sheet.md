@@ -632,6 +632,65 @@ Every text in Danish and English, one line each. Write your name, your role (ast
 | `iss_look` | Den ligner en klar stjerne, der bevæger sig roligt hen over himlen – den blinker ikke. Der bor astronauter om bord. |  |  |
 | `iss_more` | Den flyver over {n} gange mere de næste {days} dage. |  |  |
 | `iss_one_more` | Den flyver over én gang mere de næste {days} dage. |  |  |
+| `title_events` | Det sker på himlen |  |  |
+| `events_intro` | Det her sker på himlen de næste {days} dage. |  |  |
+| `events_none` | Der sker ikke noget særligt på himlen de næste {days} dage – men planeterne og Månen er altid værd at kigge på. |  |  |
+| `ev_opposition` | {Day} står {Planet} lige over for Solen: den er oppe hele natten og lyser klarest i år. |  |  |
+| `ev_elong_evening` | {Day} står {Planet} længst fra Solen, så den er let at se lavt mod vest efter solnedgang. |  |  |
+| `ev_elong_morning` | {Day} står {Planet} længst fra Solen, så den er let at se lavt mod øst før solopgang. |  |  |
+| `ev_pair` | {Day} står {Planet} og {other} tæt sammen på himlen – kun {deg} grader fra hinanden. |  |  |
+| `ev_moon_near` | {Day} står Månen lige ved siden af {Planet}. |  |  |
+| `ev_supermoon` | {Day} er fuldmånen en supermåne – tættere på end ellers, omkring {km} kilometer væk, og lidt større og klarere. |  |  |
+| `ev_equinox` | {Day} er der jævndøgn: dag og nat er lige lange overalt på Jorden. |  |  |
+| `ev_solstice_long` | {Day} er der solhverv og årets længste dag her. |  |  |
+| `ev_solstice_short` | {Day} er der solhverv og årets korteste dag her – derefter bliver dagene længere. |  |  |
+| `ev_eclipse_moon` | {Day} er der en måneformørkelse, som kan ses herfra – spørg mig om formørkelser for at høre mere. |  |  |
+| `ev_eclipse_sun` | {Day} er der en solformørkelse, som kan ses herfra – kig aldrig direkte på Solen. Spørg mig om formørkelser for at høre mere. |  |  |
+| `ev_shower` | {Day} er stjerneskudssværmen {shower} på sit højeste. |  |  |
+| `title_launches` | Opsendelser og landinger |  |  |
+| `title_people` | Hvem er i rummet |  |  |
+| `title_live` | Live fra rummet |  |  |
+| `title_probes` | Sonderne derude |  |  |
+| `news_off` | Jeg kan fortælle om opsendelser, landinger og hvem der er i rummet, men så skal jeg hente det fra internettet, og det er slået fra. En voksen kan slå det til i kontrolpanelet under Rumlæreren. |  |  |
+| `news_no_net` | Jeg kunne ikke hente nyt fra rummet lige nu – måske er der ikke noget internet. Prøv igen senere. |  |  |
+| `news_source` | Fra Launch Library 2 af The Space Devs. |  |  |
+| `launch_exact` | {Day} klokken {time} letter en {rocket} fra {where} med {mission}. |  |  |
+| `launch_day` | {Day} skal en {rocket} lette fra {where} med {mission} – tidspunktet er ikke fastlagt endnu. |  |  |
+| `launch_crewed` | Der er mennesker om bord! |  |  |
+| `happening` | {Day}: {name}. |  |  |
+| `people_count` | Der er {n} mennesker i rummet lige nu. |  |  |
+| `people_iss` | På Den Internationale Rumstation: {names}. |  |  |
+| `people_tiangong` | På den kinesiske rumstation Tiangong: {names}. |  |  |
+| `live_now` | Live lige nu: {name}. |  |  |
+| `live_next` | Det næste, der sendes live, er {Day} klokken {time}: {name}. |  |  |
+| `live_none` | Jeg kender ikke til noget, der sendes live fra rummet de næste dage. |  |  |
+| `live_where` | Du kan se udsendelserne på nettet, fx på NASA+ eller rumfartsorganisationernes YouTube-kanaler. |  |  |
+| `probes_off` | Jeg kan fortælle, hvor langt væk Voyager og de andre sonder er, men så skal jeg hente det fra NASA én gang om dagen, og det er slået fra. En voksen kan slå det til i kontrolpanelet. Mars kan jeg selv regne ud: |  |  |
+| `probes_no_net` | Jeg kunne ikke hente, hvor sonderne er, lige nu – måske er der ikke noget internet. Prøv igen senere. |  |  |
+| `probes_source` | Afstandene er regnet ud af NASA/JPL's Horizons. |  |  |
+| `probes_more` | Der er flere derude – spørg mig om Juice, Psyche, Parker Solar Probe eller James Webb-teleskopet. |  |  |
+| `probe_where` | {probe} er {dist} fra Jorden – radiosignalerne er {light} om at nå hertil. |  |  |
+| `probe_mars` | Mars er {dist} fra Jorden lige nu. Robotterne Perseverance og Curiosity kører rundt dér, og deres radiosignaler er {light} om at nå hertil. |  |  |
+| `probe_voyager_1_what` | Voyager 1 blev sendt op i 1977. Den er det fjerneste, mennesker nogensinde har lavet, og den har forladt Solens boble og er ude blandt stjernerne. |  |  |
+| `probe_voyager_2_what` | Voyager 2 blev også sendt op i 1977. Den er den eneste sonde, der har besøgt Uranus og Neptun. |  |  |
+| `probe_new_horizons_what` | New Horizons fløj forbi Pluto i 2015 og tog de første nærbilleder af den. |  |  |
+| `probe_europa_clipper_what` | Europa Clipper blev sendt op i 2024. Den er på vej til Jupiters måne Europa, som har et hav under isen. |  |  |
+| `probe_juice_what` | Juice er Europas sonde til Jupiters ismåner. Den blev sendt op i 2023. |  |  |
+| `probe_psyche_what` | Psyche er på vej til en asteroide, der måske er lavet af metal. Den blev sendt op i 2023. |  |  |
+| `probe_parker_what` | Parker Solar Probe flyver tættere på Solen end noget før den – og hurtigere end noget, mennesker har lavet. |  |  |
+| `probe_jwst_what` | James Webb-rumteleskopet kigger på de første galakser og på planeter om andre stjerner. Det blev sendt op i 2021. |  |  |
+| `probe_name_voyager_1` | Voyager 1 |  |  |
+| `probe_name_voyager_2` | Voyager 2 |  |  |
+| `probe_name_new_horizons` | New Horizons |  |  |
+| `probe_name_europa_clipper` | Europa Clipper |  |  |
+| `probe_name_juice` | Juice |  |  |
+| `probe_name_psyche` | Psyche |  |  |
+| `probe_name_parker` | Parker Solar Probe |  |  |
+| `probe_name_jwst` | James Webb-teleskopet |  |  |
+| `dist_billion` | {n} milliarder kilometer |  |  |
+| `dist_million` | {n} millioner kilometer |  |  |
+| `decimal_sep` | , |  |  |
+| `dur_seconds` | {n} sekunder |  |  |
 
 ## en-US
 
@@ -1263,3 +1322,62 @@ Every text in Danish and English, one line each. Write your name, your role (ast
 | `iss_look` | It looks like a bright star moving steadily across the sky – it doesn't blink. Astronauts live on board. |  |  |
 | `iss_more` | It passes over {n} more times in the next {days} days. |  |  |
 | `iss_one_more` | It passes over once more in the next {days} days. |  |  |
+| `title_events` | Coming up in the sky |  |  |
+| `events_intro` | This is what's happening in the sky in the next {days} days. |  |  |
+| `events_none` | Nothing special is happening in the sky in the next {days} days – but the planets and the Moon are always worth a look. |  |  |
+| `ev_opposition` | {Day}, {Planet} is opposite the Sun: it's up all night and at its brightest this year. |  |  |
+| `ev_elong_evening` | {Day}, {Planet} is as far from the Sun as it gets, so it's easy to see low in the west after sunset. |  |  |
+| `ev_elong_morning` | {Day}, {Planet} is as far from the Sun as it gets, so it's easy to see low in the east before sunrise. |  |  |
+| `ev_pair` | {Day}, {Planet} and {other} are close together in the sky – only {deg} degrees apart. |  |  |
+| `ev_moon_near` | {Day}, the Moon is right next to {Planet}. |  |  |
+| `ev_supermoon` | {Day}, the full moon is a supermoon – closer than usual, about {km} kilometres away, and a little bigger and brighter. |  |  |
+| `ev_equinox` | {Day} is the equinox: day and night are the same length everywhere on Earth. |  |  |
+| `ev_solstice_long` | {Day} is the solstice and the longest day of the year here. |  |  |
+| `ev_solstice_short` | {Day} is the solstice and the shortest day of the year here – from then on the days get longer. |  |  |
+| `ev_eclipse_moon` | {Day}, there's an eclipse of the Moon you can see from here – ask me about eclipses to hear more. |  |  |
+| `ev_eclipse_sun` | {Day}, there's an eclipse of the Sun you can see from here – never look straight at the Sun. Ask me about eclipses to hear more. |  |  |
+| `ev_shower` | {Day}, the {shower} shooting stars are at their best. |  |  |
+| `title_launches` | Launches and landings |  |  |
+| `title_people` | Who is in space |  |  |
+| `title_live` | Live from space |  |  |
+| `title_probes` | The probes out there |  |  |
+| `news_off` | I can tell you about launches, landings and who is in space, but I need to fetch it from the internet, and that is turned off. A grown-up can turn it on in the control panel, under the Space Teacher. |  |  |
+| `news_no_net` | I couldn't fetch the news from space just now – there may be no internet. Try again later. |  |  |
+| `news_source` | From Launch Library 2 by The Space Devs. |  |  |
+| `launch_exact` | {Day} at {time}, a {rocket} takes off from {where} with {mission}. |  |  |
+| `launch_day` | {Day}, a {rocket} is set to take off from {where} with {mission} – the time isn't fixed yet. |  |  |
+| `launch_crewed` | There are people on board! |  |  |
+| `happening` | {Day}: {name}. |  |  |
+| `people_count` | There are {n} people in space right now. |  |  |
+| `people_iss` | On the International Space Station: {names}. |  |  |
+| `people_tiangong` | On the Chinese space station Tiangong: {names}. |  |  |
+| `live_now` | Live right now: {name}. |  |  |
+| `live_next` | The next thing streamed live is {Day} at {time}: {name}. |  |  |
+| `live_none` | There's nothing streamed live from space that I know of in the next days. |  |  |
+| `live_where` | You can watch the broadcasts online, for example on NASA+ or the space agencies' YouTube channels. |  |  |
+| `probes_off` | I can tell you how far away Voyager and the other probes are, but I need to fetch that from NASA once a day, and that is turned off. A grown-up can turn it on in the control panel. Mars I can work out myself: |  |  |
+| `probes_no_net` | I couldn't fetch where the probes are just now – there may be no internet. Try again later. |  |  |
+| `probes_source` | The distances are worked out by NASA/JPL's Horizons. |  |  |
+| `probes_more` | There are more out there – ask me about Juice, Psyche, the Parker Solar Probe or the James Webb telescope. |  |  |
+| `probe_where` | {probe} is {dist} from Earth – its radio signals take {light} to reach us. |  |  |
+| `probe_mars` | Mars is {dist} from Earth right now. The robots Perseverance and Curiosity drive around there, and their radio signals take {light} to reach us. |  |  |
+| `probe_voyager_1_what` | Voyager 1 was launched in 1977. It is the farthest thing people have ever made, and it has left the Sun's bubble and is out among the stars. |  |  |
+| `probe_voyager_2_what` | Voyager 2 was launched in 1977 too. It is the only probe that has visited Uranus and Neptune. |  |  |
+| `probe_new_horizons_what` | New Horizons flew past Pluto in 2015 and took the first close-up pictures of it. |  |  |
+| `probe_europa_clipper_what` | Europa Clipper was launched in 2024. It is on its way to Jupiter's moon Europa, which has an ocean under its ice. |  |  |
+| `probe_juice_what` | Juice is Europe's probe to Jupiter's icy moons. It was launched in 2023. |  |  |
+| `probe_psyche_what` | Psyche is on its way to an asteroid that may be made of metal. It was launched in 2023. |  |  |
+| `probe_parker_what` | The Parker Solar Probe flies closer to the Sun than anything before it – and faster than anything people have made. |  |  |
+| `probe_jwst_what` | The James Webb Space Telescope looks at the first galaxies and at planets around other stars. It was launched in 2021. |  |  |
+| `probe_name_voyager_1` | Voyager 1 |  |  |
+| `probe_name_voyager_2` | Voyager 2 |  |  |
+| `probe_name_new_horizons` | New Horizons |  |  |
+| `probe_name_europa_clipper` | Europa Clipper |  |  |
+| `probe_name_juice` | Juice |  |  |
+| `probe_name_psyche` | Psyche |  |  |
+| `probe_name_parker` | The Parker Solar Probe |  |  |
+| `probe_name_jwst` | The James Webb telescope |  |  |
+| `dist_billion` | {n} billion kilometres |  |  |
+| `dist_million` | {n} million kilometres |  |  |
+| `decimal_sep` | . |  |  |
+| `dur_seconds` | {n} seconds |  |  |

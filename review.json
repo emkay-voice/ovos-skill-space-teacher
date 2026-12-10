@@ -480,6 +480,12 @@
    "role": null,
    "date": null
   },
+  "decimal_sep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dir_e.dialog": {
    "reviewed": false,
    "by": null,
@@ -528,6 +534,18 @@
    "role": null,
    "date": null
   },
+  "dist_billion.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dist_million.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dur_hour.dialog": {
    "reviewed": false,
    "by": null,
@@ -547,6 +565,12 @@
    "date": null
   },
   "dur_minutes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dur_seconds.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -607,6 +631,96 @@
    "date": null
   },
   "eclipse_sun_total.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_moon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_sun.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_evening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_morning.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_equinox.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_moon_near.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_opposition.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_pair.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_shower.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_long.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_short.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_supermoon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_none.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -721,6 +835,12 @@
    "date": null
   },
   "full_was.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "happening.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -1050,7 +1170,61 @@
    "role": null,
    "date": null
   },
+  "launch_crewed.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_day.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_exact.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launches.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "lesson.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_next.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_where.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -1453,6 +1627,24 @@
    "date": null
   },
   "new_next_night.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_source.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -2544,6 +2736,30 @@
    "role": null,
    "date": null
   },
+  "people.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_count.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_tiangong.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "picture_blue_marble.dialog": {
    "reviewed": false,
    "by": null,
@@ -2664,6 +2880,198 @@
    "role": null,
    "date": null
   },
+  "probe_europa_clipper.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_europa_clipper_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_europa_clipper.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_juice.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_jwst.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_new_horizons.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_parker.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_psyche.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_where.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_more.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_source.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "progress.intent": {
    "reviewed": false,
    "by": null,
@@ -2760,6 +3168,12 @@
    "role": null,
    "date": null
   },
+  "q_events.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_exo_found.dialog": {
    "reviewed": false,
    "by": null,
@@ -2838,6 +3252,12 @@
    "role": null,
    "date": null
   },
+  "q_launches.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_light_moon.dialog": {
    "reviewed": false,
    "by": null,
@@ -2851,6 +3271,12 @@
    "date": null
   },
   "q_light_year.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_live.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -3012,6 +3438,12 @@
    "role": null,
    "date": null
   },
+  "q_people.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_planet_backwards.dialog": {
    "reviewed": false,
    "by": null,
@@ -3097,6 +3529,12 @@
    "date": null
   },
   "q_planets.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_probes.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -4308,6 +4746,12 @@
    "role": null,
    "date": null
   },
+  "title_events.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_find.dialog": {
    "reviewed": false,
    "by": null,
@@ -4315,6 +4759,18 @@
    "date": null
   },
   "title_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_launches.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_live.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -4344,7 +4800,19 @@
    "role": null,
    "date": null
   },
+  "title_people.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_planets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_probes.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -5198,6 +5666,12 @@
    "role": null,
    "date": null
   },
+  "decimal_sep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dir_e.dialog": {
    "reviewed": false,
    "by": null,
@@ -5246,6 +5720,18 @@
    "role": null,
    "date": null
   },
+  "dist_billion.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dist_million.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dur_hour.dialog": {
    "reviewed": false,
    "by": null,
@@ -5265,6 +5751,12 @@
    "date": null
   },
   "dur_minutes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dur_seconds.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -5325,6 +5817,96 @@
    "date": null
   },
   "eclipse_sun_total.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_moon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_sun.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_evening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_morning.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_equinox.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_moon_near.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_opposition.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_pair.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_shower.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_long.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_short.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_supermoon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_none.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -5439,6 +6021,12 @@
    "date": null
   },
   "full_was.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "happening.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -5768,7 +6356,61 @@
    "role": null,
    "date": null
   },
+  "launch_crewed.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_day.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_exact.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launches.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "lesson.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_next.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_where.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -6171,6 +6813,24 @@
    "date": null
   },
   "new_next_night.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_source.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -7262,6 +7922,30 @@
    "role": null,
    "date": null
   },
+  "people.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_count.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_tiangong.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "picture_blue_marble.dialog": {
    "reviewed": false,
    "by": null,
@@ -7382,6 +8066,198 @@
    "role": null,
    "date": null
   },
+  "probe_europa_clipper.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_europa_clipper_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_europa_clipper.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_juice.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_jwst.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_new_horizons.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_parker.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_psyche.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_where.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_more.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_source.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "progress.intent": {
    "reviewed": false,
    "by": null,
@@ -7478,6 +8354,12 @@
    "role": null,
    "date": null
   },
+  "q_events.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_exo_found.dialog": {
    "reviewed": false,
    "by": null,
@@ -7556,6 +8438,12 @@
    "role": null,
    "date": null
   },
+  "q_launches.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_light_moon.dialog": {
    "reviewed": false,
    "by": null,
@@ -7569,6 +8457,12 @@
    "date": null
   },
   "q_light_year.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_live.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -7730,6 +8624,12 @@
    "role": null,
    "date": null
   },
+  "q_people.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_planet_backwards.dialog": {
    "reviewed": false,
    "by": null,
@@ -7815,6 +8715,12 @@
    "date": null
   },
   "q_planets.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_probes.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -9026,6 +9932,12 @@
    "role": null,
    "date": null
   },
+  "title_events.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_find.dialog": {
    "reviewed": false,
    "by": null,
@@ -9033,6 +9945,18 @@
    "date": null
   },
   "title_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_launches.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_live.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -9062,7 +9986,19 @@
    "role": null,
    "date": null
   },
+  "title_people.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_planets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_probes.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -9916,6 +10852,12 @@
    "role": null,
    "date": null
   },
+  "decimal_sep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dir_e.dialog": {
    "reviewed": false,
    "by": null,
@@ -9964,6 +10906,18 @@
    "role": null,
    "date": null
   },
+  "dist_billion.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dist_million.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dur_hour.dialog": {
    "reviewed": false,
    "by": null,
@@ -9983,6 +10937,12 @@
    "date": null
   },
   "dur_minutes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dur_seconds.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -10043,6 +11003,96 @@
    "date": null
   },
   "eclipse_sun_total.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_moon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_sun.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_evening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_morning.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_equinox.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_moon_near.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_opposition.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_pair.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_shower.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_long.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_short.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_supermoon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_none.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -10157,6 +11207,12 @@
    "date": null
   },
   "full_was.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "happening.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -10486,7 +11542,61 @@
    "role": null,
    "date": null
   },
+  "launch_crewed.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_day.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_exact.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launches.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "lesson.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_next.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_where.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -10889,6 +11999,24 @@
    "date": null
   },
   "new_next_night.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_source.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -11980,6 +13108,30 @@
    "role": null,
    "date": null
   },
+  "people.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_count.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_tiangong.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "picture_blue_marble.dialog": {
    "reviewed": false,
    "by": null,
@@ -12100,6 +13252,198 @@
    "role": null,
    "date": null
   },
+  "probe_europa_clipper.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_europa_clipper_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_europa_clipper.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_juice.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_jwst.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_new_horizons.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_parker.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_psyche.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_where.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_more.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_source.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "progress.intent": {
    "reviewed": false,
    "by": null,
@@ -12196,6 +13540,12 @@
    "role": null,
    "date": null
   },
+  "q_events.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_exo_found.dialog": {
    "reviewed": false,
    "by": null,
@@ -12274,6 +13624,12 @@
    "role": null,
    "date": null
   },
+  "q_launches.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_light_moon.dialog": {
    "reviewed": false,
    "by": null,
@@ -12287,6 +13643,12 @@
    "date": null
   },
   "q_light_year.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_live.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -12448,6 +13810,12 @@
    "role": null,
    "date": null
   },
+  "q_people.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_planet_backwards.dialog": {
    "reviewed": false,
    "by": null,
@@ -12533,6 +13901,12 @@
    "date": null
   },
   "q_planets.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_probes.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -13744,6 +15118,12 @@
    "role": null,
    "date": null
   },
+  "title_events.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_find.dialog": {
    "reviewed": false,
    "by": null,
@@ -13751,6 +15131,18 @@
    "date": null
   },
   "title_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_launches.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_live.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -13780,7 +15172,19 @@
    "role": null,
    "date": null
   },
+  "title_people.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_planets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_probes.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -14634,6 +16038,12 @@
    "role": null,
    "date": null
   },
+  "decimal_sep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dir_e.dialog": {
    "reviewed": false,
    "by": null,
@@ -14682,6 +16092,18 @@
    "role": null,
    "date": null
   },
+  "dist_billion.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dist_million.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dur_hour.dialog": {
    "reviewed": false,
    "by": null,
@@ -14701,6 +16123,12 @@
    "date": null
   },
   "dur_minutes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dur_seconds.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -14761,6 +16189,96 @@
    "date": null
   },
   "eclipse_sun_total.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_moon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_sun.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_evening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_morning.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_equinox.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_moon_near.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_opposition.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_pair.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_shower.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_long.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_short.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_supermoon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_none.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -14875,6 +16393,12 @@
    "date": null
   },
   "full_was.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "happening.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -15204,7 +16728,61 @@
    "role": null,
    "date": null
   },
+  "launch_crewed.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_day.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_exact.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launches.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "lesson.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_next.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_where.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -15607,6 +17185,24 @@
    "date": null
   },
   "new_next_night.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_source.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -16698,6 +18294,30 @@
    "role": null,
    "date": null
   },
+  "people.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_count.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_tiangong.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "picture_blue_marble.dialog": {
    "reviewed": false,
    "by": null,
@@ -16818,6 +18438,198 @@
    "role": null,
    "date": null
   },
+  "probe_europa_clipper.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_europa_clipper_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_europa_clipper.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_juice.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_jwst.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_new_horizons.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_parker.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_psyche.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_where.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_more.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_source.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "progress.intent": {
    "reviewed": false,
    "by": null,
@@ -16914,6 +18726,12 @@
    "role": null,
    "date": null
   },
+  "q_events.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_exo_found.dialog": {
    "reviewed": false,
    "by": null,
@@ -16992,6 +18810,12 @@
    "role": null,
    "date": null
   },
+  "q_launches.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_light_moon.dialog": {
    "reviewed": false,
    "by": null,
@@ -17005,6 +18829,12 @@
    "date": null
   },
   "q_light_year.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_live.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -17166,6 +18996,12 @@
    "role": null,
    "date": null
   },
+  "q_people.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_planet_backwards.dialog": {
    "reviewed": false,
    "by": null,
@@ -17251,6 +19087,12 @@
    "date": null
   },
   "q_planets.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_probes.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -18462,6 +20304,12 @@
    "role": null,
    "date": null
   },
+  "title_events.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_find.dialog": {
    "reviewed": false,
    "by": null,
@@ -18469,6 +20317,18 @@
    "date": null
   },
   "title_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_launches.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_live.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -18498,7 +20358,19 @@
    "role": null,
    "date": null
   },
+  "title_people.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_planets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_probes.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -19352,6 +21224,12 @@
    "role": null,
    "date": null
   },
+  "decimal_sep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dir_e.dialog": {
    "reviewed": false,
    "by": null,
@@ -19400,6 +21278,18 @@
    "role": null,
    "date": null
   },
+  "dist_billion.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dist_million.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dur_hour.dialog": {
    "reviewed": false,
    "by": null,
@@ -19419,6 +21309,12 @@
    "date": null
   },
   "dur_minutes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dur_seconds.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -19479,6 +21375,96 @@
    "date": null
   },
   "eclipse_sun_total.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_moon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_sun.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_evening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_morning.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_equinox.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_moon_near.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_opposition.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_pair.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_shower.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_long.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_short.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_supermoon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_none.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -19593,6 +21579,12 @@
    "date": null
   },
   "full_was.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "happening.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -19922,7 +21914,61 @@
    "role": null,
    "date": null
   },
+  "launch_crewed.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_day.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_exact.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launches.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "lesson.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_next.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_where.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -20325,6 +22371,24 @@
    "date": null
   },
   "new_next_night.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_source.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -21416,6 +23480,30 @@
    "role": null,
    "date": null
   },
+  "people.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_count.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_tiangong.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "picture_blue_marble.dialog": {
    "reviewed": false,
    "by": null,
@@ -21536,6 +23624,198 @@
    "role": null,
    "date": null
   },
+  "probe_europa_clipper.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_europa_clipper_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_europa_clipper.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_juice.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_jwst.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_new_horizons.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_parker.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_psyche.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_where.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_more.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_source.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "progress.intent": {
    "reviewed": false,
    "by": null,
@@ -21632,6 +23912,12 @@
    "role": null,
    "date": null
   },
+  "q_events.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_exo_found.dialog": {
    "reviewed": false,
    "by": null,
@@ -21710,6 +23996,12 @@
    "role": null,
    "date": null
   },
+  "q_launches.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_light_moon.dialog": {
    "reviewed": false,
    "by": null,
@@ -21723,6 +24015,12 @@
    "date": null
   },
   "q_light_year.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_live.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -21884,6 +24182,12 @@
    "role": null,
    "date": null
   },
+  "q_people.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_planet_backwards.dialog": {
    "reviewed": false,
    "by": null,
@@ -21969,6 +24273,12 @@
    "date": null
   },
   "q_planets.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_probes.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -23180,6 +25490,12 @@
    "role": null,
    "date": null
   },
+  "title_events.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_find.dialog": {
    "reviewed": false,
    "by": null,
@@ -23187,6 +25503,18 @@
    "date": null
   },
   "title_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_launches.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_live.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -23216,7 +25544,19 @@
    "role": null,
    "date": null
   },
+  "title_people.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_planets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_probes.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -24070,6 +26410,12 @@
    "role": null,
    "date": null
   },
+  "decimal_sep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dir_e.dialog": {
    "reviewed": false,
    "by": null,
@@ -24118,6 +26464,18 @@
    "role": null,
    "date": null
   },
+  "dist_billion.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dist_million.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dur_hour.dialog": {
    "reviewed": false,
    "by": null,
@@ -24137,6 +26495,12 @@
    "date": null
   },
   "dur_minutes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dur_seconds.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -24197,6 +26561,96 @@
    "date": null
   },
   "eclipse_sun_total.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_moon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_sun.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_evening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_morning.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_equinox.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_moon_near.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_opposition.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_pair.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_shower.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_long.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_short.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_supermoon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_none.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -24311,6 +26765,12 @@
    "date": null
   },
   "full_was.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "happening.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -24640,7 +27100,61 @@
    "role": null,
    "date": null
   },
+  "launch_crewed.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_day.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_exact.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launches.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "lesson.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_next.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_where.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -25043,6 +27557,24 @@
    "date": null
   },
   "new_next_night.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_source.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -26134,6 +28666,30 @@
    "role": null,
    "date": null
   },
+  "people.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_count.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_tiangong.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "picture_blue_marble.dialog": {
    "reviewed": false,
    "by": null,
@@ -26254,6 +28810,198 @@
    "role": null,
    "date": null
   },
+  "probe_europa_clipper.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_europa_clipper_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_europa_clipper.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_juice.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_jwst.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_new_horizons.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_parker.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_psyche.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_where.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_more.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_source.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "progress.intent": {
    "reviewed": false,
    "by": null,
@@ -26350,6 +29098,12 @@
    "role": null,
    "date": null
   },
+  "q_events.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_exo_found.dialog": {
    "reviewed": false,
    "by": null,
@@ -26428,6 +29182,12 @@
    "role": null,
    "date": null
   },
+  "q_launches.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_light_moon.dialog": {
    "reviewed": false,
    "by": null,
@@ -26441,6 +29201,12 @@
    "date": null
   },
   "q_light_year.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_live.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -26602,6 +29368,12 @@
    "role": null,
    "date": null
   },
+  "q_people.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_planet_backwards.dialog": {
    "reviewed": false,
    "by": null,
@@ -26687,6 +29459,12 @@
    "date": null
   },
   "q_planets.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_probes.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -27898,6 +30676,12 @@
    "role": null,
    "date": null
   },
+  "title_events.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_find.dialog": {
    "reviewed": false,
    "by": null,
@@ -27905,6 +30689,18 @@
    "date": null
   },
   "title_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_launches.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_live.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -27934,7 +30730,19 @@
    "role": null,
    "date": null
   },
+  "title_people.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_planets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_probes.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -28788,6 +31596,12 @@
    "role": null,
    "date": null
   },
+  "decimal_sep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dir_e.dialog": {
    "reviewed": false,
    "by": null,
@@ -28836,6 +31650,18 @@
    "role": null,
    "date": null
   },
+  "dist_billion.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dist_million.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dur_hour.dialog": {
    "reviewed": false,
    "by": null,
@@ -28855,6 +31681,12 @@
    "date": null
   },
   "dur_minutes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dur_seconds.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -28915,6 +31747,96 @@
    "date": null
   },
   "eclipse_sun_total.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_moon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_sun.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_evening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_morning.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_equinox.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_moon_near.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_opposition.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_pair.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_shower.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_long.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_short.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_supermoon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_none.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -29029,6 +31951,12 @@
    "date": null
   },
   "full_was.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "happening.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -29358,7 +32286,61 @@
    "role": null,
    "date": null
   },
+  "launch_crewed.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_day.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_exact.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launches.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "lesson.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_next.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_where.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -29761,6 +32743,24 @@
    "date": null
   },
   "new_next_night.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_source.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -30852,6 +33852,30 @@
    "role": null,
    "date": null
   },
+  "people.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_count.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_tiangong.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "picture_blue_marble.dialog": {
    "reviewed": false,
    "by": null,
@@ -30972,6 +33996,198 @@
    "role": null,
    "date": null
   },
+  "probe_europa_clipper.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_europa_clipper_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_europa_clipper.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_juice.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_jwst.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_new_horizons.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_parker.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_psyche.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_where.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_more.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_source.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "progress.intent": {
    "reviewed": false,
    "by": null,
@@ -31068,6 +34284,12 @@
    "role": null,
    "date": null
   },
+  "q_events.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_exo_found.dialog": {
    "reviewed": false,
    "by": null,
@@ -31146,6 +34368,12 @@
    "role": null,
    "date": null
   },
+  "q_launches.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_light_moon.dialog": {
    "reviewed": false,
    "by": null,
@@ -31159,6 +34387,12 @@
    "date": null
   },
   "q_light_year.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_live.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -31320,6 +34554,12 @@
    "role": null,
    "date": null
   },
+  "q_people.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_planet_backwards.dialog": {
    "reviewed": false,
    "by": null,
@@ -31405,6 +34645,12 @@
    "date": null
   },
   "q_planets.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_probes.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -32616,6 +35862,12 @@
    "role": null,
    "date": null
   },
+  "title_events.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_find.dialog": {
    "reviewed": false,
    "by": null,
@@ -32623,6 +35875,18 @@
    "date": null
   },
   "title_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_launches.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_live.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -32652,7 +35916,19 @@
    "role": null,
    "date": null
   },
+  "title_people.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_planets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_probes.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -33506,6 +36782,12 @@
    "role": null,
    "date": null
   },
+  "decimal_sep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dir_e.dialog": {
    "reviewed": false,
    "by": null,
@@ -33554,6 +36836,18 @@
    "role": null,
    "date": null
   },
+  "dist_billion.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dist_million.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dur_hour.dialog": {
    "reviewed": false,
    "by": null,
@@ -33573,6 +36867,12 @@
    "date": null
   },
   "dur_minutes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dur_seconds.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -33633,6 +36933,96 @@
    "date": null
   },
   "eclipse_sun_total.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_moon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_sun.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_evening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_morning.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_equinox.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_moon_near.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_opposition.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_pair.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_shower.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_long.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_short.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_supermoon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_none.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -33747,6 +37137,12 @@
    "date": null
   },
   "full_was.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "happening.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -34076,7 +37472,61 @@
    "role": null,
    "date": null
   },
+  "launch_crewed.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_day.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_exact.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launches.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "lesson.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_next.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_where.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -34479,6 +37929,24 @@
    "date": null
   },
   "new_next_night.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_source.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -35570,6 +39038,30 @@
    "role": null,
    "date": null
   },
+  "people.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_count.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_tiangong.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "picture_blue_marble.dialog": {
    "reviewed": false,
    "by": null,
@@ -35690,6 +39182,198 @@
    "role": null,
    "date": null
   },
+  "probe_europa_clipper.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_europa_clipper_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_europa_clipper.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_juice.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_jwst.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_new_horizons.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_parker.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_psyche.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_where.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_more.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_source.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "progress.intent": {
    "reviewed": false,
    "by": null,
@@ -35786,6 +39470,12 @@
    "role": null,
    "date": null
   },
+  "q_events.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_exo_found.dialog": {
    "reviewed": false,
    "by": null,
@@ -35864,6 +39554,12 @@
    "role": null,
    "date": null
   },
+  "q_launches.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_light_moon.dialog": {
    "reviewed": false,
    "by": null,
@@ -35877,6 +39573,12 @@
    "date": null
   },
   "q_light_year.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_live.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -36038,6 +39740,12 @@
    "role": null,
    "date": null
   },
+  "q_people.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_planet_backwards.dialog": {
    "reviewed": false,
    "by": null,
@@ -36123,6 +39831,12 @@
    "date": null
   },
   "q_planets.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_probes.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -37334,6 +41048,12 @@
    "role": null,
    "date": null
   },
+  "title_events.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_find.dialog": {
    "reviewed": false,
    "by": null,
@@ -37341,6 +41061,18 @@
    "date": null
   },
   "title_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_launches.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_live.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -37370,7 +41102,19 @@
    "role": null,
    "date": null
   },
+  "title_people.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_planets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_probes.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -38224,6 +41968,12 @@
    "role": null,
    "date": null
   },
+  "decimal_sep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dir_e.dialog": {
    "reviewed": false,
    "by": null,
@@ -38272,6 +42022,18 @@
    "role": null,
    "date": null
   },
+  "dist_billion.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dist_million.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dur_hour.dialog": {
    "reviewed": false,
    "by": null,
@@ -38291,6 +42053,12 @@
    "date": null
   },
   "dur_minutes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dur_seconds.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -38351,6 +42119,96 @@
    "date": null
   },
   "eclipse_sun_total.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_moon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_sun.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_evening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_morning.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_equinox.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_moon_near.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_opposition.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_pair.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_shower.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_long.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_short.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_supermoon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_none.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -38465,6 +42323,12 @@
    "date": null
   },
   "full_was.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "happening.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -38794,7 +42658,61 @@
    "role": null,
    "date": null
   },
+  "launch_crewed.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_day.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_exact.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launches.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "lesson.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_next.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_where.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -39197,6 +43115,24 @@
    "date": null
   },
   "new_next_night.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_source.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -40288,6 +44224,30 @@
    "role": null,
    "date": null
   },
+  "people.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_count.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_tiangong.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "picture_blue_marble.dialog": {
    "reviewed": false,
    "by": null,
@@ -40408,6 +44368,198 @@
    "role": null,
    "date": null
   },
+  "probe_europa_clipper.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_europa_clipper_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_europa_clipper.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_juice.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_jwst.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_new_horizons.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_parker.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_psyche.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_where.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_more.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_source.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "progress.intent": {
    "reviewed": false,
    "by": null,
@@ -40504,6 +44656,12 @@
    "role": null,
    "date": null
   },
+  "q_events.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_exo_found.dialog": {
    "reviewed": false,
    "by": null,
@@ -40582,6 +44740,12 @@
    "role": null,
    "date": null
   },
+  "q_launches.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_light_moon.dialog": {
    "reviewed": false,
    "by": null,
@@ -40595,6 +44759,12 @@
    "date": null
   },
   "q_light_year.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_live.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -40756,6 +44926,12 @@
    "role": null,
    "date": null
   },
+  "q_people.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_planet_backwards.dialog": {
    "reviewed": false,
    "by": null,
@@ -40841,6 +45017,12 @@
    "date": null
   },
   "q_planets.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_probes.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -42052,6 +46234,12 @@
    "role": null,
    "date": null
   },
+  "title_events.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_find.dialog": {
    "reviewed": false,
    "by": null,
@@ -42059,6 +46247,18 @@
    "date": null
   },
   "title_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_launches.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_live.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -42088,7 +46288,19 @@
    "role": null,
    "date": null
   },
+  "title_people.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_planets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_probes.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -42942,6 +47154,12 @@
    "role": null,
    "date": null
   },
+  "decimal_sep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dir_e.dialog": {
    "reviewed": false,
    "by": null,
@@ -42990,6 +47208,18 @@
    "role": null,
    "date": null
   },
+  "dist_billion.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dist_million.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dur_hour.dialog": {
    "reviewed": false,
    "by": null,
@@ -43009,6 +47239,12 @@
    "date": null
   },
   "dur_minutes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dur_seconds.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -43069,6 +47305,96 @@
    "date": null
   },
   "eclipse_sun_total.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_moon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_sun.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_evening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_morning.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_equinox.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_moon_near.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_opposition.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_pair.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_shower.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_long.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_short.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_supermoon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_none.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -43183,6 +47509,12 @@
    "date": null
   },
   "full_was.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "happening.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -43512,7 +47844,61 @@
    "role": null,
    "date": null
   },
+  "launch_crewed.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_day.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_exact.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launches.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "lesson.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_next.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_where.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -43915,6 +48301,24 @@
    "date": null
   },
   "new_next_night.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_source.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -45006,6 +49410,30 @@
    "role": null,
    "date": null
   },
+  "people.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_count.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_tiangong.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "picture_blue_marble.dialog": {
    "reviewed": false,
    "by": null,
@@ -45126,6 +49554,198 @@
    "role": null,
    "date": null
   },
+  "probe_europa_clipper.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_europa_clipper_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_europa_clipper.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_juice.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_jwst.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_new_horizons.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_parker.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_psyche.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_where.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_more.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_source.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "progress.intent": {
    "reviewed": false,
    "by": null,
@@ -45222,6 +49842,12 @@
    "role": null,
    "date": null
   },
+  "q_events.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_exo_found.dialog": {
    "reviewed": false,
    "by": null,
@@ -45300,6 +49926,12 @@
    "role": null,
    "date": null
   },
+  "q_launches.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_light_moon.dialog": {
    "reviewed": false,
    "by": null,
@@ -45313,6 +49945,12 @@
    "date": null
   },
   "q_light_year.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_live.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -45474,6 +50112,12 @@
    "role": null,
    "date": null
   },
+  "q_people.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_planet_backwards.dialog": {
    "reviewed": false,
    "by": null,
@@ -45559,6 +50203,12 @@
    "date": null
   },
   "q_planets.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_probes.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -46770,6 +51420,12 @@
    "role": null,
    "date": null
   },
+  "title_events.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_find.dialog": {
    "reviewed": false,
    "by": null,
@@ -46777,6 +51433,18 @@
    "date": null
   },
   "title_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_launches.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_live.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -46806,7 +51474,19 @@
    "role": null,
    "date": null
   },
+  "title_people.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_planets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_probes.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -47660,6 +52340,12 @@
    "role": null,
    "date": null
   },
+  "decimal_sep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dir_e.dialog": {
    "reviewed": false,
    "by": null,
@@ -47708,6 +52394,18 @@
    "role": null,
    "date": null
   },
+  "dist_billion.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dist_million.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dur_hour.dialog": {
    "reviewed": false,
    "by": null,
@@ -47727,6 +52425,12 @@
    "date": null
   },
   "dur_minutes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dur_seconds.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -47787,6 +52491,96 @@
    "date": null
   },
   "eclipse_sun_total.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_moon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_sun.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_evening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_morning.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_equinox.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_moon_near.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_opposition.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_pair.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_shower.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_long.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_short.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_supermoon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_none.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -47901,6 +52695,12 @@
    "date": null
   },
   "full_was.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "happening.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -48230,7 +53030,61 @@
    "role": null,
    "date": null
   },
+  "launch_crewed.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_day.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_exact.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launches.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "lesson.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_next.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_where.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -48633,6 +53487,24 @@
    "date": null
   },
   "new_next_night.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_source.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -49724,6 +54596,30 @@
    "role": null,
    "date": null
   },
+  "people.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_count.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_tiangong.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "picture_blue_marble.dialog": {
    "reviewed": false,
    "by": null,
@@ -49844,6 +54740,198 @@
    "role": null,
    "date": null
   },
+  "probe_europa_clipper.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_europa_clipper_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_europa_clipper.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_juice.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_jwst.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_new_horizons.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_parker.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_psyche.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_where.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_more.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_source.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "progress.intent": {
    "reviewed": false,
    "by": null,
@@ -49940,6 +55028,12 @@
    "role": null,
    "date": null
   },
+  "q_events.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_exo_found.dialog": {
    "reviewed": false,
    "by": null,
@@ -50018,6 +55112,12 @@
    "role": null,
    "date": null
   },
+  "q_launches.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_light_moon.dialog": {
    "reviewed": false,
    "by": null,
@@ -50031,6 +55131,12 @@
    "date": null
   },
   "q_light_year.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_live.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -50192,6 +55298,12 @@
    "role": null,
    "date": null
   },
+  "q_people.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_planet_backwards.dialog": {
    "reviewed": false,
    "by": null,
@@ -50277,6 +55389,12 @@
    "date": null
   },
   "q_planets.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_probes.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -51488,6 +56606,12 @@
    "role": null,
    "date": null
   },
+  "title_events.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_find.dialog": {
    "reviewed": false,
    "by": null,
@@ -51495,6 +56619,18 @@
    "date": null
   },
   "title_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_launches.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_live.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -51524,7 +56660,19 @@
    "role": null,
    "date": null
   },
+  "title_people.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_planets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_probes.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -52378,6 +57526,12 @@
    "role": null,
    "date": null
   },
+  "decimal_sep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dir_e.dialog": {
    "reviewed": false,
    "by": null,
@@ -52426,6 +57580,18 @@
    "role": null,
    "date": null
   },
+  "dist_billion.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dist_million.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dur_hour.dialog": {
    "reviewed": false,
    "by": null,
@@ -52445,6 +57611,12 @@
    "date": null
   },
   "dur_minutes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dur_seconds.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -52505,6 +57677,96 @@
    "date": null
   },
   "eclipse_sun_total.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_moon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_sun.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_evening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_morning.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_equinox.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_moon_near.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_opposition.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_pair.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_shower.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_long.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_short.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_supermoon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_none.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -52619,6 +57881,12 @@
    "date": null
   },
   "full_was.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "happening.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -52948,7 +58216,61 @@
    "role": null,
    "date": null
   },
+  "launch_crewed.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_day.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_exact.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launches.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "lesson.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_next.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_where.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -53351,6 +58673,24 @@
    "date": null
   },
   "new_next_night.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_source.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -54442,6 +59782,30 @@
    "role": null,
    "date": null
   },
+  "people.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_count.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_tiangong.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "picture_blue_marble.dialog": {
    "reviewed": false,
    "by": null,
@@ -54562,6 +59926,198 @@
    "role": null,
    "date": null
   },
+  "probe_europa_clipper.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_europa_clipper_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_europa_clipper.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_juice.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_jwst.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_new_horizons.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_parker.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_psyche.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_where.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_more.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_source.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "progress.intent": {
    "reviewed": false,
    "by": null,
@@ -54658,6 +60214,12 @@
    "role": null,
    "date": null
   },
+  "q_events.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_exo_found.dialog": {
    "reviewed": false,
    "by": null,
@@ -54736,6 +60298,12 @@
    "role": null,
    "date": null
   },
+  "q_launches.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_light_moon.dialog": {
    "reviewed": false,
    "by": null,
@@ -54749,6 +60317,12 @@
    "date": null
   },
   "q_light_year.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_live.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -54910,6 +60484,12 @@
    "role": null,
    "date": null
   },
+  "q_people.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_planet_backwards.dialog": {
    "reviewed": false,
    "by": null,
@@ -54995,6 +60575,12 @@
    "date": null
   },
   "q_planets.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_probes.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -56206,6 +61792,12 @@
    "role": null,
    "date": null
   },
+  "title_events.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_find.dialog": {
    "reviewed": false,
    "by": null,
@@ -56213,6 +61805,18 @@
    "date": null
   },
   "title_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_launches.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_live.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -56242,7 +61846,19 @@
    "role": null,
    "date": null
   },
+  "title_people.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_planets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_probes.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -57096,6 +62712,12 @@
    "role": null,
    "date": null
   },
+  "decimal_sep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dir_e.dialog": {
    "reviewed": false,
    "by": null,
@@ -57144,6 +62766,18 @@
    "role": null,
    "date": null
   },
+  "dist_billion.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dist_million.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dur_hour.dialog": {
    "reviewed": false,
    "by": null,
@@ -57163,6 +62797,12 @@
    "date": null
   },
   "dur_minutes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dur_seconds.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -57223,6 +62863,96 @@
    "date": null
   },
   "eclipse_sun_total.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_moon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_sun.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_evening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_morning.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_equinox.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_moon_near.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_opposition.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_pair.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_shower.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_long.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_short.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_supermoon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_none.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -57337,6 +63067,12 @@
    "date": null
   },
   "full_was.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "happening.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -57666,7 +63402,61 @@
    "role": null,
    "date": null
   },
+  "launch_crewed.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_day.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_exact.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launches.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "lesson.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_next.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_where.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -58069,6 +63859,24 @@
    "date": null
   },
   "new_next_night.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_source.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -59160,6 +64968,30 @@
    "role": null,
    "date": null
   },
+  "people.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_count.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_tiangong.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "picture_blue_marble.dialog": {
    "reviewed": false,
    "by": null,
@@ -59280,6 +65112,198 @@
    "role": null,
    "date": null
   },
+  "probe_europa_clipper.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_europa_clipper_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_europa_clipper.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_juice.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_jwst.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_new_horizons.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_parker.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_psyche.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_where.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_more.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_source.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "progress.intent": {
    "reviewed": false,
    "by": null,
@@ -59376,6 +65400,12 @@
    "role": null,
    "date": null
   },
+  "q_events.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_exo_found.dialog": {
    "reviewed": false,
    "by": null,
@@ -59454,6 +65484,12 @@
    "role": null,
    "date": null
   },
+  "q_launches.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_light_moon.dialog": {
    "reviewed": false,
    "by": null,
@@ -59467,6 +65503,12 @@
    "date": null
   },
   "q_light_year.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_live.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -59628,6 +65670,12 @@
    "role": null,
    "date": null
   },
+  "q_people.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_planet_backwards.dialog": {
    "reviewed": false,
    "by": null,
@@ -59713,6 +65761,12 @@
    "date": null
   },
   "q_planets.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_probes.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -60924,6 +66978,12 @@
    "role": null,
    "date": null
   },
+  "title_events.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_find.dialog": {
    "reviewed": false,
    "by": null,
@@ -60931,6 +66991,18 @@
    "date": null
   },
   "title_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_launches.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_live.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -60960,7 +67032,19 @@
    "role": null,
    "date": null
   },
+  "title_people.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_planets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_probes.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -61814,6 +67898,12 @@
    "role": null,
    "date": null
   },
+  "decimal_sep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dir_e.dialog": {
    "reviewed": false,
    "by": null,
@@ -61862,6 +67952,18 @@
    "role": null,
    "date": null
   },
+  "dist_billion.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dist_million.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "dur_hour.dialog": {
    "reviewed": false,
    "by": null,
@@ -61881,6 +67983,12 @@
    "date": null
   },
   "dur_minutes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "dur_seconds.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -61941,6 +68049,96 @@
    "date": null
   },
   "eclipse_sun_total.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_moon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_eclipse_sun.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_evening.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_elong_morning.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_equinox.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_moon_near.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_opposition.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_pair.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_shower.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_long.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_solstice_short.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "ev_supermoon.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "events_none.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -62055,6 +68253,12 @@
    "date": null
   },
   "full_was.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "happening.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -62384,7 +68588,61 @@
    "role": null,
    "date": null
   },
+  "launch_crewed.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_day.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launch_exact.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "launches.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "lesson.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_next.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "live_where.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -62787,6 +69045,24 @@
    "date": null
   },
   "new_next_night.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "news_source.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -63878,6 +70154,30 @@
    "role": null,
    "date": null
   },
+  "people.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_count.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "people_tiangong.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "picture_blue_marble.dialog": {
    "reviewed": false,
    "by": null,
@@ -63998,6 +70298,198 @@
    "role": null,
    "date": null
   },
+  "probe_europa_clipper.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_europa_clipper_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_juice_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_jwst_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_mars.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_europa_clipper.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_juice.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_jwst.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_new_horizons.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_parker.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_psyche.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_name_voyager_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_new_horizons_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_parker_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_psyche_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_1_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_voyager_2_what.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probe_where.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_more.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_no_net.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_off.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "probes_source.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "progress.intent": {
    "reviewed": false,
    "by": null,
@@ -64094,6 +70586,12 @@
    "role": null,
    "date": null
   },
+  "q_events.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_exo_found.dialog": {
    "reviewed": false,
    "by": null,
@@ -64172,6 +70670,12 @@
    "role": null,
    "date": null
   },
+  "q_launches.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_light_moon.dialog": {
    "reviewed": false,
    "by": null,
@@ -64185,6 +70689,12 @@
    "date": null
   },
   "q_light_year.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_live.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -64346,6 +70856,12 @@
    "role": null,
    "date": null
   },
+  "q_people.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_planet_backwards.dialog": {
    "reviewed": false,
    "by": null,
@@ -64431,6 +70947,12 @@
    "date": null
   },
   "q_planets.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "q_probes.voc": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -65642,6 +72164,12 @@
    "role": null,
    "date": null
   },
+  "title_events.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_find.dialog": {
    "reviewed": false,
    "by": null,
@@ -65649,6 +72177,18 @@
    "date": null
   },
   "title_iss.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_launches.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_live.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -65678,7 +72218,19 @@
    "role": null,
    "date": null
   },
+  "title_people.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "title_planets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_probes.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,

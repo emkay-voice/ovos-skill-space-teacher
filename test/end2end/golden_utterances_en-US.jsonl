@@ -4,15 +4,24 @@
 {"utterance": "when is the next eclipse", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "when is the next solar eclipse", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "when is the next lunar eclipse", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "what's happening in the sky", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "events.intent", "machine_generated": true}
+{"utterance": "what's happening in the sky this month", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "events.intent", "machine_generated": true}
+{"utterance": "what's coming up in the sky", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "events.intent", "machine_generated": true}
 {"utterance": "what can i find in the sky tonight", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "let's go out and find something in the sky", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "help me find something in the sky", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "when can i see the space station", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
 {"utterance": "when does the iss fly over", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
 {"utterance": "can i see the space station tonight", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
+{"utterance": "when is the next rocket launch", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "launches.intent", "machine_generated": true}
+{"utterance": "what's happening in space", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "launches.intent", "machine_generated": true}
+{"utterance": "tell me about rocket launches", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "launches.intent", "machine_generated": true}
 {"utterance": "teach me about space", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "teach me astronomy", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "start the space teacher", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "what's on nasa tv", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "live.intent", "machine_generated": true}
+{"utterance": "is anything live from space", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "live.intent", "machine_generated": true}
+{"utterance": "what is nasa streaming", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "live.intent", "machine_generated": true}
 {"utterance": "show me the star map", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
 {"utterance": "show me the stars", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
 {"utterance": "show me the sky", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
@@ -22,9 +31,15 @@
 {"utterance": "what phase is the moon in", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
 {"utterance": "what does the moon look like tonight", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
 {"utterance": "when is the next full moon", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "who is in space right now", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "people.intent", "machine_generated": true}
+{"utterance": "who is on the space station", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "people.intent", "machine_generated": true}
+{"utterance": "how many people are in space", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "people.intent", "machine_generated": true}
 {"utterance": "which planets can I see tonight", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
 {"utterance": "what planets can I see", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
 {"utterance": "can I see jupiter tonight", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "where is voyager 1", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "probes.intent", "machine_generated": true}
+{"utterance": "where are the space probes", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "probes.intent", "machine_generated": true}
+{"utterance": "how far away is voyager", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "probes.intent", "machine_generated": true}
 {"utterance": "what have we gone through in the space teacher", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
 {"utterance": "what have i learned about space", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
 {"utterance": "what is my star sign", "lang": "en-US", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sign.intent", "machine_generated": true}

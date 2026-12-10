@@ -36,15 +36,15 @@ from ovos_teacher_core.speech import Renderer, Said
 from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
 
-from . import board, iss, sky, starmap
+from . import board, events, iss, sky, spacenews, starmap
 from .engines import ASK, ORDER, TOPICS, all_engines, level_for, level_of
 
 #: the questions, most particular first: the first whose phrases are in the
 #: sentence answers it ("when is the next full moon" is about the full moon,
 #: not the Moon in general)
-ASKS = ("q_sun_sign", "q_iss", "q_eclipse_sun", "q_eclipse_moon", "q_eclipse", "q_meteors", "q_full_moon",
-        "q_new_moon", "q_moon_phase", "q_moon", "q_sunrise", "q_sunset", "q_daylength", "q_map", "q_planets",
-        "q_tonight")
+ASKS = ("q_sun_sign", "q_people", "q_iss", "q_live", "q_launches", "q_probes", "q_events", "q_eclipse_sun",
+        "q_eclipse_moon", "q_eclipse", "q_meteors", "q_full_moon", "q_new_moon", "q_moon_phase", "q_moon",
+        "q_sunrise", "q_sunset", "q_daylength", "q_map", "q_planets", "q_tonight")
 FAINT = ("uranus", "neptune")
 #: how sure the teacher is that a question is its own – high: the sky here is
 #: worked out, Wikipedia can't know it
@@ -60,6 +60,10 @@ PICTURE_CREDITS = {"blue_marble": "NASA", "earthrise": "NASA", "pale_blue_dot": 
 CALM_EVERY, CALM_TICKS = 300, 36
 #: how many days ahead the space station's passes are looked for
 ISS_DAYS = 3
+#: the probes, farthest first, and the Mars rovers (worked out offline)
+PROBE_ORDER = tuple(spacenews.PROBES) + ("mars",)
+#: "what's happening in the sky": how far ahead, and how many events at most
+EVENT_DAYS, EVENT_MAX = 31, 6
 
 
 def _norm(text: str) -> str:
@@ -119,7 +123,7 @@ class SpaceTeacherSkill(TeacherSkill):
     def initialize(self):
         super().initialize()
         self.clock = None           # a fixed "now" for tests, the guide and demos
-        for name in ("tonight", "sun", "moon", "planets", "meteors", "eclipse", "map", "sign", "iss"):
+        for name in ("tonight", "sun", "moon", "planets", "meteors", "eclipse", "map", "sign", "iss", "events", "launches", "people", "live", "probes"):
             self.register_intent_file(f"{name}.intent", self.handle_sky)
         self.register_intent_file("find.intent", self.handle_find)
         self.register_intent_file("calm.intent", self.handle_calm)
@@ -163,7 +167,7 @@ class SpaceTeacherSkill(TeacherSkill):
         return self._renderers[lang]
 
     #: fields whose value is an id said with a word from the texts
-    FIELD_WORDS = {"planet": "name_", "dir": "dir_", "best_dir": "dir_", "from_dir": "dir_", "to_dir": "dir_",
+    FIELD_WORDS = {"planet": "name_", "dir": "dir_", "best_dir": "dir_", "from_dir": "dir_", "to_dir": "dir_", "other": "name_",
                    "height": "height_",
                    "shower": "shower_", "at_start": "", "con": "con_"}
 
@@ -217,6 +221,8 @@ class SpaceTeacherSkill(TeacherSkill):
         return Said(written)
 
     def duration_words(self, length: dt.timedelta, r: Renderer) -> str:
+        if length.total_seconds() < 59.5 and r.has("dur_seconds"):
+            return r.line("dur_seconds", {"n": max(1, int(round(length.total_seconds())))})
         minutes = int(round(length.total_seconds() / 60))
         h, m = divmod(minutes, 60)
         parts = []
@@ -305,6 +311,16 @@ class SpaceTeacherSkill(TeacherSkill):
             return self.sign_answer(place, now, r)
         if kind == "q_iss":
             return self.iss_answer(place, now, r)
+        if kind == "q_events":
+            return self.events_answer(place, now, r)
+        if kind == "q_launches":
+            return self.launches_answer(place, now, r)
+        if kind == "q_people":
+            return self.people_answer(place, now, r)
+        if kind == "q_live":
+            return self.live_answer(place, now, r)
+        if kind == "q_probes":
+            return self.probes_answer(utterance, place, now, r)
         if kind == "q_tonight":
             return self.tonight(place, now, r)
         if kind == "q_planets":
@@ -636,6 +652,133 @@ class SpaceTeacherSkill(TeacherSkill):
         when = dt.datetime(peak.year, peak.month, peak.day, 1, tzinfo=place.tz)
         return sky.ShowerNight(s, peak, active, sky.moon_now(when).lit)
 
+    # what's happening in the sky in the coming weeks – offline
+    def events_answer(self, place, now, r) -> Answer:
+        today = now.date()
+        a = Answer(r.pair("title_events")[1], place.name)
+        found = events.coming(place, now, EVENT_DAYS)[:EVENT_MAX]
+        if not found:
+            return a.add(self.line(r, "events_none", {"days": EVENT_DAYS}, today))
+        a.add(self.line(r, "events_intro", {"days": EVENT_DAYS}, today))
+        for e in found:
+            d = {"day": e.when.date(), **e.data}
+            if e.kind == "elongation":
+                key = "ev_elong_evening" if e.data["evening"] else "ev_elong_morning"
+            elif e.kind == "season":
+                north = place.lat >= 0
+                if e.data["season"] in ("march", "september"):
+                    key = "ev_equinox"
+                else:
+                    longest = (e.data["season"] == "june") == north
+                    key = "ev_solstice_long" if longest else "ev_solstice_short"
+            elif e.kind == "eclipse":
+                key = f"ev_eclipse_{e.data['body']}"
+            else:
+                key = f"ev_{e.kind}"
+            a.add(self.line(r, key, {k: v for k, v in d.items() if k not in ("evening", "season", "body", "eclipse")},
+                            today))
+        return a
+
+    # news from space: launches, landings, who's up there, the probes, live – each off until turned on
+    def news_dir(self) -> str:
+        return self.iss_dir()
+
+    def km_words(self, km: float, r: Renderer) -> str:
+        """ "25,9 milliarder kilometer", "740 millioner kilometer", "1,5 millioner kilometer"."""
+        sep = r.line("decimal_sep") if r.has("decimal_sep") else "."
+        if km >= 1e9:
+            n, key = km / 1e9, "dist_billion"
+        else:
+            n, key = km / 1e6, "dist_million"
+        text = f"{n:.0f}" if n >= 10 else f"{n:.1f}".replace(".", sep)
+        return r.line(key, {"n": text})
+
+    def launches_answer(self, place, now, r) -> Answer:
+        today = now.date()
+        a = Answer(r.pair("title_launches")[1], place.name)
+        if not self.settings.get("space_news", False):
+            return a.add(self.line(r, "news_off", {}, today))
+        get = getattr(self, "news_get", None)
+        found = spacenews.launches(self.news_dir(), now, get)
+        if found is None:
+            return a.add(self.line(r, "news_no_net", {}, today))
+        for x in found:
+            d = {"day": x.when.astimezone(place.tz).date(), "time": x.when.astimezone(place.tz), "rocket": x.rocket,
+                 "mission": x.mission, "where": x.place}
+            a.add(self.line(r, "launch_exact" if x.exact else "launch_day", d, today))
+            if x.crewed:
+                a.add(self.line(r, "launch_crewed", {}, today))
+        for x in spacenews.happenings(self.news_dir(), now, get) or []:
+            a.add(self.line(r, "happening", {"day": x.when.astimezone(place.tz).date(), "name": x.name}, today))
+        return a.add(self.line(r, "news_source", {}, today))
+
+    def people_answer(self, place, now, r) -> Answer:
+        today = now.date()
+        a = Answer(r.pair("title_people")[1], place.name)
+        if not self.settings.get("space_news", False):
+            return a.add(self.line(r, "news_off", {}, today))
+        found = spacenews.people(self.news_dir(), getattr(self, "news_get", None))
+        if found is None:
+            return a.add(self.line(r, "news_no_net", {}, today))
+        a.add(self.line(r, "people_count", {"n": len(found)}, today))
+        for station in ("iss", "tiangong"):
+            names = [p.name for p in found if p.station == station]
+            if names:
+                a.add(self.line(r, f"people_{station}", {"names": r.join(names)}, today))
+        return a.add(self.line(r, "news_source", {}, today))
+
+    def live_answer(self, place, now, r) -> Answer:
+        today = now.date()
+        a = Answer(r.pair("title_live")[1], place.name)
+        if not self.settings.get("space_news", False):
+            return a.add(self.line(r, "news_off", {}, today))
+        get = getattr(self, "news_get", None)
+        ls = spacenews.launches(self.news_dir(), now, get, n=10)
+        hs = spacenews.happenings(self.news_dir(), now, get, n=10)
+        if ls is None and hs is None:
+            return a.add(self.line(r, "news_no_net", {}, today))
+        items = [(x.when, f"{x.rocket} – {x.mission}", x.live) for x in ls or []] + \
+                [(x.when, x.name, False) for x in hs or [] if x.video]
+        items.sort(key=lambda i: i[0])
+        now_live = [i for i in items if i[2]]
+        if now_live:
+            a.add(self.line(r, "live_now", {"name": now_live[0][1]}, today))
+        nxt = [i for i in items if not i[2]]
+        if nxt:
+            when = nxt[0][0].astimezone(place.tz)
+            a.add(self.line(r, "live_next", {"day": when.date(), "time": when, "name": nxt[0][1]}, today))
+        if not now_live and not nxt:
+            a.add(self.line(r, "live_none", {}, today))
+        return a.add(self.line(r, "live_where", {}, today))
+
+    def probes_answer(self, utterance, place, now, r) -> Answer:
+        today = now.date()
+        a = Answer(r.pair("title_probes")[1], place.name)
+        said = _norm(utterance)
+        asked = [p for p in PROBE_ORDER if self._found(said, f"probe_{p}", self.lang)]
+        mars_km = sky.distance_km("mars", now)
+        if asked == ["mars"] or (not asked and self._found(said, "name_mars", self.lang)):
+            return a.add(self.line(r, "probe_mars", {"dist": self.km_words(mars_km, r),
+                                                    "light": spacenews.light_time(mars_km)}, today))
+        if not self.settings.get("probes", False):
+            a.add(self.line(r, "probes_off", {}, today))
+            return a.add(self.line(r, "probe_mars", {"dist": self.km_words(mars_km, r),
+                                                    "light": spacenews.light_time(mars_km)}, today))
+        dist = spacenews.probes(self.news_dir(), now, getattr(self, "probes_get", None))
+        if dist is None:
+            return a.add(self.line(r, "probes_no_net", {}, today))
+        for p in (asked or PROBE_ORDER[:4]):
+            if p == "mars":
+                continue
+            if p in dist:
+                a.add(self.line(r, f"probe_{p}_what", {}, today))
+                a.add(self.line(r, "probe_where", {"probe": r.line(f"probe_name_{p}"),
+                                                   "dist": self.km_words(dist[p], r),
+                                                   "light": spacenews.light_time(dist[p])}, today))
+        if not asked:
+            a.add(self.line(r, "probes_more", {}, today))
+        return a.add(self.line(r, "probes_source", {}, today))
+
     # the International Space Station – off until turned on: it needs the network
     def iss_answer(self, place, now, r) -> Answer:
         today = now.date()
@@ -712,7 +855,9 @@ class SpaceTeacherSkill(TeacherSkill):
         if not kind:
             # the intent knew it was about the sky, the phrases didn't: tonight's sky
             kind = {"sun": "q_sunset", "moon": "q_moon", "planets": "q_planets", "meteors": "q_meteors",
-                    "eclipse": "q_eclipse", "map": "q_map", "sign": "q_sun_sign", "iss": "q_iss"}.get(
+                    "eclipse": "q_eclipse", "map": "q_map", "sign": "q_sun_sign", "iss": "q_iss",
+                    "events": "q_events", "launches": "q_launches", "people": "q_people", "live": "q_live",
+                    "probes": "q_probes"}.get(
                 message.msg_type.split(":")[-1].split(".")[0], "q_tonight")
         a = self.sky_answer(utterance, kind)
         self.say_answer(a)

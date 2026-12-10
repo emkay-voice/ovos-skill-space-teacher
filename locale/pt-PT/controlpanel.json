@@ -28,5 +28,9 @@
  "space.not_reviewed": "Os textos ainda não foram lidos por um astrónomo nem por um professor de ciências, e 12 das 14 línguas são tradução automática. É uma versão alfa: lê o guia e diz-nos se algo estiver errado. A loja do Emkay marca-a como não revista.",
  "space.place": "O lugar é a localização deste dispositivo (Localização nas definições). Sem localização – ou com a predefinida do OpenVoiceOS, Lawrence no Kansas, que ninguém escolheu – o professor diz que não sabe onde estás, em vez de responder para o céu errado. Nada sobre onde vives ou para onde olhas é guardado.",
  "space.iss": "A Estação Espacial Internacional",
- "space.iss.hint": "Encontrar as passagens da estação espacial. Vai buscar a órbita da estação ao CelesTrak (celestrak.org) uma vez por dia – não é enviado nada sobre este aparelho nem o local – e o pedido aparece no registo de rede. Desligado de início."
+ "space.iss.hint": "Encontrar as passagens da estação espacial. Vai buscar a órbita da estação ao CelesTrak (celestrak.org) uma vez por dia – não é enviado nada sobre este aparelho nem o local – e o pedido aparece no registo de rede. Desligado de início.",
+ "space.news": "Lançamentos, aterragens e quem está no espaço",
+ "space.news.hint": "Vai buscar lançamentos de foguetões, aterragens, passeios espaciais, transmissões em direto e quem está no espaço à Launch Library 2 (thespacedevs.com) e guarda-os algumas horas – nada sobre este dispositivo ou o local é enviado, e os pedidos aparecem no registo de rede. Desligado de início.",
+ "space.probes": "As sondas lá fora",
+ "space.probes.hint": "Vai buscar uma vez por dia a distância da Voyager e das outras sondas ao Horizons da NASA/JPL (ssd.jpl.nasa.gov) – nada sobre este dispositivo ou o local é enviado, e os pedidos aparecem no registo de rede. Desligado de início."
 }

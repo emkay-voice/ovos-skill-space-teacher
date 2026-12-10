@@ -28,5 +28,9 @@
  "space.not_reviewed": "The texts have not been read through by an astronomer or a science teacher yet, and 12 of the 14 languages are machine translated. It is an alpha: read the guide, and tell us if something is wrong. The Emkay store marks it as not reviewed.",
  "space.place": "The place is this device's location (Location in the settings). Without one – or with OpenVoiceOS' default, Lawrence in Kansas, which nobody chose – the teacher says it doesn't know where you are instead of answering for the wrong sky. Nothing about where you live or look is kept.",
  "space.iss": "The International Space Station",
- "space.iss.hint": "Find the space station's passes. It fetches the station's orbit from CelesTrak (celestrak.org) once a day – nothing about this device or the place is sent – and the request shows in the network log. Off by default."
+ "space.iss.hint": "Find the space station's passes. It fetches the station's orbit from CelesTrak (celestrak.org) once a day – nothing about this device or the place is sent – and the request shows in the network log. Off by default.",
+ "space.news": "Launches, landings and who is in space",
+ "space.news.hint": "Fetches rocket launches, landings, spacewalks, live broadcasts and who is in space from Launch Library 2 (thespacedevs.com), kept for hours – nothing about this device or the place is sent, and the requests show in the network log. Off by default.",
+ "space.probes": "The probes out there",
+ "space.probes.hint": "Fetches how far Voyager and the other probes are from NASA/JPL's Horizons (ssd.jpl.nasa.gov) once a day – nothing about this device or the place is sent, and the requests show in the network log. Off by default."
 }

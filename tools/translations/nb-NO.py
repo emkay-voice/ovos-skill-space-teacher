@@ -1195,3 +1195,80 @@ TJ.update({
 F.update({"q_iss.voc": ["romstasjonen", "romstasjon", "iss", "når kan jeg se romstasjonen", "når flyr romstasjonen over", "kan jeg se romstasjonen i kveld", "hvor er romstasjonen"], "iss.intent": ["når kan jeg se romstasjonen", "når flyr romstasjonen over", "kan jeg se romstasjonen i kveld", "hvor er romstasjonen"]})
 PANEL.update({"space.iss": "Den internasjonale romstasjonen", "space.iss.hint": "Finn romstasjonens passeringer. Henter stasjonens bane fra CelesTrak (celestrak.org) én gang om dagen – ingenting om enheten eller stedet sendes – og hentingen vises i nettverksloggen. Av fra start."})
 TJ["iss_one_more"] = "Den flyr over én gang til de neste {days} dagene."
+
+
+# Milestone 6: what's happening in the sky – machine translated from English, not reviewed
+TJ.update({
+ "title_events": "Dette skjer på himmelen",
+ "events_intro": "Dette skjer på himmelen de neste {days} dagene.",
+ "events_none": "Det skjer ikke noe spesielt på himmelen de neste {days} dagene – men planetene og månen er alltid verdt en titt.",
+ "ev_opposition": "{Day} står {Planet} rett overfor solen: den er oppe hele natten og lyser klarest i år.",
+ "ev_elong_evening": "{Day} står {Planet} lengst fra solen, så den er lett å se lavt mot vest etter solnedgang.",
+ "ev_elong_morning": "{Day} står {Planet} lengst fra solen, så den er lett å se lavt mot øst før soloppgang.",
+ "ev_pair": "{Day} står {Planet} og {other} tett sammen på himmelen – bare {deg} grader fra hverandre.",
+ "ev_moon_near": "{Day} står månen rett ved siden av {Planet}.",
+ "ev_supermoon": "{Day} er fullmånen en supermåne – nærmere enn ellers, omtrent {km} kilometer unna, og litt større og klarere.",
+ "ev_equinox": "{Day} er det jevndøgn: dag og natt er like lange overalt på jorden.",
+ "ev_solstice_long": "{Day} er det solverv og årets lengste dag her.",
+ "ev_solstice_short": "{Day} er det solverv og årets korteste dag her – etter det blir dagene lengre.",
+ "ev_eclipse_moon": "{Day} er det en måneformørkelse som kan sees herfra – spør meg om formørkelser for å høre mer.",
+ "ev_eclipse_sun": "{Day} er det en solformørkelse som kan sees herfra – se aldri rett på solen. Spør meg om formørkelser for å høre mer.",
+ "ev_shower": "{Day} er meteorsvermen {shower} på sitt sterkeste."
+})
+F.update({"q_events.voc": ["hva skjer på himmelen denne måneden", "hva skjer snart på himmelen", "noe spennende på himmelen", "hendelser på himmelen"], "events.intent": ["hva skjer på himmelen denne måneden", "hva skjer snart på himmelen", "noe spennende på himmelen", "hendelser på himmelen"]})
+
+
+# Milestone 6: launches, people in space, live and the probes – machine translated from English, not reviewed
+TJ.update({
+ "title_launches": "Oppskytinger og landinger",
+ "title_people": "Hvem er i verdensrommet",
+ "title_live": "Direkte fra verdensrommet",
+ "title_probes": "Sondene der ute",
+ "news_off": "Jeg kan fortelle om oppskytinger, landinger og hvem som er i verdensrommet, men da må jeg hente det fra internett, og det er slått av. En voksen kan slå det på i kontrollpanelet under Romlæreren.",
+ "news_no_net": "Jeg fikk ikke hentet nytt fra verdensrommet akkurat nå – kanskje er det ikke noe internett. Prøv igjen senere.",
+ "news_source": "Fra Launch Library 2 av The Space Devs.",
+ "launch_exact": "{Day} klokken {time} letter en {rocket} fra {where} med {mission}.",
+ "launch_day": "{Day} skal en {rocket} lette fra {where} med {mission} – tidspunktet er ikke bestemt ennå.",
+ "launch_crewed": "Det er mennesker om bord!",
+ "happening": "{Day}: {name}.",
+ "people_count": "Det er {n} mennesker i verdensrommet akkurat nå.",
+ "people_iss": "På Den internasjonale romstasjonen: {names}.",
+ "people_tiangong": "På den kinesiske romstasjonen Tiangong: {names}.",
+ "live_now": "Direkte akkurat nå: {name}.",
+ "live_next": "Det neste som sendes direkte, er {Day} klokken {time}: {name}.",
+ "live_none": "Jeg vet ikke om noe som sendes direkte fra verdensrommet de neste dagene.",
+ "live_where": "Du kan se sendingene på nettet, for eksempel på NASA+ eller romfartsorganisasjonenes YouTube-kanaler.",
+ "probes_off": "Jeg kan fortelle hvor langt unna Voyager og de andre sondene er, men da må jeg hente det fra NASA én gang om dagen, og det er slått av. En voksen kan slå det på i kontrollpanelet. Mars kan jeg regne ut selv:",
+ "probes_no_net": "Jeg fikk ikke hentet hvor sondene er akkurat nå – kanskje er det ikke noe internett. Prøv igjen senere.",
+ "probes_source": "Avstandene regnes ut av NASA/JPLs Horizons.",
+ "probes_more": "Det er flere der ute – spør meg om Juice, Psyche, Parker Solar Probe eller James Webb-teleskopet.",
+ "probe_where": "{probe} er {dist} fra jorden – radiosignalene bruker {light} på å nå hit.",
+ "probe_mars": "Mars er {dist} fra jorden akkurat nå. Der kjører robotene Perseverance og Curiosity rundt, og radiosignalene deres bruker {light} på å nå hit.",
+ "probe_voyager_1_what": "Voyager 1 ble skutt opp i 1977. Den er det fjerneste mennesker noen gang har laget, og den har forlatt solens boble.",
+ "probe_voyager_2_what": "Voyager 2 ble også skutt opp i 1977. Den er den eneste sonden som har besøkt Uranus og Neptun.",
+ "probe_new_horizons_what": "New Horizons fløy forbi Pluto i 2015 og tok de første nærbildene av den.",
+ "probe_europa_clipper_what": "Europa Clipper ble skutt opp i 2024. Den er på vei til Jupiters måne Europa, som har et hav under isen.",
+ "probe_juice_what": "Juice er Europas sonde til Jupiters ismåner. Den ble skutt opp i 2023.",
+ "probe_psyche_what": "Psyche er på vei til en asteroide som kanskje er laget av metall. Den ble skutt opp i 2023.",
+ "probe_parker_what": "Parker Solar Probe flyr nærmere solen enn noe før den – og fortere enn noe mennesker har laget.",
+ "probe_jwst_what": "James Webb-romteleskopet ser på de første galaksene og på planeter rundt andre stjerner. Det ble skutt opp i 2021.",
+ "probe_name_voyager_1": "Voyager 1",
+ "probe_name_voyager_2": "Voyager 2",
+ "probe_name_new_horizons": "New Horizons",
+ "probe_name_europa_clipper": "Europa Clipper",
+ "probe_name_juice": "Juice",
+ "probe_name_psyche": "Psyche",
+ "probe_name_parker": "Parker Solar Probe",
+ "probe_name_jwst": "James Webb-teleskopet",
+ "dist_billion": "{n} milliarder kilometer",
+ "dist_million": "{n} millioner kilometer",
+ "decimal_sep": ",",
+ "dur_seconds": "{n} sekunder"
+})
+F.update({"q_launches.voc": ["oppskyting", "oppskytinger", "neste oppskyting", "landinger", "romvandring", "nytt fra verdensrommet"], "q_people.voc": ["hvem er i verdensrommet", "hvem er på romstasjonen", "hvor mange mennesker er i verdensrommet"], "q_live.voc": ["nasa tv", "nasa live", "direkte fra verdensrommet"], "q_probes.voc": ["romsonder", "sonder", "voyager", "new horizons", "europa clipper", "parker solar probe", "james webb", "hvor langt er det til mars", "perseverance", "curiosity", "marsrover"], "probe_voyager_1.voc": ["voyager 1", "voyager en"], "probe_voyager_2.voc": ["voyager 2", "voyager to"], "probe_new_horizons.voc": ["new horizons"], "probe_europa_clipper.voc": ["europa clipper"], "probe_juice.voc": ["juice"], "probe_psyche.voc": ["psyche"], "probe_parker.voc": ["parker"], "probe_jwst.voc": ["james webb", "webbteleskopet", "jwst"], "probe_mars.voc": ["perseverance", "curiosity", "marsrover", "hvor langt er det til mars", "hvor langt unna er mars"], "launches.intent": ["når er neste rakettoppskyting", "hva skjer i verdensrommet", "fortell om rakettoppskytinger", "er det noen romvandringer"], "people.intent": ["hvem er i verdensrommet akkurat nå", "hvem er på romstasjonen", "hvor mange mennesker er i verdensrommet"], "live.intent": ["hva sender nasa tv", "sendes det noe direkte fra verdensrommet", "hva sender nasa"], "probes.intent": ["hvor er voyager 1", "hvor er romsondene", "hvor langt unna er voyager", "hvor langt er det til mars"]})
+PANEL.update({"space.news": "Oppskytinger, landinger og hvem som er i verdensrommet", "space.news.hint": "Henter rakettoppskytinger, landinger, romvandringer, direktesendinger og hvem som er i verdensrommet fra Launch Library 2 (thespacedevs.com) og tar vare på dem i noen timer – ingenting om enheten eller stedet sendes, og hentingene vises i nettverksloggen. Av fra start.", "space.probes": "Sondene der ute", "space.probes.hint": "Henter hvor langt unna Voyager og de andre sondene er fra NASA/JPLs Horizons (ssd.jpl.nasa.gov) én gang om dagen – ingenting om enheten eller stedet sendes, og hentingene vises i nettverksloggen. Av fra start."})
+
+# every sentence of the intent files is also heard as the question itself
+for _v, _i in (("q_launches.voc", "launches.intent"), ("q_people.voc", "people.intent"),
+               ("q_live.voc", "live.intent"), ("q_probes.voc", "probes.intent")):
+    F[_v] = F[_v] + [x for x in F[_i] if x not in F[_v]]

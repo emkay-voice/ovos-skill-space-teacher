@@ -28,5 +28,9 @@
  "space.not_reviewed": "Els textos encara no els ha llegit cap astrònom ni cap professor de ciències, i 12 dels 14 idiomes són traducció automàtica. És una versió alfa: llegeix la guia i digues-nos si alguna cosa no està bé. La botiga d'Emkay la marca com a no revisada.",
  "space.place": "El lloc és la ubicació d'aquest dispositiu (Ubicació a la configuració). Sense ubicació – o amb la predeterminada d'OpenVoiceOS, Lawrence a Kansas, que ningú no ha triat – el professor diu que no sap on ets, en lloc de respondre per al cel equivocat. No es guarda res sobre on vius o on mires.",
  "space.iss": "L'Estació Espacial Internacional",
- "space.iss.hint": "Buscar els passos de l'estació espacial. Descarrega l'òrbita de l'estació de CelesTrak (celestrak.org) un cop al dia – no s'envia res sobre aquest aparell ni el lloc – i la petició apareix al registre de xarxa. Desactivat d'entrada."
+ "space.iss.hint": "Buscar els passos de l'estació espacial. Descarrega l'òrbita de l'estació de CelesTrak (celestrak.org) un cop al dia – no s'envia res sobre aquest aparell ni el lloc – i la petició apareix al registre de xarxa. Desactivat d'entrada.",
+ "space.news": "Llançaments, aterratges i qui és a l'espai",
+ "space.news.hint": "Porta llançaments de coets, aterratges, passeigs espacials, emissions en directe i qui és a l'espai de Launch Library 2 (thespacedevs.com) i els guarda unes hores – no s'envia res sobre aquest dispositiu ni el lloc, i les peticions surten al registre de xarxa. Desactivat al principi.",
+ "space.probes": "Les sondes d'allà fora",
+ "space.probes.hint": "Porta un cop al dia com de lluny són la Voyager i les altres sondes des d'Horizons de la NASA/JPL (ssd.jpl.nasa.gov) – no s'envia res sobre aquest dispositiu ni el lloc, i les peticions surten al registre de xarxa. Desactivat al principi."
 }

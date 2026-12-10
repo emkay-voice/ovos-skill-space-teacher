@@ -28,5 +28,9 @@
  "space.not_reviewed": "Testuak ez ditu oraindik astronomo batek edo zientzia-irakasle batek irakurri, eta 14 hizkuntzetatik 12 itzulpen automatikoa dira. Alfa bertsio bat da: irakurri gida, eta esan iezaguzu zerbait gaizki badago. Emkay dendak berrikusi gabe gisa markatzen du.",
  "space.place": "Lekua gailu honen kokapena da (Kokapena ezarpenetan). Kokapenik gabe – edo OpenVoiceOS-en lehenetsitakoarekin, Lawrence Kansasen, inork aukeratu ez duena – irakasleak ez dakiela non zauden esaten du, zeru okerrerako erantzun beharrean. Ez da ezer gordetzen non bizi zaren edo nora begiratzen duzun.",
  "space.iss": "Nazioarteko Espazio Estazioa",
- "space.iss.hint": "Aurkitu espazio-estazioaren igarotzeak. Estazioaren orbita CelesTrak-etik (celestrak.org) jaisten du egunean behin – ez da ezer bidaltzen gailu honi edo lekuari buruz – eta eskaera sare-erregistroan agertzen da. Hasieran desaktibatuta."
+ "space.iss.hint": "Aurkitu espazio-estazioaren igarotzeak. Estazioaren orbita CelesTrak-etik (celestrak.org) jaisten du egunean behin – ez da ezer bidaltzen gailu honi edo lekuari buruz – eta eskaera sare-erregistroan agertzen da. Hasieran desaktibatuta.",
+ "space.news": "Jaurtiketak, lurreratzeak eta nor dagoen espazioan",
+ "space.news.hint": "Suziri jaurtiketak, lurreratzeak, espazio ibilaldiak, zuzeneko emanaldiak eta espazioan nor dagoen ekartzen ditu Launch Library 2tik (thespacedevs.com) eta ordu batzuez gordetzen ditu – ez da gailu honi edo lekuari buruzko ezer bidaltzen, eta eskaerak sareko erregistroan agertzen dira. Hasieran itzalita.",
+ "space.probes": "Kanpoko zundak",
+ "space.probes.hint": "Egunean behin ekartzen du Voyager eta beste zundak zein urrun dauden NASA/JPLren Horizonsetik (ssd.jpl.nasa.gov) – ez da gailu honi edo lekuari buruzko ezer bidaltzen, eta eskaerak sareko erregistroan agertzen dira. Hasieran itzalita."
 }

@@ -100,6 +100,20 @@ Her er, hvad læreren svarer – regnet ud af læreren selv for faste steder og 
 > Slangebæreren er ikke engang et af de tolv stjernetegn, selv om Solen går igennem den hvert år sidst i november og i december.  
 > Horoskoper bygger på stjernetegnene. Det er en gammel tradition, som mange kender og hygger sig med, men det er ikke videnskab: stjernerne bestemmer ikke, hvem du er, eller hvad der sker for dig.  
 
+**Spørgsmål: "Hvad sker der på himlen den næste tid?"**
+
+> Det her sker på himlen de næste 31 dage.  
+> Mandag den 14. december er stjerneskudssværmen geminiderne på sit højeste.  
+> Mandag den 21. december er der solhverv og årets korteste dag her – derefter bliver dagene længere.  
+> Torsdag den 24. december er fuldmånen en supermåne – tættere på end ellers, omkring 357 000 kilometer væk, og lidt større og klarere.  
+> Søndag den 27. december står Månen lige ved siden af Jupiter.  
+> Søndag den 3. januar 2027 står Venus længst fra Solen, så den er let at se lavt mod øst før solopgang.  
+
+**Spørgsmål: "Hvor er voyager 1?"**
+
+> Jeg kan fortælle, hvor langt væk Voyager og de andre sonder er, men så skal jeg hente det fra NASA én gang om dagen, og det er slået fra. En voksen kan slå det til i kontrolpanelet. Mars kan jeg selv regne ud:  
+> Mars er 163 millioner kilometer fra Jorden lige nu. Robotterne Perseverance og Curiosity kører rundt dér, og deres radiosignaler er 9 minutter om at nå hertil.  
+
 ## Kvistgård, mandag den 21. juni 2027 · 23.00
 
 **Spørgsmål: "Vis nattehimlen?"**

@@ -28,5 +28,9 @@
  "space.not_reviewed": "Texterna har ännu inte lästs igenom av en astronom eller en NO-lärare, och 12 av de 14 språken är maskinöversatta. Det är en alfaversion: läs guiden och säg till om något är fel. Emkay-butiken markerar den som inte granskad.",
  "space.place": "Platsen är enhetens plats (Plats i inställningarna). Utan någon – eller med OpenVoiceOS standard, Lawrence i Kansas, som ingen har valt – säger läraren att den inte vet var du är, i stället för att svara för fel himmel. Inget om var du bor eller tittar sparas.",
  "space.iss": "Internationella rymdstationen",
- "space.iss.hint": "Hitta rymdstationens passager. Hämtar stationens bana från CelesTrak (celestrak.org) en gång om dagen – inget om enheten eller platsen skickas – och hämtningen syns i nätverksloggen. Avstängt från början."
+ "space.iss.hint": "Hitta rymdstationens passager. Hämtar stationens bana från CelesTrak (celestrak.org) en gång om dagen – inget om enheten eller platsen skickas – och hämtningen syns i nätverksloggen. Avstängt från början.",
+ "space.news": "Uppskjutningar, landningar och vem som är i rymden",
+ "space.news.hint": "Hämtar raketuppskjutningar, landningar, rymdpromenader, livesändningar och vem som är i rymden från Launch Library 2 (thespacedevs.com) och sparar dem några timmar – inget om enheten eller platsen skickas, och hämtningarna syns i nätverksloggen. Avstängt från början.",
+ "space.probes": "Sonderna därute",
+ "space.probes.hint": "Hämtar hur långt bort Voyager och de andra sonderna är från NASA/JPL:s Horizons (ssd.jpl.nasa.gov) en gång om dagen – inget om enheten eller platsen skickas, och hämtningarna syns i nätverksloggen. Avstängt från början."
 }

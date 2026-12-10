@@ -28,5 +28,9 @@
  "space.not_reviewed": "Los textos aún no los ha leído un astrónomo ni un profesor de ciencias, y 12 de los 14 idiomas son traducción automática. Es una versión alfa: lee la guía y avísanos si algo está mal. La tienda de Emkay la marca como no revisada.",
  "space.place": "El lugar es la ubicación de este dispositivo (Ubicación en los ajustes). Sin ubicación – o con la predeterminada de OpenVoiceOS, Lawrence en Kansas, que nadie eligió – el profesor dice que no sabe dónde estás, en lugar de responder para el cielo equivocado. No se guarda nada sobre dónde vives o miras.",
  "space.iss": "La Estación Espacial Internacional",
- "space.iss.hint": "Buscar los pasos de la estación espacial. Descarga la órbita de la estación de CelesTrak (celestrak.org) una vez al día – no se envía nada sobre este aparato ni el lugar – y la petición aparece en el registro de red. Desactivado de entrada."
+ "space.iss.hint": "Buscar los pasos de la estación espacial. Descarga la órbita de la estación de CelesTrak (celestrak.org) una vez al día – no se envía nada sobre este aparato ni el lugar – y la petición aparece en el registro de red. Desactivado de entrada.",
+ "space.news": "Lanzamientos, aterrizajes y quién está en el espacio",
+ "space.news.hint": "Trae lanzamientos de cohetes, aterrizajes, paseos espaciales, emisiones en directo y quién está en el espacio desde Launch Library 2 (thespacedevs.com) y los guarda unas horas – no se envía nada sobre este dispositivo ni el lugar, y las peticiones se ven en el registro de red. Desactivado al principio.",
+ "space.probes": "Las sondas ahí fuera",
+ "space.probes.hint": "Trae una vez al día lo lejos que están la Voyager y las otras sondas desde Horizons de la NASA/JPL (ssd.jpl.nasa.gov) – no se envía nada sobre este dispositivo ni el lugar, y las peticiones se ven en el registro de red. Desactivado al principio."
 }

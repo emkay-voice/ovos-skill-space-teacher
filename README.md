@@ -19,8 +19,9 @@ It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-c
 the shared library behind Emkay's teachers. The everyday answers, the star
 map, the lessons for all four levels, star signs, "Myth or fact?" and "go out
 and find it" are here, with NASA pictures, the starry sky as a calm screen and –
-if you turn it on – the International Space Station. All five milestones of the
-plan are done (see [Milestones](#milestones)).
+if you turn them on – the International Space Station, rocket launches and
+who is in space, and how far Voyager and the other probes are. What's coming
+up in the sky is worked out offline. See [Milestones](#milestones).
 
 | "What can I see in the sky tonight?" | "Show me the star map" |
 |---|---|
@@ -43,6 +44,9 @@ in the evening. Earthrise: NASA.
 - "When is the next eclipse?", "When is the next solar eclipse?"
 - "What's my star sign?", "Where is the Sun among the stars?"
 - "What can I find in the sky tonight?"
+- "What's happening in the sky?" – the next month's oppositions, planets close together, the Moon next to a planet, supermoons, equinoxes and solstices, eclipses and shooting stars, worked out on the device
+- "How far is it to Mars?" – worked out on the device, with how long the rovers' radio signals take
+- "When is the next rocket launch?", "Who is in space right now?", "What's on NASA TV?", "Where is Voyager 1?" – only when turned on (see [News from space](#news-from-space))
 - "Show me the star map", "Which constellations can I see?" – the whole sky over you right now, or tonight when it's dark
 - "Hvad kan jeg se på himlen i aften?", "Hvornår går solen ned?", "Hvornår er det fuldmåne?"
 
@@ -101,12 +105,46 @@ where you can see it – high enough, lit by the Sun, while your sky is dark –
 where it comes up, how high it goes, where it disappears, and that it looks
 like a bright star moving steadily without blinking.
 
-It is the only part that needs the network, so it is **off** until it is
-turned on in the control panel. Then it fetches the station's orbit from
+It needs the network, so it is **off** until it is turned on in the control
+panel. Then it fetches the station's orbit from
 [CelesTrak](https://celestrak.org) at most once a day and keeps it on the
 device; nothing about the device or the place is sent, and the request shows
 in Emkay's network log like any other. Without the network it says so. The
 passes are worked out on the device with SGP4 ([sgp4](https://pypi.org/project/sgp4/), MIT).
+
+## What's happening in the sky
+
+"What's happening in the sky?" lists the next 31 days: when an outer planet
+is opposite the Sun (up all night and at its brightest), when Mercury or
+Venus is farthest from the Sun, planets less than 2.5° apart, the Moon
+next to a bright planet, a full moon that is a supermoon, the equinoxes and
+solstices (longest or shortest day by the hemisphere), the eclipses you can
+see from here and the peaks of the shooting stars. All of it is worked out on
+the device with Astronomy Engine ([events.py](events.py)) – no network.
+
+## News from space
+
+Three more things need the network, and each is **off** until it is turned on
+in the control panel, on its own:
+
+- **Launches, landings and who is in space** – rocket launches (with the
+  rocket, the place and the mission, and whether there are people on board),
+  spacewalks, dockings and landings, who is on the ISS and on Tiangong, and
+  what's streamed live (NASA+ and the agencies' channels). From
+  [Launch Library 2](https://thespacedevs.com/llapi) by The Space Devs (free and
+  open), kept on the device for 3 to 12 hours, because without a key it allows
+  15 requests an hour.
+- **The probes out there** – how far Voyager 1 and 2, New Horizons, Europa
+  Clipper, Juice, Psyche, the Parker Solar Probe and the James Webb telescope
+  are, and how long their radio signals take, with a sentence about each.
+  From NASA/JPL's [Horizons](https://ssd.jpl.nasa.gov/horizons/), fetched at
+  most once a day. Mars is always worked out on the device.
+- **The International Space Station** (below).
+
+Only facts, times, names and numbers are used – no texts or pictures from
+these services. Nothing about the device or the place is sent, every request
+shows in Emkay's network log, and without the network the teacher says so
+(or uses what it fetched last).
 
 ## The starry sky as a calm screen
 
@@ -160,7 +198,9 @@ are in [pictures/](pictures/CREDITS.md), made small by `tools/get_pictures.py`
 and credited on the screen; no logos, no pictures of people, nothing by a
 third party. The International Space Station is
 optional and off to begin with: its orbit (public data from CelesTrak) is
-fetched only when it is turned on, and the request shows in the network log. Star signs are explained astronomically, and astrology
+fetched only when it is turned on, and the request shows in the network log. The same goes for
+the news from space (Launch Library 2 by The Space Devs) and the probes (NASA/JPL Horizons): off to
+begin with, facts and numbers only. Star signs are explained astronomically, and astrology
 kindly but clearly as a tradition, not science. Details in
 [the guide](docs/guide/en/02-data-and-licences.md).
 
@@ -193,13 +233,16 @@ sheet with one line per text. Most of it is made by `tools/make_guide.py`
 3. ~~Levels 1 and 2 with "How big? How far?" and "Which planet?"~~ – done
 4. ~~Levels 3 and 4, star signs, "Myth or fact?", "go out and find it", NASA pictures,
    the starry sky as a calm screen~~ – done
-5. ~~The International Space Station (optional, network)~~ – this release
+5. ~~The International Space Station (optional, network)~~ – done
+6. ~~What's happening in the sky, launches and landings, who is in space, live from space and the
+   probes out there (optional, network)~~ – this release
 
 ## Settings
 
 In the control panel: whether it answers questions asked of the whole
-assistant, whether it writes on the screen, and whether it may look for the
-space station (off to begin with).
+assistant, whether it writes on the screen, and whether it may fetch the
+space station's orbit, the news from space and the probes' distances – each on its own, all off to
+begin with.
 
 ## Languages
 

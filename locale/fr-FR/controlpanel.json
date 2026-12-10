@@ -28,5 +28,9 @@
  "space.not_reviewed": "Les textes n'ont pas encore été relus par un astronome ou un professeur de sciences, et 12 des 14 langues sont traduites automatiquement. C'est une version alpha : lis le guide, et dis-nous si quelque chose est faux. La boutique Emkay l'indique comme non relue.",
  "space.place": "Le lieu est la localisation de cet appareil (Localisation dans les réglages). Sans localisation – ou avec celle par défaut d'OpenVoiceOS, Lawrence au Kansas, que personne n'a choisie – le professeur dit qu'il ne sait pas où tu es, au lieu de répondre pour le mauvais ciel. Rien n'est gardé sur l'endroit où tu habites ou regardes.",
  "space.iss": "La Station spatiale internationale",
- "space.iss.hint": "Trouver les passages de la station spatiale. Récupère l'orbite de la station sur CelesTrak (celestrak.org) une fois par jour – rien sur cet appareil ni sur le lieu n'est envoyé – et la requête apparaît dans le journal réseau. Désactivé au départ."
+ "space.iss.hint": "Trouver les passages de la station spatiale. Récupère l'orbite de la station sur CelesTrak (celestrak.org) une fois par jour – rien sur cet appareil ni sur le lieu n'est envoyé – et la requête apparaît dans le journal réseau. Désactivé au départ.",
+ "space.news": "Lancements, atterrissages et qui est dans l'espace",
+ "space.news.hint": "Récupère les lancements de fusées, atterrissages, sorties dans l'espace, retransmissions en direct et qui est dans l'espace auprès de Launch Library 2 (thespacedevs.com) et les garde quelques heures – rien sur cet appareil ou le lieu n'est envoyé, et les requêtes apparaissent dans le journal réseau. Désactivé au départ.",
+ "space.probes": "Les sondes là-haut",
+ "space.probes.hint": "Récupère une fois par jour la distance de Voyager et des autres sondes auprès d'Horizons de la NASA/JPL (ssd.jpl.nasa.gov) – rien sur cet appareil ou le lieu n'est envoyé, et les requêtes apparaissent dans le journal réseau. Désactivé au départ."
 }

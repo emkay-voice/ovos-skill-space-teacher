@@ -12,6 +12,9 @@ The Space Teacher is Apache-2.0. Everything it uses has to fit with that.
 | Constellation lines (milestone 2) ✅ | Drawn by us between stars by their Bayer names – 30 well-known figures, all twelve of the zodiac | – | `constellations.py`. Which constellation a point is in comes from the IAU boundaries in Astronomy Engine |
 | Pictures (milestone 4) ✅ | NASA and NASA/JPL-Caltech: the Earth from Apollo 17, Earthrise, the Pale Blue Dot, the Earth and Mars | Not under copyright for teaching; credited | `pictures/`, made small by `tools/get_pictures.py`; credited on the screen and in `pictures/CREDITS.md`. No logos, no pictures of people, nothing by a third party |
 | The International Space Station (milestone 5) ✅ | The orbit (TLE) from CelesTrak, worked out with SGP4 (`sgp4`, MIT) | Public data | Off until turned on in the control panel. Fetched at most once a day and kept on the device; nothing about the device or place is sent; the request shows in the network log |
+| What's happening in the sky (milestone 6) ✅ | Worked out with Astronomy Engine | MIT | `events.py`, offline |
+| Launches, landings, who is in space, live (milestone 6) ✅ | Launch Library 2 by The Space Devs | Free and open API; only facts, times, names and numbers are used | Off until turned on. Kept on the device for 3–12 hours; nothing about the device or place is sent; the requests show in the network log |
+| How far the probes are (milestone 6) ✅ | NASA/JPL Horizons | US government work | Off until turned on. Fetched at most once a day; Mars is worked out on the device |
 
 CC BY-SA data must never be in the Apache code. A test in the repository
 (`test_no_share_alike_data_in_the_package`) makes sure no HYG, OpenNGC or
