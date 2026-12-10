@@ -1,6 +1,9 @@
 {"utterance": "quando è la prossima eclissi", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "quando è la prossima eclissi di sole", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "quando è la prossima eclissi di luna", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "mostrami la mappa del cielo", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
+{"utterance": "mostrami le stelle", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
+{"utterance": "mostrami il cielo", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
 {"utterance": "quando ci sono le stelle cadenti", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
 {"utterance": "quando è il prossimo sciame meteorico", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
 {"utterance": "ci sono stelle cadenti stanotte", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}

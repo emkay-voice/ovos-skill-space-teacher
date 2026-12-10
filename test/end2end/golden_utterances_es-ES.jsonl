@@ -1,6 +1,9 @@
 {"utterance": "cuándo es el próximo eclipse", "lang": "es-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "cuándo es el próximo eclipse de sol", "lang": "es-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "cuándo es el próximo eclipse de luna", "lang": "es-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "enséñame el mapa del cielo", "lang": "es-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
+{"utterance": "enséñame las estrellas", "lang": "es-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
+{"utterance": "enséñame el cielo", "lang": "es-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
 {"utterance": "cuándo hay estrellas fugaces", "lang": "es-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
 {"utterance": "cuándo es la próxima lluvia de estrellas", "lang": "es-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
 {"utterance": "hay estrellas fugaces esta noche", "lang": "es-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}

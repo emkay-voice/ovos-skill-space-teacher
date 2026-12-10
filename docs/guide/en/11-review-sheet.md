@@ -159,6 +159,51 @@ Every text in Danish and English, one line each. Write your name, your role (ast
 | `eclipse_sun_safe` | Kig aldrig direkte på Solen – heller ikke med solbriller. Brug rigtige solformørkelsesbriller, eller lav en hulkamera af en papkasse. |  |  |
 | `eclipse_sun_none` | Der er ingen solformørkelse at se herfra de næste {years} år. |  |  |
 | `clock_hours` | 24 |  |  |
+| `title_map` | Stjernekortet |  |  |
+| `map_n` | N |  |  |
+| `map_e` | Ø |  |  |
+| `map_s` | S |  |  |
+| `map_w` | V |  |  |
+| `name_star_polaris` | Nordstjernen |  |  |
+| `map_intro_now` | Her er himlen over {place} lige nu, klokken {time}. Midten af kortet er lige over dig, og kanten er horisonten. |  |  |
+| `map_intro_later` | Her er himlen over {place} i aften klokken {time}, når det er mørkt. Midten af kortet er lige over dig, og kanten er horisonten. |  |  |
+| `map_hold` | Hold skærmen op over hovedet med toppen mod nord – så passer kortet med himlen. |  |  |
+| `map_planet` | {Planet} er den klare prik {height} mod {dir}. |  |  |
+| `map_figure` | Kig efter {con} {height} mod {dir}. |  |  |
+| `qa_offer_map` | Vil du se det på stjernekortet? |  |  |
+| `planet_in` | Lige nu står {planet} i stjernebilledet {con}. |  |  |
+| `con_UMa` | Store Bjørn |  |  |
+| `con_UMi` | Lille Bjørn |  |  |
+| `con_Cas` | Cassiopeia |  |  |
+| `con_Cep` | Kefeus |  |  |
+| `con_Ori` | Orion |  |  |
+| `con_Cyg` | Svanen |  |  |
+| `con_Lyr` | Lyren |  |  |
+| `con_Aql` | Ørnen |  |  |
+| `con_Leo` | Løven |  |  |
+| `con_Tau` | Tyren |  |  |
+| `con_Gem` | Tvillingerne |  |  |
+| `con_CMa` | Store Hund |  |  |
+| `con_CMi` | Lille Hund |  |  |
+| `con_Sco` | Skorpionen |  |  |
+| `con_Boo` | Bjørnevogteren |  |  |
+| `con_CrB` | Nordlige Krone |  |  |
+| `con_Per` | Perseus |  |  |
+| `con_And` | Andromeda |  |  |
+| `con_Peg` | Pegasus |  |  |
+| `con_Aur` | Kusken |  |  |
+| `con_Sgr` | Skytten |  |  |
+| `con_Vir` | Jomfruen |  |  |
+| `con_Lib` | Vægten |  |  |
+| `con_Cnc` | Krebsen |  |  |
+| `con_Ari` | Vædderen |  |  |
+| `con_Psc` | Fiskene |  |  |
+| `con_Aqr` | Vandbæreren |  |  |
+| `con_Cap` | Stenbukken |  |  |
+| `con_Cru` | Sydkorset |  |  |
+| `con_Cen` | Kentauren |  |  |
+| `con_Oph` | Slangebæreren |  |  |
+| `con_Cet` | Hvalen |  |  |
 
 ## en-US
 
@@ -317,3 +362,48 @@ Every text in Danish and English, one line each. Write your name, your role (ast
 | `eclipse_sun_safe` | Never look straight at the Sun – not even with sunglasses. Use real eclipse glasses, or make a pinhole viewer from a box. |  |  |
 | `eclipse_sun_none` | There's no eclipse of the Sun to see from here in the next {years} years. |  |  |
 | `clock_hours` | 12 |  |  |
+| `title_map` | Star map |  |  |
+| `map_n` | N |  |  |
+| `map_e` | E |  |  |
+| `map_s` | S |  |  |
+| `map_w` | W |  |  |
+| `name_star_polaris` | the North Star |  |  |
+| `map_intro_now` | Here is the sky over {place} right now, at {time}. The middle of the map is straight above you, and the edge is the horizon. |  |  |
+| `map_intro_later` | Here is the sky over {place} tonight at {time}, when it's dark. The middle of the map is straight above you, and the edge is the horizon. |  |  |
+| `map_hold` | Hold the screen up over your head with the top towards the north – then the map matches the sky. |  |  |
+| `map_planet` | {Planet} is the bright dot {height} in the {dir}. |  |  |
+| `map_figure` | Look for {con} {height} in the {dir}. |  |  |
+| `qa_offer_map` | Would you like to see it on the star map? |  |  |
+| `planet_in` | Right now {planet} is in the constellation {con}. |  |  |
+| `con_UMa` | Ursa Major |  |  |
+| `con_UMi` | Ursa Minor |  |  |
+| `con_Cas` | Cassiopeia |  |  |
+| `con_Cep` | Cepheus |  |  |
+| `con_Ori` | Orion |  |  |
+| `con_Cyg` | Cygnus |  |  |
+| `con_Lyr` | Lyra |  |  |
+| `con_Aql` | Aquila |  |  |
+| `con_Leo` | Leo |  |  |
+| `con_Tau` | Taurus |  |  |
+| `con_Gem` | Gemini |  |  |
+| `con_CMa` | Canis Major |  |  |
+| `con_CMi` | Canis Minor |  |  |
+| `con_Sco` | Scorpius |  |  |
+| `con_Boo` | Boötes |  |  |
+| `con_CrB` | Corona Borealis |  |  |
+| `con_Per` | Perseus |  |  |
+| `con_And` | Andromeda |  |  |
+| `con_Peg` | Pegasus |  |  |
+| `con_Aur` | Auriga |  |  |
+| `con_Sgr` | Sagittarius |  |  |
+| `con_Vir` | Virgo |  |  |
+| `con_Lib` | Libra |  |  |
+| `con_Cnc` | Cancer |  |  |
+| `con_Ari` | Aries |  |  |
+| `con_Psc` | Pisces |  |  |
+| `con_Aqr` | Aquarius |  |  |
+| `con_Cap` | Capricornus |  |  |
+| `con_Cru` | Crux |  |  |
+| `con_Cen` | Centaurus |  |  |
+| `con_Oph` | Ophiuchus |  |  |
+| `con_Cet` | Cetus |  |  |

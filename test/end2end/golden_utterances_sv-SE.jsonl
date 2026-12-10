@@ -1,6 +1,9 @@
 {"utterance": "när är nästa förmörkelse", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "när är nästa solförmörkelse", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "när är nästa månförmörkelse", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "visa mig stjärnkartan", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
+{"utterance": "visa mig stjärnorna", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
+{"utterance": "visa mig himlen", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
 {"utterance": "när finns det stjärnfall", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
 {"utterance": "när är nästa meteorsvärm", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
 {"utterance": "finns det stjärnfall i natt", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}

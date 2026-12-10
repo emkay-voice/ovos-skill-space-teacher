@@ -58,6 +58,7 @@ This is what the teacher answers – worked out by the teacher itself for fixed 
 
 > Jupiter comes up in the east at about 10:25 PM and is highest in the south at about 5:00 AM.  
 > It's very bright, and it doesn't twinkle like the stars.  
+> Right now Jupiter is in the constellation Leo.  
 > If the sky is clear, that is – I can't see the clouds.  
 
 **Question: "Can i see mercury?"**
@@ -82,6 +83,14 @@ This is what the teacher answers – worked out by the teacher itself for fixed 
 > Never look straight at the Sun – not even with sunglasses. Use real eclipse glasses, or make a pinhole viewer from a box.  
 > The next eclipse of the Moon you can see from here is Wednesday, January 12, 2028: at about 5:15 AM the Earth's shadow covers part of the Moon.  
 > You can look at an eclipse of the Moon with just your eyes – that's completely safe.  
+
+**Question: "Show me the star map?"**
+
+> Here is the sky over Kvistgård right now, at 8:45 PM. The middle of the map is straight above you, and the edge is the horizon.  
+> Hold the screen up over your head with the top towards the north – then the map matches the sky.  
+> Saturn is the bright dot halfway up in the south-west.  
+> Look for Ursa Major halfway up in the north.  
+> Look for Cassiopeia high up in the north-west.  
 
 ## Kvistgård, Monday, June 21, 2027 · 11:00 PM
 
@@ -117,8 +126,10 @@ This is what the teacher answers – worked out by the teacher itself for fixed 
 
 > I don't know where you are, so I can't work out your sky – the sky looks different from every place on Earth. Set your town in the control panel under Location, and then I can tell you.  
 
-The screen for "what can I see in the sky tonight?" and "what phase is the Moon in?":
+The screen for "what can I see in the sky tonight?", "what phase is the Moon in?" and the star map:
 
 ![](../screens/tonight-en.svg)
 
 ![](../screens/moon-en.svg)
+
+![](../screens/map-en.svg)

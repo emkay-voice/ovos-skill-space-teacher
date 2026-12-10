@@ -162,3 +162,69 @@ F = {
  "eclipse.intent": ["quand est la prochaine éclipse", "quand est la prochaine éclipse de soleil", "quand est la prochaine éclipse de lune",
                     "quand puis-je voir une éclipse", "quand y a-t-il une lune de sang"],
 }
+
+
+# Milestone 2: the star map – machine translated from English, not reviewed
+TJ.update({
+ "title_map": "Carte du ciel",
+ "map_n": "N",
+ "map_e": "E",
+ "map_s": "S",
+ "map_w": "O",
+ "name_star_polaris": "l'étoile Polaire",
+ "map_intro_now": "Voici le ciel au-dessus de {place} en ce moment, à {time}. Le centre de la carte est juste au-dessus de toi, et le bord est l'horizon.",
+ "map_intro_later": "Voici le ciel au-dessus de {place} ce soir à {time}, quand il fait nuit. Le centre de la carte est juste au-dessus de toi, et le bord est l'horizon.",
+ "map_hold": "Tiens l'écran au-dessus de ta tête, le haut vers le nord – la carte correspond alors au ciel.",
+ "map_planet": "{Planet} est le point brillant, {height} {dir}.",
+ "map_figure": "Cherche {con}, {height} {dir}.",
+ "qa_offer_map": "Veux-tu le voir sur la carte du ciel ?",
+ "planet_in": "En ce moment, {planet} est dans la constellation : {con}.",
+ "con_UMa": "la Grande Ourse",
+ "con_UMi": "la Petite Ourse",
+ "con_Cas": "Cassiopée",
+ "con_Cep": "Céphée",
+ "con_Ori": "Orion",
+ "con_Cyg": "le Cygne",
+ "con_Lyr": "la Lyre",
+ "con_Aql": "l'Aigle",
+ "con_Leo": "le Lion",
+ "con_Tau": "le Taureau",
+ "con_Gem": "les Gémeaux",
+ "con_CMa": "le Grand Chien",
+ "con_CMi": "le Petit Chien",
+ "con_Sco": "le Scorpion",
+ "con_Boo": "le Bouvier",
+ "con_CrB": "la Couronne boréale",
+ "con_Per": "Persée",
+ "con_And": "Andromède",
+ "con_Peg": "Pégase",
+ "con_Aur": "le Cocher",
+ "con_Sgr": "le Sagittaire",
+ "con_Vir": "la Vierge",
+ "con_Lib": "la Balance",
+ "con_Cnc": "le Cancer",
+ "con_Ari": "le Bélier",
+ "con_Psc": "les Poissons",
+ "con_Aqr": "le Verseau",
+ "con_Cap": "le Capricorne",
+ "con_Cru": "la Croix du Sud",
+ "con_Cen": "le Centaure",
+ "con_Oph": "Ophiuchus",
+ "con_Cet": "la Baleine"
+})
+F.update({
+ "q_map.voc": [
+  "carte du ciel",
+  "quelles constellations je peux voir",
+  "constellations ce soir",
+  "montre moi les étoiles",
+  "montre moi le ciel"
+ ],
+ "map.intent": [
+  "montre-moi la carte du ciel",
+  "montre-moi les étoiles",
+  "montre-moi le ciel",
+  "quelles constellations je peux voir ce soir",
+  "ouvre la carte du ciel"
+ ]
+})

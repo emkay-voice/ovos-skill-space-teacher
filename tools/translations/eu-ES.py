@@ -157,3 +157,69 @@ F = {
  "eclipse.intent": ["noiz da hurrengo eklipsea", "noiz da hurrengo eguzki eklipsea", "noiz da hurrengo ilargi eklipsea",
                     "noiz ikus dezaket eklipse bat", "noiz da odol ilargia"],
 }
+
+
+# Milestone 2: the star map – machine translated from English, not reviewed
+TJ.update({
+ "title_map": "Zeruko mapa",
+ "map_n": "I",
+ "map_e": "E",
+ "map_s": "H",
+ "map_w": "M",
+ "name_star_polaris": "Izar Polarra",
+ "map_intro_now": "Hau da {place} gaineko zerua oraintxe, {time}etan. Maparen erdia zure gainean dago, eta ertza zerumuga da.",
+ "map_intro_later": "Hau da {place} gaineko zerua gaur gauean {time}etan, ilun dagoenean. Maparen erdia zure gainean dago, eta ertza zerumuga da.",
+ "map_hold": "Eutsi pantailari buru gainean, goiko aldea iparralderantz – orduan mapa zeruarekin bat dator.",
+ "map_planet": "{Planet} da puntu distiratsua, {height} {dir}.",
+ "map_figure": "Bilatu {con}, {height} {dir}.",
+ "qa_offer_map": "Zeruko mapan ikusi nahi duzu?",
+ "planet_in": "Oraintxe {planet} konstelazio honetan dago: {con}.",
+ "con_UMa": "Hartz Nagusia",
+ "con_UMi": "Hartz Txikia",
+ "con_Cas": "Kasiopea",
+ "con_Cep": "Zefeo",
+ "con_Ori": "Orion",
+ "con_Cyg": "Zisnea",
+ "con_Lyr": "Lira",
+ "con_Aql": "Arranoa",
+ "con_Leo": "Lehoia",
+ "con_Tau": "Zezena",
+ "con_Gem": "Bikiak",
+ "con_CMa": "Txakur Nagusia",
+ "con_CMi": "Txakur Txikia",
+ "con_Sco": "Eskorpioia",
+ "con_Boo": "Artzaina",
+ "con_CrB": "Iparraldeko Koroa",
+ "con_Per": "Perseo",
+ "con_And": "Andromeda",
+ "con_Peg": "Pegaso",
+ "con_Aur": "Gurdizaina",
+ "con_Sgr": "Arkularia",
+ "con_Vir": "Birjina",
+ "con_Lib": "Balantza",
+ "con_Cnc": "Karramarroa",
+ "con_Ari": "Aharia",
+ "con_Psc": "Arrainak",
+ "con_Aqr": "Urketaria",
+ "con_Cap": "Ahuntza",
+ "con_Cru": "Hegoaldeko Gurutzea",
+ "con_Cen": "Zentauroa",
+ "con_Oph": "Sugeduna",
+ "con_Cet": "Balea"
+})
+F.update({
+ "q_map.voc": [
+  "zeruko mapa",
+  "zein konstelazio ikus ditzaket",
+  "konstelazioak gaur gauean",
+  "erakutsi izarrak",
+  "erakutsi zerua"
+ ],
+ "map.intent": [
+  "erakutsi zeruko mapa",
+  "erakutsi izarrak",
+  "erakutsi zerua",
+  "zein konstelazio ikus ditzaket gaur gauean",
+  "ireki zeruko mapa"
+ ]
+})

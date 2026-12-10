@@ -1,6 +1,9 @@
 {"utterance": "wanneer is de volgende verduistering", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "wanneer is de volgende zonsverduistering", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "wanneer is de volgende maansverduistering", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "laat me de sterrenkaart zien", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
+{"utterance": "laat me de sterren zien", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
+{"utterance": "laat me de hemel zien", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
 {"utterance": "wanneer zijn er vallende sterren", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
 {"utterance": "wanneer is de volgende meteorenzwerm", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
 {"utterance": "zijn er vannacht vallende sterren", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}

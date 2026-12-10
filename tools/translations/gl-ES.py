@@ -157,3 +157,69 @@ F = {
  "eclipse.intent": ["cando é a próxima eclipse", "cando é a próxima eclipse de sol", "cando é a próxima eclipse de lúa",
                     "cando podo ver unha eclipse", "cando hai lúa de sangue"],
 }
+
+
+# Milestone 2: the star map – machine translated from English, not reviewed
+TJ.update({
+ "title_map": "Mapa do ceo",
+ "map_n": "N",
+ "map_e": "L",
+ "map_s": "S",
+ "map_w": "O",
+ "name_star_polaris": "a Estrela Polar",
+ "map_intro_now": "Este é o ceo sobre {place} agora mesmo, ás {time}. O centro do mapa está xusto enriba de ti, e o bordo é o horizonte.",
+ "map_intro_later": "Este é o ceo sobre {place} esta noite ás {time}, cando xa é de noite. O centro do mapa está xusto enriba de ti, e o bordo é o horizonte.",
+ "map_hold": "Suxeita a pantalla por riba da cabeza coa parte de arriba cara ao norte – así o mapa coincide co ceo.",
+ "map_planet": "{Planet} é o punto brillante, {height} {dir}.",
+ "map_figure": "Busca {con}, {height} {dir}.",
+ "qa_offer_map": "Queres velo no mapa do ceo?",
+ "planet_in": "Agora mesmo {planet} está na constelación de {con}.",
+ "con_UMa": "a Osa Maior",
+ "con_UMi": "a Osa Menor",
+ "con_Cas": "Casiopea",
+ "con_Cep": "Cefeo",
+ "con_Ori": "Orión",
+ "con_Cyg": "o Cisne",
+ "con_Lyr": "a Lira",
+ "con_Aql": "a Aguia",
+ "con_Leo": "Leo",
+ "con_Tau": "Tauro",
+ "con_Gem": "Xémini",
+ "con_CMa": "o Can Maior",
+ "con_CMi": "o Can Menor",
+ "con_Sco": "Escorpio",
+ "con_Boo": "o Boieiro",
+ "con_CrB": "a Coroa Boreal",
+ "con_Per": "Perseo",
+ "con_And": "Andrómeda",
+ "con_Peg": "Pegaso",
+ "con_Aur": "o Cocheiro",
+ "con_Sgr": "Saxitario",
+ "con_Vir": "Virxe",
+ "con_Lib": "Libra",
+ "con_Cnc": "Cancro",
+ "con_Ari": "Aries",
+ "con_Psc": "Pisces",
+ "con_Aqr": "Acuario",
+ "con_Cap": "Capricornio",
+ "con_Cru": "a Cruz do Sur",
+ "con_Cen": "o Centauro",
+ "con_Oph": "Ofiuco",
+ "con_Cet": "a Balea"
+})
+F.update({
+ "q_map.voc": [
+  "mapa do ceo",
+  "que constelacións podo ver",
+  "constelacións esta noite",
+  "amósame as estrelas",
+  "amósame o ceo"
+ ],
+ "map.intent": [
+  "amósame o mapa do ceo",
+  "amósame as estrelas",
+  "amósame o ceo",
+  "que constelacións podo ver esta noite",
+  "abre o mapa do ceo"
+ ]
+})

@@ -157,3 +157,70 @@ F = {
  "eclipse.intent": ["när är nästa förmörkelse", "när är nästa solförmörkelse", "när är nästa månförmörkelse",
                     "när kan jag se en förmörkelse", "när är det blodmåne"],
 }
+
+
+# Milestone 2: the star map – machine translated from English, not reviewed
+TJ.update({
+ "title_map": "Stjärnkartan",
+ "map_n": "N",
+ "map_e": "Ö",
+ "map_s": "S",
+ "map_w": "V",
+ "name_star_polaris": "Polstjärnan",
+ "map_intro_now": "Här är himlen över {place} just nu, klockan {time}. Mitten av kartan är rakt ovanför dig, och kanten är horisonten.",
+ "map_intro_later": "Här är himlen över {place} i kväll klockan {time}, när det är mörkt. Mitten av kartan är rakt ovanför dig, och kanten är horisonten.",
+ "map_hold": "Håll skärmen över huvudet med överkanten mot norr – då stämmer kartan med himlen.",
+ "map_planet": "{Planet} är den ljusa pricken {height} i {dir}.",
+ "map_figure": "Leta efter {con} {height} i {dir}.",
+ "qa_offer_map": "Vill du se det på stjärnkartan?",
+ "planet_in": "Just nu står {planet} i stjärnbilden {con}.",
+ "con_UMa": "Stora björn",
+ "con_UMi": "Lilla björn",
+ "con_Cas": "Cassiopeja",
+ "con_Cep": "Kefeus",
+ "con_Ori": "Orion",
+ "con_Cyg": "Svanen",
+ "con_Lyr": "Lyran",
+ "con_Aql": "Örnen",
+ "con_Leo": "Lejonet",
+ "con_Tau": "Oxen",
+ "con_Gem": "Tvillingarna",
+ "con_CMa": "Stora hund",
+ "con_CMi": "Lilla hund",
+ "con_Sco": "Skorpionen",
+ "con_Boo": "Björnvaktaren",
+ "con_CrB": "Norra kronan",
+ "con_Per": "Perseus",
+ "con_And": "Andromeda",
+ "con_Peg": "Pegasus",
+ "con_Aur": "Kusken",
+ "con_Sgr": "Skytten",
+ "con_Vir": "Jungfrun",
+ "con_Lib": "Vågen",
+ "con_Cnc": "Kräftan",
+ "con_Ari": "Väduren",
+ "con_Psc": "Fiskarna",
+ "con_Aqr": "Vattumannen",
+ "con_Cap": "Stenbocken",
+ "con_Cru": "Södra korset",
+ "con_Cen": "Kentauren",
+ "con_Oph": "Ormbäraren",
+ "con_Cet": "Valfisken"
+})
+F.update({
+ "q_map.voc": [
+  "stjärnkarta",
+  "stjärnkartan",
+  "vilka stjärnbilder kan jag se",
+  "stjärnbilder i kväll",
+  "visa mig stjärnorna",
+  "visa mig himlen"
+ ],
+ "map.intent": [
+  "visa mig stjärnkartan",
+  "visa mig stjärnorna",
+  "visa mig himlen",
+  "vilka stjärnbilder kan jag se i kväll",
+  "öppna stjärnkartan"
+ ]
+})

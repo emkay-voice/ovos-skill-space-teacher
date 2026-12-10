@@ -30,19 +30,19 @@ from ovos_teacher_core.speech import Renderer, Said
 from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
 
-from . import board, sky
+from . import board, sky, starmap
 
 #: the questions, most particular first: the first whose phrases are in the
 #: sentence answers it ("when is the next full moon" is about the full moon,
 #: not the Moon in general)
 ASKS = ("q_eclipse_sun", "q_eclipse_moon", "q_eclipse", "q_meteors", "q_full_moon", "q_new_moon",
-        "q_moon_phase", "q_moon", "q_sunrise", "q_sunset", "q_daylength", "q_planets", "q_tonight")
+        "q_moon_phase", "q_moon", "q_sunrise", "q_sunset", "q_daylength", "q_map", "q_planets", "q_tonight")
 FAINT = ("uranus", "neptune")
 #: how sure the teacher is that a question is its own – high: the sky here is
 #: worked out, Wikipedia can't know it
 CONF = 0.92
-#: the star map (milestone 2): "shall I show it on the star map?" once it exists
-STAR_MAP = False
+#: after these answers: "shall I show it on the star map?"
+MAP_AFTER = ("q_tonight", "q_planets", "planet")
 
 
 def _norm(text: str) -> str:
@@ -53,8 +53,8 @@ def _norm(text: str) -> str:
 class Answer:
     """What is said, line by line, and what is shown while it is."""
 
-    def __init__(self, title: str, place: str = "", drawing: Optional[dict] = None):
-        self.title, self.place, self.drawing = title, place, drawing
+    def __init__(self, title: str, place: str = "", drawing: Optional[dict] = None, kind: str = ""):
+        self.title, self.place, self.drawing, self.kind = title, place, drawing, kind
         self.lines: List[Tuple[str, str]] = []          # (said, written)
 
     def add(self, pair):
@@ -104,7 +104,7 @@ class SpaceTeacherSkill(TeacherSkill):
     def initialize(self):
         super().initialize()
         self.clock = None           # a fixed "now" for tests, the guide and demos
-        for name in ("tonight", "sun", "moon", "planets", "meteors", "eclipse"):
+        for name in ("tonight", "sun", "moon", "planets", "meteors", "eclipse", "map"):
             self.register_intent_file(f"{name}.intent", self.handle_sky)
 
     # ---- where and when ---------------------------------------------------------
@@ -147,7 +147,7 @@ class SpaceTeacherSkill(TeacherSkill):
 
     #: fields whose value is an id said with a word from the texts
     FIELD_WORDS = {"planet": "name_", "dir": "dir_", "best_dir": "dir_", "height": "height_",
-                   "shower": "shower_", "at_start": ""}
+                   "shower": "shower_", "at_start": "", "con": "con_"}
 
     def say_value(self, value, field, lang):
         if isinstance(value, str):
@@ -271,8 +271,15 @@ class SpaceTeacherSkill(TeacherSkill):
             a = Answer(r.pair("title_no_place")[1])
             return a.add(r.pair("no_place"))
         now = self.now(place)
+        a = self._sky_answer(kind, utterance, place, now, r)
+        a.kind = kind.split(":")[0]
+        return a
+
+    def _sky_answer(self, kind, utterance, place, now, r) -> Answer:
         if kind.startswith("planet:"):
             return self.planet_answer(kind.split(":", 1)[1], place, now, r)
+        if kind == "q_map":
+            return self.map_answer(place, now, r)
         if kind == "q_tonight":
             return self.tonight(place, now, r)
         if kind == "q_planets":
@@ -426,6 +433,8 @@ class SpaceTeacherSkill(TeacherSkill):
         a.add(self.planet_line(seen[0], n, r, today))
         if r.has("note_" + planet):
             a.add(self.line(r, "note_" + planet, {}, today))
+        a.add(self.line(r, "planet_in", {"planet": planet, "con": self.con(r, *starmap.constellation_of(
+            planet, seen[0].best, place))}, today))
         return a.add(self.line(r, "clouds", {}, today))
 
     # tonight
@@ -455,6 +464,46 @@ class SpaceTeacherSkill(TeacherSkill):
             a.add(self.line(r, "tonight_meteors_soon", {"shower": sh.shower.id,
                                                         "night": self.night_of(r, sh.peak)}, today))
         return a.add(self.line(r, "clouds", {}, today))
+
+    # the star map
+    def con(self, r, abbr: str, latin: str = ""):
+        """A constellation as said: its name in the texts, else its Latin name."""
+        return abbr if r.has("con_" + abbr) else Said(latin or abbr)
+
+    def star_name(self, star_id: str, r) -> str:
+        return r.line("name_star_" + star_id) if r.has("name_star_" + star_id) else star_id
+
+    def map_drawing(self, m: starmap.Map, place, r) -> dict:
+        labels = [[*starmap.xy(alt, az), r.pair("con_" + abbr)[1]]
+                  for abbr, (alt, az) in m.figures.items() if r.has("con_" + abbr)]
+        return {"kind": "map", "stars": m.stars, "lines": m.lines, "labels": labels,
+                "named": [[x, y, self.star_name(sid, r)] for x, y, sid, _ in m.named[:8]],
+                "planets": [[x, y, r.pair("name_" + p)[1], starmap.COLOURS[p]] for x, y, p, *_ in m.planets],
+                "moon": m.moon[:3] if m.moon else None, "south": place.lat < 0,
+                "dirs": {k: r.pair("map_" + k)[1] for k in "nesw"}}
+
+    def map_answer(self, place, now, r) -> Answer:
+        """The sky right now – or tonight, when it is dark – on the star map, and
+        the easiest things on it to find."""
+        today = now.date()
+        n = sky.night(place, now)
+        when = now if (n is None or n.started) else self.about(n.start)
+        m = starmap.make(place, when)
+        a = Answer(r.pair("title_map")[1], place.name, self.map_drawing(m, place, r))
+        a.add(self.line(r, "map_intro_now" if when == now else "map_intro_later", {"place": place.name, "time": when},
+                        today))
+        a.add(self.line(r, "map_hold", {}, today))
+        if m.planets:
+            x, y, p, alt, az, mag = min(m.planets, key=lambda q: q[5])
+            a.add(self.line(r, "map_planet", {"planet": p, "height": sky.height(alt), "dir": sky.direction(az)}, today))
+        shown = 0
+        for abbr in starmap.EASY:
+            if abbr in m.figures and m.figures[abbr][0] > 20 and shown < 2:
+                alt, az = m.figures[abbr]
+                a.add(self.line(r, "map_figure", {"con": abbr, "height": sky.height(alt),
+                                                  "dir": sky.direction(az)}, today))
+                shown += 1
+        return a
 
     # shooting stars
     def meteors_answer(self, place, now, r, shower_id=None) -> Answer:
@@ -527,14 +576,25 @@ class SpaceTeacherSkill(TeacherSkill):
             self.show_board(a.board(i))
             self.say(said)
 
+    def offer_map(self, a: Answer):
+        """ "Vil du se det på stjernekortet?" after tonight's sky and the planets."""
+        if a.kind not in MAP_AFTER or not self.has_screen() or not self.place():
+            return
+        r = self._teacher().renderer
+        if self.ask_yesno(r.line("qa_offer_map")) == "yes":
+            self.say_answer(self.sky_answer("", "q_map"))
+
     def handle_sky(self, message):
         utterance = message.data.get("utterance", "")
         kind = self.what(utterance)
         if not kind:
             # the intent knew it was about the sky, the phrases didn't: tonight's sky
             kind = {"sun": "q_sunset", "moon": "q_moon", "planets": "q_planets", "meteors": "q_meteors",
-                    "eclipse": "q_eclipse"}.get(message.msg_type.split(":")[-1].split(".")[0], "q_tonight")
-        self.say_answer(self.sky_answer(utterance, kind))
+                    "eclipse": "q_eclipse", "map": "q_map"}.get(message.msg_type.split(":")[-1].split(".")[0],
+                                                                 "q_tonight")
+        a = self.sky_answer(utterance, kind)
+        self.say_answer(a)
+        self.offer_map(a)
 
     def draw_board(self, b):
         return board.svg(b)
@@ -545,9 +605,15 @@ class SpaceTeacherSkill(TeacherSkill):
         if not a:
             return None
         data = {"answer": a.said, "conf": CONF, "lesson": False, "board": a.board()}
-        if STAR_MAP:
+        if a.kind in MAP_AFTER and self.has_screen() and self.place():
             data.update(offer="qa_offer_map", then="map")
         return data
+
+    def after_answer(self, data: dict):
+        if data.get("then") == "map":
+            self.say_answer(self.sky_answer("", "q_map"))
+            return
+        super().after_answer(data)
 
     def handle_question_action(self, message):
         data = message.data.get("callback_data") or {}

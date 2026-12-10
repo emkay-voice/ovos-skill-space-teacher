@@ -158,3 +158,69 @@ F = {
  "eclipse.intent": ["quan és el proper eclipsi", "quan és el proper eclipsi de sol", "quan és el proper eclipsi de lluna",
                     "quan puc veure un eclipsi", "quan hi ha lluna de sang"],
 }
+
+
+# Milestone 2: the star map – machine translated from English, not reviewed
+TJ.update({
+ "title_map": "Mapa del cel",
+ "map_n": "N",
+ "map_e": "E",
+ "map_s": "S",
+ "map_w": "O",
+ "name_star_polaris": "l'estrella Polar",
+ "map_intro_now": "Aquest és el cel sobre {place} ara mateix, a les {time}. El centre del mapa és just a sobre teu, i la vora és l'horitzó.",
+ "map_intro_later": "Aquest és el cel sobre {place} aquesta nit a les {time}, quan és fosc. El centre del mapa és just a sobre teu, i la vora és l'horitzó.",
+ "map_hold": "Aguanta la pantalla per sobre del cap amb la part de dalt cap al nord – així el mapa coincideix amb el cel.",
+ "map_planet": "{Planet} és el punt brillant, {height} {dir}.",
+ "map_figure": "Busca {con}, {height} {dir}.",
+ "qa_offer_map": "Ho vols veure al mapa del cel?",
+ "planet_in": "Ara mateix {planet} és a la constel·lació de {con}.",
+ "con_UMa": "l'Óssa Major",
+ "con_UMi": "l'Óssa Menor",
+ "con_Cas": "Cassiopea",
+ "con_Cep": "Cefeu",
+ "con_Ori": "Orió",
+ "con_Cyg": "el Cigne",
+ "con_Lyr": "la Lira",
+ "con_Aql": "l'Àguila",
+ "con_Leo": "Lleó",
+ "con_Tau": "Taure",
+ "con_Gem": "Bessons",
+ "con_CMa": "el Ca Major",
+ "con_CMi": "el Ca Menor",
+ "con_Sco": "Escorpí",
+ "con_Boo": "el Bover",
+ "con_CrB": "la Corona Boreal",
+ "con_Per": "Perseu",
+ "con_And": "Andròmeda",
+ "con_Peg": "Pegàs",
+ "con_Aur": "el Cotxer",
+ "con_Sgr": "Sagitari",
+ "con_Vir": "Verge",
+ "con_Lib": "Balança",
+ "con_Cnc": "Cranc",
+ "con_Ari": "Àries",
+ "con_Psc": "Peixos",
+ "con_Aqr": "Aquari",
+ "con_Cap": "Capricorn",
+ "con_Cru": "la Creu del Sud",
+ "con_Cen": "el Centaure",
+ "con_Oph": "Serpentari",
+ "con_Cet": "la Balena"
+})
+F.update({
+ "q_map.voc": [
+  "mapa del cel",
+  "quines constel·lacions puc veure",
+  "constel·lacions aquesta nit",
+  "ensenya'm les estrelles",
+  "ensenya'm el cel"
+ ],
+ "map.intent": [
+  "ensenya'm el mapa del cel",
+  "ensenya'm les estrelles",
+  "ensenya'm el cel",
+  "quines constel·lacions puc veure aquesta nit",
+  "obre el mapa del cel"
+ ]
+})

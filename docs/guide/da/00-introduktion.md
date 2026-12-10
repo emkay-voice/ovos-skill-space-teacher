@@ -22,6 +22,7 @@ skal fortælle om himlen – og især om *din* himmel, i aften, dér hvor du bor
   på, og om Månen lyser dem væk.
 - **Formørkelser:** den næste sol- og måneformørkelse, man kan se herfra –
   altid med advarslen om aldrig at kigge direkte på Solen.
+- **Stjernekortet:** "vis mig stjernekortet" – hele himlen lige nu (eller i aften, når det er mørkt) med de klare stjerner, stjernebillederne, planeterne og Månen, og de letteste ting at finde. Det bliver tilbudt efter "hvad kan jeg se på himlen i aften?" og spørgsmål om planeterne.
 
 Det hele bliver regnet ud på enheden. Der bliver ikke hentet noget fra
 internettet. Hvert svar står også på skærmen, mens det bliver sagt, og ved
@@ -29,7 +30,6 @@ spørgsmål om Månen er den tegnet i sin fase.
 
 ## Hvad der kommer
 
-2. Et stjernekort over himlen lige nu, med de klare stjerner og stjernebillederne.
 3. Lektioner på niveau 1 og 2 ("Solen, Månen og stjernerne", "Solsystemet og
    himlen") med opgaver som "Hvor stor? Hvor langt?" og "Hvilken planet?".
 4. Niveau 3 og 4 (universet, sorte huller, for voksne og nysgerrige),

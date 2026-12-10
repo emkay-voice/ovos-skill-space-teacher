@@ -1,6 +1,9 @@
 {"utterance": "noiz da hurrengo eklipsea", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "noiz da hurrengo eguzki eklipsea", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "noiz da hurrengo ilargi eklipsea", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "erakutsi zeruko mapa", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
+{"utterance": "erakutsi izarrak", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
+{"utterance": "erakutsi zerua", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
 {"utterance": "noiz daude izar iheskorrak", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
 {"utterance": "noiz da hurrengo meteoro zaparrada", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
 {"utterance": "izar iheskorrak daude gaur gauean", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}

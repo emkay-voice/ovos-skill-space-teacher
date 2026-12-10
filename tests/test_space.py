@@ -112,6 +112,8 @@ def skill(tmp_path, monkeypatch):
     s.say = lambda text, *a, **k: s.said.append(text)
     s.speak = lambda text, *a, **k: s.said.append(text)
     s.show_board = lambda b: s.boards.append(b)
+    s.answers = []
+    s.ask_yesno = lambda prompt, *a, **k: (s.said.append(prompt), s.answers.pop(0) if s.answers else "no")[1]
     yield s
     s.shutdown()
 
@@ -125,6 +127,7 @@ QUESTIONS = {
               "hvor er venus": "planet:venus", "hvornår er der stjerneskud": "q_meteors",
               "hvornår er perseiderne": "q_meteors", "hvornår er den næste formørkelse": "q_eclipse",
               "hvornår er der solformørkelse": "q_eclipse_sun", "hvornår er den næste måneformørkelse": "q_eclipse_moon",
+              "vis mig stjernekortet": "q_map", "hvilke stjernebilleder kan jeg se": "q_map",
               "hvordan bliver vejret i morgen": None, "hvad er klokken": None},
     "en-US": {"what can I see in the sky tonight": "q_tonight", "when does the sun set": "q_sunset",
               "when is sunrise tomorrow": "q_sunrise", "what phase is the moon in": "q_moon_phase",
@@ -147,7 +150,7 @@ def test_every_question_is_answered_in_every_language(skill, lang):
     skill.state["lang"] = lang
     kinds = ["q_tonight", "q_sunset", "q_sunrise", "q_daylength", "q_moon_phase", "q_moon", "q_full_moon",
              "q_new_moon", "q_planets", "planet:jupiter", "planet:mercury", "planet:uranus", "planet:earth",
-             "q_meteors", "q_eclipse", "q_eclipse_sun", "q_eclipse_moon"]
+             "q_meteors", "q_eclipse", "q_eclipse_sun", "q_eclipse_moon", "q_map"]
     for at in (dt.datetime(2026, 12, 10, 12, tzinfo=CPH), dt.datetime(2026, 12, 10, 20, 45, tzinfo=CPH),
                dt.datetime(2026, 12, 24, 3, tzinfo=CPH), dt.datetime(2027, 6, 21, 23, tzinfo=CPH)):
         skill.clock = at
@@ -223,7 +226,7 @@ def test_common_query(skill):
 def test_intents(skill):
     skill.handle_sky(Message("ovos-skill-space-teacher.test:tonight.intent",
                              {"utterance": "hvad kan jeg se på himlen i aften"}))
-    assert len(skill.said) == len(skill.boards) > 5
+    assert len(skill.said) == len(skill.boards) + 1 > 5     # and "vil du se det på stjernekortet?"
     skill.said.clear()
     skill.handle_sky(Message("ovos-skill-space-teacher.test:moon.intent", {"utterance": "månen"}))
     assert skill.said and "Månen" in skill.said[0]
@@ -269,3 +272,57 @@ def test_the_golden_utterances_are_understood(skill, lang):
     assert rows
     for row in rows:
         assert skill.what(row["utterance"]), (lang, row["utterance"])
+
+
+# ---- the star map (milestone 2) --------------------------------------------------------
+
+def test_the_constellation_figures_are_real_stars_in_their_own_constellation():
+    import astronomy as ae
+    from ovos_skill_space_teacher import constellations as C, starmap
+    stars = starmap.by_bayer()
+    for abbr, lines in C.LINES.items():
+        for a, b in lines:
+            for name in (C.resolve(abbr, a), C.resolve(abbr, b)):
+                assert name in stars, name
+                s = stars[name]
+                assert ae.Constellation(s[1] / 15, s[2]).symbol == name.split()[1], name
+    for bayer in C.STARS:
+        assert bayer in stars, bayer
+
+
+def test_the_star_map_over_kvistgaard(skill):
+    from ovos_skill_space_teacher import starmap
+    m = starmap.make(KVISTGAARD, dt.datetime(2026, 12, 10, 21, 30, tzinfo=CPH))
+    assert len(m.stars) > 600 and m.lines
+    assert {"UMa", "Ori", "Cas"} <= set(m.figures)
+    assert sky.direction(m.figures["Ori"][1]) in ("e", "se")
+    assert {p[2] for p in m.planets} >= {"jupiter", "saturn"}
+    assert all(x * x + y * y <= 1.0001 for x, y, _ in m.stars)
+    skill.clock = dt.datetime(2026, 12, 10, 21, 30, tzinfo=CPH)
+    a = skill.sky_answer("vis mig stjernekortet")
+    said = a.said
+    assert "Kig efter Store Bjørn" in said and "Orion" in said and "Jupiter er den klare prik" in said
+    svg = board.svg(a.board())
+    assert "Store Bjørn" in svg and 'clip-path="url(#sky)"' in svg
+
+
+def test_the_map_is_of_tonight_in_daylight(skill):
+    skill.clock = dt.datetime(2026, 12, 10, 12, 0, tzinfo=CPH)
+    said = skill.sky_answer("", "q_map").said
+    assert "i aften klokken 16 15" in said or "i aften klokken 16" in said
+
+
+def test_the_map_is_offered_after_tonight(skill):
+    skill.answers = ["yes"]
+    skill.handle_sky(Message("x:tonight.intent", {"utterance": "hvad kan jeg se på himlen i aften"}))
+    r = skill._teacher().renderer
+    assert r.line("qa_offer_map") in skill.said
+    assert skill.boards[-1]["drawing"]["kind"] == "map"
+    data = skill.answer_question("hvilke planeter kan jeg se i aften")
+    assert data["offer"] == "qa_offer_map" and data["then"] == "map"
+    assert "offer" not in skill.answer_question("hvornår går solen ned")
+
+
+def test_which_constellation_a_planet_is_in(skill):
+    said = skill.sky_answer("kan jeg se jupiter i aften").said
+    assert "står Jupiter i stjernebilledet" in said

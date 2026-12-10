@@ -158,3 +158,69 @@ F = {
  "eclipse.intent": ["wanneer is de volgende verduistering", "wanneer is de volgende zonsverduistering",
                     "wanneer is de volgende maansverduistering", "wanneer kan ik een verduistering zien", "wanneer is er een bloedmaan"],
 }
+
+
+# Milestone 2: the star map – machine translated from English, not reviewed
+TJ.update({
+ "title_map": "Sterrenkaart",
+ "map_n": "N",
+ "map_e": "O",
+ "map_s": "Z",
+ "map_w": "W",
+ "name_star_polaris": "Poolster",
+ "map_intro_now": "Hier is de hemel boven {place} op dit moment, om {time}. Het midden van de kaart is recht boven je, en de rand is de horizon.",
+ "map_intro_later": "Hier is de hemel boven {place} vanavond om {time}, als het donker is. Het midden van de kaart is recht boven je, en de rand is de horizon.",
+ "map_hold": "Houd het scherm boven je hoofd met de bovenkant naar het noorden – dan klopt de kaart met de hemel.",
+ "map_planet": "{Planet} is het heldere stipje, {height} in het {dir}.",
+ "map_figure": "Zoek het sterrenbeeld {con}, {height} in het {dir}.",
+ "qa_offer_map": "Wil je het op de sterrenkaart zien?",
+ "planet_in": "Op dit moment staat {planet} in het sterrenbeeld {con}.",
+ "con_UMa": "Grote Beer",
+ "con_UMi": "Kleine Beer",
+ "con_Cas": "Cassiopeia",
+ "con_Cep": "Cepheus",
+ "con_Ori": "Orion",
+ "con_Cyg": "Zwaan",
+ "con_Lyr": "Lier",
+ "con_Aql": "Arend",
+ "con_Leo": "Leeuw",
+ "con_Tau": "Stier",
+ "con_Gem": "Tweelingen",
+ "con_CMa": "Grote Hond",
+ "con_CMi": "Kleine Hond",
+ "con_Sco": "Schorpioen",
+ "con_Boo": "Ossenhoeder",
+ "con_CrB": "Noorderkroon",
+ "con_Per": "Perseus",
+ "con_And": "Andromeda",
+ "con_Peg": "Pegasus",
+ "con_Aur": "Voerman",
+ "con_Sgr": "Boogschutter",
+ "con_Vir": "Maagd",
+ "con_Lib": "Weegschaal",
+ "con_Cnc": "Kreeft",
+ "con_Ari": "Ram",
+ "con_Psc": "Vissen",
+ "con_Aqr": "Waterman",
+ "con_Cap": "Steenbok",
+ "con_Cru": "Zuiderkruis",
+ "con_Cen": "Centaur",
+ "con_Oph": "Slangendrager",
+ "con_Cet": "Walvis"
+})
+F.update({
+ "q_map.voc": [
+  "sterrenkaart",
+  "welke sterrenbeelden kan ik zien",
+  "sterrenbeelden vanavond",
+  "laat me de sterren zien",
+  "laat me de hemel zien"
+ ],
+ "map.intent": [
+  "laat me de sterrenkaart zien",
+  "laat me de sterren zien",
+  "laat me de hemel zien",
+  "welke sterrenbeelden kan ik vanavond zien",
+  "open de sterrenkaart"
+ ]
+})

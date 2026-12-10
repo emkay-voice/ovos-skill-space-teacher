@@ -159,3 +159,69 @@ F = {
  "eclipse.intent": ["wann ist die nächste finsternis", "wann ist die nächste sonnenfinsternis", "wann ist die nächste mondfinsternis",
                     "wann kann ich eine finsternis sehen", "wann gibt es einen blutmond"],
 }
+
+
+# Milestone 2: the star map – machine translated from English, not reviewed
+TJ.update({
+ "title_map": "Sternkarte",
+ "map_n": "N",
+ "map_e": "O",
+ "map_s": "S",
+ "map_w": "W",
+ "name_star_polaris": "Polarstern",
+ "map_intro_now": "Hier ist der Himmel über {place} gerade jetzt, um {time}. Die Mitte der Karte ist genau über dir, und der Rand ist der Horizont.",
+ "map_intro_later": "Hier ist der Himmel über {place} heute Abend um {time}, wenn es dunkel ist. Die Mitte der Karte ist genau über dir, und der Rand ist der Horizont.",
+ "map_hold": "Halte den Bildschirm über deinen Kopf, mit dem oberen Rand nach Norden – dann passt die Karte zum Himmel.",
+ "map_planet": "{Planet} ist der helle Punkt, {height} im {dir}.",
+ "map_figure": "Such nach dem Sternbild {con}, {height} im {dir}.",
+ "qa_offer_map": "Möchtest du es auf der Sternkarte sehen?",
+ "planet_in": "Gerade steht {planet} im Sternbild {con}.",
+ "con_UMa": "Großer Bär",
+ "con_UMi": "Kleiner Bär",
+ "con_Cas": "Kassiopeia",
+ "con_Cep": "Kepheus",
+ "con_Ori": "Orion",
+ "con_Cyg": "Schwan",
+ "con_Lyr": "Leier",
+ "con_Aql": "Adler",
+ "con_Leo": "Löwe",
+ "con_Tau": "Stier",
+ "con_Gem": "Zwillinge",
+ "con_CMa": "Großer Hund",
+ "con_CMi": "Kleiner Hund",
+ "con_Sco": "Skorpion",
+ "con_Boo": "Bärenhüter",
+ "con_CrB": "Nördliche Krone",
+ "con_Per": "Perseus",
+ "con_And": "Andromeda",
+ "con_Peg": "Pegasus",
+ "con_Aur": "Fuhrmann",
+ "con_Sgr": "Schütze",
+ "con_Vir": "Jungfrau",
+ "con_Lib": "Waage",
+ "con_Cnc": "Krebs",
+ "con_Ari": "Widder",
+ "con_Psc": "Fische",
+ "con_Aqr": "Wassermann",
+ "con_Cap": "Steinbock",
+ "con_Cru": "Kreuz des Südens",
+ "con_Cen": "Zentaur",
+ "con_Oph": "Schlangenträger",
+ "con_Cet": "Walfisch"
+})
+F.update({
+ "q_map.voc": [
+  "sternkarte",
+  "welche sternbilder kann ich sehen",
+  "sternbilder heute abend",
+  "zeig mir die sterne",
+  "zeig mir den himmel"
+ ],
+ "map.intent": [
+  "zeig mir die sternkarte",
+  "zeig mir die sterne",
+  "zeig mir den himmel",
+  "welche sternbilder kann ich heute abend sehen",
+  "öffne die sternkarte"
+ ]
+})

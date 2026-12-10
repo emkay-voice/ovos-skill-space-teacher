@@ -23,6 +23,7 @@ tonight, where you live.
   can hope for, and whether the Moon washes them out.
 - **Eclipses:** the next eclipse of the Sun and of the Moon you can see from
   here – always with the warning never to look straight at the Sun.
+- **The star map:** "show me the star map" – the whole sky right now (or tonight, when it's dark) with the bright stars, the constellations, the planets and the Moon, and the easiest things to find. It is offered after "what can I see in the sky tonight?" and questions about the planets.
 
 All of it is worked out on the device. Nothing is fetched from the internet.
 Every answer is also written on the screen as it is said, and when the
@@ -30,7 +31,6 @@ question is about the Moon, the Moon is drawn in its phase.
 
 ## What comes next
 
-2. A star map of the sky right now, with the bright stars and the constellations.
 3. Lessons at levels 1 and 2 ("The Sun, the Moon and the stars", "The solar
    system and the sky") with "How big? How far?" and "Which planet?".
 4. Levels 3 and 4 (the universe, black holes, for grown-ups and the curious),

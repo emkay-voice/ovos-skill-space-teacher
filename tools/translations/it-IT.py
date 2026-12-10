@@ -156,3 +156,69 @@ F = {
  "eclipse.intent": ["quando è la prossima eclissi", "quando è la prossima eclissi di sole", "quando è la prossima eclissi di luna",
                     "quando posso vedere un'eclissi", "quando c'è la luna di sangue"],
 }
+
+
+# Milestone 2: the star map – machine translated from English, not reviewed
+TJ.update({
+ "title_map": "Mappa del cielo",
+ "map_n": "N",
+ "map_e": "E",
+ "map_s": "S",
+ "map_w": "O",
+ "name_star_polaris": "la Stella Polare",
+ "map_intro_now": "Ecco il cielo sopra {place} in questo momento, alle {time}. Il centro della mappa è proprio sopra di te, e il bordo è l'orizzonte.",
+ "map_intro_later": "Ecco il cielo sopra {place} stasera alle {time}, quando è buio. Il centro della mappa è proprio sopra di te, e il bordo è l'orizzonte.",
+ "map_hold": "Tieni lo schermo sopra la testa con il lato in alto verso nord – così la mappa corrisponde al cielo.",
+ "map_planet": "{Planet} è il puntino luminoso, {height} {dir}.",
+ "map_figure": "Cerca {con}, {height} {dir}.",
+ "qa_offer_map": "Vuoi vederlo sulla mappa del cielo?",
+ "planet_in": "In questo momento {planet} si trova nella costellazione: {con}.",
+ "con_UMa": "l'Orsa Maggiore",
+ "con_UMi": "l'Orsa Minore",
+ "con_Cas": "Cassiopea",
+ "con_Cep": "Cefeo",
+ "con_Ori": "Orione",
+ "con_Cyg": "il Cigno",
+ "con_Lyr": "la Lira",
+ "con_Aql": "l'Aquila",
+ "con_Leo": "il Leone",
+ "con_Tau": "il Toro",
+ "con_Gem": "i Gemelli",
+ "con_CMa": "il Cane Maggiore",
+ "con_CMi": "il Cane Minore",
+ "con_Sco": "lo Scorpione",
+ "con_Boo": "il Boote",
+ "con_CrB": "la Corona Boreale",
+ "con_Per": "Perseo",
+ "con_And": "Andromeda",
+ "con_Peg": "Pegaso",
+ "con_Aur": "l'Auriga",
+ "con_Sgr": "il Sagittario",
+ "con_Vir": "la Vergine",
+ "con_Lib": "la Bilancia",
+ "con_Cnc": "il Cancro",
+ "con_Ari": "l'Ariete",
+ "con_Psc": "i Pesci",
+ "con_Aqr": "l'Acquario",
+ "con_Cap": "il Capricorno",
+ "con_Cru": "la Croce del Sud",
+ "con_Cen": "il Centauro",
+ "con_Oph": "l'Ofiuco",
+ "con_Cet": "la Balena"
+})
+F.update({
+ "q_map.voc": [
+  "mappa del cielo",
+  "quali costellazioni posso vedere",
+  "costellazioni stasera",
+  "mostrami le stelle",
+  "mostrami il cielo"
+ ],
+ "map.intent": [
+  "mostrami la mappa del cielo",
+  "mostrami le stelle",
+  "mostrami il cielo",
+  "quali costellazioni posso vedere stasera",
+  "apri la mappa del cielo"
+ ]
+})

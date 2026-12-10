@@ -66,6 +66,198 @@
    "role": null,
    "date": null
   },
+  "con_And.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aql.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aqr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ari.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aur.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Boo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cap.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cas.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cen.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cnc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CrB.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cru.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cyg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Gem.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Leo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lib.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lyr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Oph.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ori.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Peg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Per.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Psc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sco.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sgr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Tau.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Vir.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "controlpanel.json": {
    "reviewed": false,
    "by": null,
@@ -307,6 +499,66 @@
    "date": null
   },
   "lessons_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_e.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_figure.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_hold.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_n.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_planet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_s.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_w.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -612,6 +864,12 @@
    "role": null,
    "date": null
   },
+  "name_star_polaris.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "name_uranus.dialog": {
    "reviewed": false,
    "by": null,
@@ -720,6 +978,12 @@
    "role": null,
    "date": null
   },
+  "planet_in.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "planet_middle.dialog": {
    "reviewed": false,
    "by": null,
@@ -804,6 +1068,12 @@
    "role": null,
    "date": null
   },
+  "q_map.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_meteors.voc": {
    "reviewed": false,
    "by": null,
@@ -853,6 +1123,12 @@
    "date": null
   },
   "q_tonight.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_offer_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -1045,6 +1321,12 @@
    "date": null
   },
   "title_eclipse.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -1232,6 +1514,198 @@
    "role": null,
    "date": null
   },
+  "con_And.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aql.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aqr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ari.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aur.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Boo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cap.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cas.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cen.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cnc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CrB.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cru.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cyg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Gem.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Leo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lib.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lyr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Oph.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ori.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Peg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Per.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Psc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sco.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sgr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Tau.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Vir.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "controlpanel.json": {
    "reviewed": false,
    "by": null,
@@ -1473,6 +1947,66 @@
    "date": null
   },
   "lessons_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_e.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_figure.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_hold.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_n.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_planet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_s.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_w.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -1778,6 +2312,12 @@
    "role": null,
    "date": null
   },
+  "name_star_polaris.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "name_uranus.dialog": {
    "reviewed": false,
    "by": null,
@@ -1886,6 +2426,12 @@
    "role": null,
    "date": null
   },
+  "planet_in.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "planet_middle.dialog": {
    "reviewed": false,
    "by": null,
@@ -1970,6 +2516,12 @@
    "role": null,
    "date": null
   },
+  "q_map.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_meteors.voc": {
    "reviewed": false,
    "by": null,
@@ -2019,6 +2571,12 @@
    "date": null
   },
   "q_tonight.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_offer_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -2211,6 +2769,12 @@
    "date": null
   },
   "title_eclipse.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -2398,6 +2962,198 @@
    "role": null,
    "date": null
   },
+  "con_And.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aql.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aqr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ari.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aur.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Boo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cap.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cas.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cen.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cnc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CrB.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cru.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cyg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Gem.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Leo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lib.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lyr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Oph.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ori.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Peg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Per.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Psc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sco.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sgr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Tau.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Vir.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "controlpanel.json": {
    "reviewed": false,
    "by": null,
@@ -2639,6 +3395,66 @@
    "date": null
   },
   "lessons_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_e.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_figure.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_hold.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_n.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_planet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_s.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_w.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -2944,6 +3760,12 @@
    "role": null,
    "date": null
   },
+  "name_star_polaris.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "name_uranus.dialog": {
    "reviewed": false,
    "by": null,
@@ -3052,6 +3874,12 @@
    "role": null,
    "date": null
   },
+  "planet_in.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "planet_middle.dialog": {
    "reviewed": false,
    "by": null,
@@ -3136,6 +3964,12 @@
    "role": null,
    "date": null
   },
+  "q_map.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_meteors.voc": {
    "reviewed": false,
    "by": null,
@@ -3185,6 +4019,12 @@
    "date": null
   },
   "q_tonight.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_offer_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -3377,6 +4217,12 @@
    "date": null
   },
   "title_eclipse.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -3564,6 +4410,198 @@
    "role": null,
    "date": null
   },
+  "con_And.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aql.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aqr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ari.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aur.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Boo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cap.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cas.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cen.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cnc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CrB.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cru.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cyg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Gem.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Leo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lib.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lyr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Oph.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ori.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Peg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Per.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Psc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sco.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sgr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Tau.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Vir.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "controlpanel.json": {
    "reviewed": false,
    "by": null,
@@ -3805,6 +4843,66 @@
    "date": null
   },
   "lessons_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_e.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_figure.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_hold.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_n.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_planet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_s.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_w.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -4110,6 +5208,12 @@
    "role": null,
    "date": null
   },
+  "name_star_polaris.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "name_uranus.dialog": {
    "reviewed": false,
    "by": null,
@@ -4218,6 +5322,12 @@
    "role": null,
    "date": null
   },
+  "planet_in.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "planet_middle.dialog": {
    "reviewed": false,
    "by": null,
@@ -4302,6 +5412,12 @@
    "role": null,
    "date": null
   },
+  "q_map.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_meteors.voc": {
    "reviewed": false,
    "by": null,
@@ -4351,6 +5467,12 @@
    "date": null
   },
   "q_tonight.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_offer_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -4543,6 +5665,12 @@
    "date": null
   },
   "title_eclipse.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -4730,6 +5858,198 @@
    "role": null,
    "date": null
   },
+  "con_And.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aql.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aqr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ari.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aur.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Boo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cap.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cas.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cen.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cnc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CrB.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cru.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cyg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Gem.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Leo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lib.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lyr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Oph.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ori.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Peg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Per.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Psc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sco.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sgr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Tau.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Vir.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "controlpanel.json": {
    "reviewed": false,
    "by": null,
@@ -4971,6 +6291,66 @@
    "date": null
   },
   "lessons_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_e.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_figure.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_hold.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_n.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_planet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_s.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_w.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -5276,6 +6656,12 @@
    "role": null,
    "date": null
   },
+  "name_star_polaris.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "name_uranus.dialog": {
    "reviewed": false,
    "by": null,
@@ -5384,6 +6770,12 @@
    "role": null,
    "date": null
   },
+  "planet_in.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "planet_middle.dialog": {
    "reviewed": false,
    "by": null,
@@ -5468,6 +6860,12 @@
    "role": null,
    "date": null
   },
+  "q_map.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_meteors.voc": {
    "reviewed": false,
    "by": null,
@@ -5517,6 +6915,12 @@
    "date": null
   },
   "q_tonight.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_offer_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -5709,6 +7113,12 @@
    "date": null
   },
   "title_eclipse.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -5896,6 +7306,198 @@
    "role": null,
    "date": null
   },
+  "con_And.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aql.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aqr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ari.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aur.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Boo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cap.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cas.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cen.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cnc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CrB.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cru.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cyg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Gem.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Leo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lib.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lyr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Oph.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ori.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Peg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Per.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Psc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sco.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sgr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Tau.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Vir.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "controlpanel.json": {
    "reviewed": false,
    "by": null,
@@ -6137,6 +7739,66 @@
    "date": null
   },
   "lessons_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_e.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_figure.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_hold.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_n.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_planet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_s.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_w.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -6442,6 +8104,12 @@
    "role": null,
    "date": null
   },
+  "name_star_polaris.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "name_uranus.dialog": {
    "reviewed": false,
    "by": null,
@@ -6550,6 +8218,12 @@
    "role": null,
    "date": null
   },
+  "planet_in.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "planet_middle.dialog": {
    "reviewed": false,
    "by": null,
@@ -6634,6 +8308,12 @@
    "role": null,
    "date": null
   },
+  "q_map.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_meteors.voc": {
    "reviewed": false,
    "by": null,
@@ -6683,6 +8363,12 @@
    "date": null
   },
   "q_tonight.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_offer_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -6875,6 +8561,12 @@
    "date": null
   },
   "title_eclipse.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -7062,6 +8754,198 @@
    "role": null,
    "date": null
   },
+  "con_And.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aql.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aqr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ari.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aur.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Boo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cap.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cas.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cen.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cnc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CrB.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cru.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cyg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Gem.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Leo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lib.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lyr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Oph.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ori.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Peg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Per.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Psc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sco.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sgr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Tau.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Vir.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "controlpanel.json": {
    "reviewed": false,
    "by": null,
@@ -7303,6 +9187,66 @@
    "date": null
   },
   "lessons_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_e.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_figure.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_hold.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_n.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_planet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_s.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_w.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -7608,6 +9552,12 @@
    "role": null,
    "date": null
   },
+  "name_star_polaris.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "name_uranus.dialog": {
    "reviewed": false,
    "by": null,
@@ -7716,6 +9666,12 @@
    "role": null,
    "date": null
   },
+  "planet_in.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "planet_middle.dialog": {
    "reviewed": false,
    "by": null,
@@ -7800,6 +9756,12 @@
    "role": null,
    "date": null
   },
+  "q_map.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_meteors.voc": {
    "reviewed": false,
    "by": null,
@@ -7849,6 +9811,12 @@
    "date": null
   },
   "q_tonight.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_offer_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -8041,6 +10009,12 @@
    "date": null
   },
   "title_eclipse.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -8228,6 +10202,198 @@
    "role": null,
    "date": null
   },
+  "con_And.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aql.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aqr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ari.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aur.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Boo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cap.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cas.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cen.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cnc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CrB.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cru.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cyg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Gem.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Leo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lib.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lyr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Oph.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ori.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Peg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Per.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Psc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sco.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sgr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Tau.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Vir.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "controlpanel.json": {
    "reviewed": false,
    "by": null,
@@ -8469,6 +10635,66 @@
    "date": null
   },
   "lessons_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_e.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_figure.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_hold.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_n.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_planet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_s.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_w.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -8774,6 +11000,12 @@
    "role": null,
    "date": null
   },
+  "name_star_polaris.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "name_uranus.dialog": {
    "reviewed": false,
    "by": null,
@@ -8882,6 +11114,12 @@
    "role": null,
    "date": null
   },
+  "planet_in.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "planet_middle.dialog": {
    "reviewed": false,
    "by": null,
@@ -8966,6 +11204,12 @@
    "role": null,
    "date": null
   },
+  "q_map.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_meteors.voc": {
    "reviewed": false,
    "by": null,
@@ -9015,6 +11259,12 @@
    "date": null
   },
   "q_tonight.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_offer_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -9207,6 +11457,12 @@
    "date": null
   },
   "title_eclipse.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -9394,6 +11650,198 @@
    "role": null,
    "date": null
   },
+  "con_And.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aql.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aqr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ari.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aur.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Boo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cap.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cas.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cen.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cnc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CrB.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cru.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cyg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Gem.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Leo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lib.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lyr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Oph.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ori.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Peg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Per.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Psc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sco.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sgr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Tau.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Vir.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "controlpanel.json": {
    "reviewed": false,
    "by": null,
@@ -9635,6 +12083,66 @@
    "date": null
   },
   "lessons_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_e.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_figure.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_hold.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_n.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_planet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_s.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_w.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -9940,6 +12448,12 @@
    "role": null,
    "date": null
   },
+  "name_star_polaris.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "name_uranus.dialog": {
    "reviewed": false,
    "by": null,
@@ -10048,6 +12562,12 @@
    "role": null,
    "date": null
   },
+  "planet_in.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "planet_middle.dialog": {
    "reviewed": false,
    "by": null,
@@ -10132,6 +12652,12 @@
    "role": null,
    "date": null
   },
+  "q_map.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_meteors.voc": {
    "reviewed": false,
    "by": null,
@@ -10181,6 +12707,12 @@
    "date": null
   },
   "q_tonight.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_offer_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -10373,6 +12905,12 @@
    "date": null
   },
   "title_eclipse.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -10560,6 +13098,198 @@
    "role": null,
    "date": null
   },
+  "con_And.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aql.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aqr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ari.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aur.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Boo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cap.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cas.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cen.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cnc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CrB.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cru.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cyg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Gem.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Leo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lib.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lyr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Oph.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ori.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Peg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Per.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Psc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sco.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sgr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Tau.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Vir.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "controlpanel.json": {
    "reviewed": false,
    "by": null,
@@ -10801,6 +13531,66 @@
    "date": null
   },
   "lessons_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_e.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_figure.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_hold.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_n.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_planet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_s.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_w.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -11106,6 +13896,12 @@
    "role": null,
    "date": null
   },
+  "name_star_polaris.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "name_uranus.dialog": {
    "reviewed": false,
    "by": null,
@@ -11214,6 +14010,12 @@
    "role": null,
    "date": null
   },
+  "planet_in.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "planet_middle.dialog": {
    "reviewed": false,
    "by": null,
@@ -11298,6 +14100,12 @@
    "role": null,
    "date": null
   },
+  "q_map.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_meteors.voc": {
    "reviewed": false,
    "by": null,
@@ -11347,6 +14155,12 @@
    "date": null
   },
   "q_tonight.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_offer_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -11539,6 +14353,12 @@
    "date": null
   },
   "title_eclipse.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -11726,6 +14546,198 @@
    "role": null,
    "date": null
   },
+  "con_And.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aql.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aqr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ari.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aur.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Boo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cap.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cas.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cen.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cnc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CrB.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cru.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cyg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Gem.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Leo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lib.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lyr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Oph.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ori.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Peg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Per.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Psc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sco.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sgr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Tau.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Vir.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "controlpanel.json": {
    "reviewed": false,
    "by": null,
@@ -11967,6 +14979,66 @@
    "date": null
   },
   "lessons_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_e.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_figure.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_hold.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_n.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_planet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_s.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_w.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -12272,6 +15344,12 @@
    "role": null,
    "date": null
   },
+  "name_star_polaris.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "name_uranus.dialog": {
    "reviewed": false,
    "by": null,
@@ -12380,6 +15458,12 @@
    "role": null,
    "date": null
   },
+  "planet_in.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "planet_middle.dialog": {
    "reviewed": false,
    "by": null,
@@ -12464,6 +15548,12 @@
    "role": null,
    "date": null
   },
+  "q_map.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_meteors.voc": {
    "reviewed": false,
    "by": null,
@@ -12513,6 +15603,12 @@
    "date": null
   },
   "q_tonight.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_offer_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -12705,6 +15801,12 @@
    "date": null
   },
   "title_eclipse.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -12892,6 +15994,198 @@
    "role": null,
    "date": null
   },
+  "con_And.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aql.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aqr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ari.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aur.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Boo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cap.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cas.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cen.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cnc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CrB.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cru.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cyg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Gem.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Leo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lib.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lyr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Oph.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ori.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Peg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Per.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Psc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sco.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sgr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Tau.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Vir.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "controlpanel.json": {
    "reviewed": false,
    "by": null,
@@ -13133,6 +16427,66 @@
    "date": null
   },
   "lessons_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_e.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_figure.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_hold.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_n.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_planet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_s.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_w.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -13438,6 +16792,12 @@
    "role": null,
    "date": null
   },
+  "name_star_polaris.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "name_uranus.dialog": {
    "reviewed": false,
    "by": null,
@@ -13546,6 +16906,12 @@
    "role": null,
    "date": null
   },
+  "planet_in.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "planet_middle.dialog": {
    "reviewed": false,
    "by": null,
@@ -13630,6 +16996,12 @@
    "role": null,
    "date": null
   },
+  "q_map.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_meteors.voc": {
    "reviewed": false,
    "by": null,
@@ -13679,6 +17051,12 @@
    "date": null
   },
   "q_tonight.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_offer_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -13871,6 +17249,12 @@
    "date": null
   },
   "title_eclipse.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -14058,6 +17442,198 @@
    "role": null,
    "date": null
   },
+  "con_And.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aql.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aqr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ari.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aur.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Boo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cap.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cas.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cen.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cnc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CrB.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cru.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cyg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Gem.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Leo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lib.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lyr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Oph.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ori.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Peg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Per.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Psc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sco.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sgr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Tau.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Vir.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "controlpanel.json": {
    "reviewed": false,
    "by": null,
@@ -14299,6 +17875,66 @@
    "date": null
   },
   "lessons_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_e.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_figure.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_hold.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_n.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_planet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_s.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_w.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -14604,6 +18240,12 @@
    "role": null,
    "date": null
   },
+  "name_star_polaris.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "name_uranus.dialog": {
    "reviewed": false,
    "by": null,
@@ -14712,6 +18354,12 @@
    "role": null,
    "date": null
   },
+  "planet_in.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "planet_middle.dialog": {
    "reviewed": false,
    "by": null,
@@ -14796,6 +18444,12 @@
    "role": null,
    "date": null
   },
+  "q_map.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_meteors.voc": {
    "reviewed": false,
    "by": null,
@@ -14845,6 +18499,12 @@
    "date": null
   },
   "q_tonight.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_offer_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -15037,6 +18697,12 @@
    "date": null
   },
   "title_eclipse.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -15224,6 +18890,198 @@
    "role": null,
    "date": null
   },
+  "con_And.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aql.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aqr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ari.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Aur.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Boo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cap.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cas.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cen.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cep.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cnc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_CrB.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cru.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Cyg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Gem.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Leo.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lib.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Lyr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Oph.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Ori.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Peg.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Per.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Psc.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sco.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Sgr.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Tau.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMa.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_UMi.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "con_Vir.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "controlpanel.json": {
    "reviewed": false,
    "by": null,
@@ -15465,6 +19323,66 @@
    "date": null
   },
   "lessons_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map.intent": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_e.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_figure.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_hold.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_later.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_intro_now.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_n.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_planet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_s.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "map_w.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -15770,6 +19688,12 @@
    "role": null,
    "date": null
   },
+  "name_star_polaris.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "name_uranus.dialog": {
    "reviewed": false,
    "by": null,
@@ -15878,6 +19802,12 @@
    "role": null,
    "date": null
   },
+  "planet_in.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "planet_middle.dialog": {
    "reviewed": false,
    "by": null,
@@ -15962,6 +19892,12 @@
    "role": null,
    "date": null
   },
+  "q_map.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
   "q_meteors.voc": {
    "reviewed": false,
    "by": null,
@@ -16011,6 +19947,12 @@
    "date": null
   },
   "q_tonight.voc": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "qa_offer_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,
@@ -16203,6 +20145,12 @@
    "date": null
   },
   "title_eclipse.dialog": {
+   "reviewed": false,
+   "by": null,
+   "role": null,
+   "date": null
+  },
+  "title_map.dialog": {
    "reviewed": false,
    "by": null,
    "role": null,

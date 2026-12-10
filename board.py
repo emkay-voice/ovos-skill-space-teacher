@@ -41,7 +41,78 @@ def moon(cx: float, cy: float, r: float, angle: float) -> str:
     return "".join(out)
 
 
+def sky_map(d: dict, cx: float, cy: float, r: float) -> str:
+    """The star map (starmap.py's numbers, on a unit disc) drawn in a circle."""
+    def p(x, y):
+        return cx + x * r, cy + y * r
+    # the lines to a star below the horizon stop at the edge
+    out = [f'<clipPath id="sky"><circle cx="{cx}" cy="{cy}" r="{r}"/></clipPath>',
+           f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#0a1020" stroke="{LINE}" stroke-width="3"/>',
+           '<g clip-path="url(#sky)">']
+    for alt in (30, 60):                                     # faint rings for 30° and 60° up
+        out.append(f'<circle cx="{cx}" cy="{cy}" r="{r * (90 - alt) / 90:.1f}" fill="none" stroke="#1b2535" '
+                   f'stroke-width="1" stroke-dasharray="4 6"/>')
+    for x1, y1, x2, y2 in d.get("lines", []):
+        (a, b), (c, e) = p(x1, y1), p(x2, y2)
+        out.append(f'<line x1="{a:.1f}" y1="{b:.1f}" x2="{c:.1f}" y2="{e:.1f}" stroke="{ACCENT}" '
+                   f'stroke-opacity="0.45" stroke-width="1.6"/>')
+    out.append("</g>")
+    for x, y, mag in d.get("stars", []):
+        a, b = p(x, y)
+        size = max(0.7, 3.4 - 0.55 * mag) * r / 270
+        out.append(f'<circle cx="{a:.1f}" cy="{b:.1f}" r="{size:.2f}" fill="#fff"/>')
+    for x, y, text in d.get("labels", []):
+        a, b = p(x, y)
+        out.append(f'<text x="{a:.1f}" y="{b:.1f}" {FONT} font-size="15" fill="{ACCENT}" fill-opacity="0.9" '
+                   f'text-anchor="middle">{escape(text)}</text>')
+    for x, y, text in d.get("named", []):
+        a, b = p(x, y)
+        out.append(f'<text x="{a + 6:.1f}" y="{b - 6:.1f}" {FONT} font-size="13" fill="{DIM}">{escape(text)}</text>')
+    if d.get("moon"):
+        x, y, angle = d["moon"]
+        a, b = p(x, y)
+        drawn = moon(round(a, 1), round(b, 1), 11, angle)
+        out.append(f'<g transform="translate({2 * a:.1f} 0) scale(-1 1)">{drawn}</g>' if d.get("south") else drawn)
+    for x, y, text, colour in d.get("planets", []):
+        a, b = p(x, y)
+        out.append(f'<circle cx="{a:.1f}" cy="{b:.1f}" r="6" fill="{colour}" stroke="#000" stroke-width="1"/>'
+                   f'<text x="{a + 9:.1f}" y="{b + 5:.1f}" {FONT} font-size="17" font-weight="bold" '
+                   f'fill="{colour}">{escape(text)}</text>')
+    dirs = d.get("dirs") or {}
+    for key, (x, y) in {"n": (0, -1), "e": (-1, 0), "s": (0, 1), "w": (1, 0)}.items():
+        if key in dirs:
+            a, b = cx + x * (r + 18), cy + y * (r + 18) + 7
+            out.append(f'<text x="{a:.1f}" y="{b:.1f}" {FONT} font-size="20" font-weight="bold" fill="{TEXT}" '
+                       f'text-anchor="middle">{escape(dirs[key])}</text>')
+    return "".join(out)
+
+
+def map_svg(board: dict, width: int = 960, height: int = 600) -> str:
+    """The star map on the left, the title and what is said on the right."""
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
+           f'<rect width="{width}" height="{height}" fill="{BACKGROUND}"/>',
+           sky_map(board["drawing"], 300, 300, 252)]
+    x, y = 590, 70
+    title = board.get("title") or ""
+    out.append(f'<text x="{x}" y="{y}" {FONT} font-size="38" font-weight="bold" fill="{TEXT}">{escape(title)}</text>')
+    if board.get("place"):
+        y += 34
+        out.append(f'<text x="{x}" y="{y}" {FONT} font-size="22" fill="{DIM}">{escape(board["place"])}</text>')
+    y += 16
+    current = board.get("current")
+    rows = [(part, line == current) for line in board.get("lines") or [] for part in wrap(line, 27) or [""]]
+    for part, now in rows[-int((height - y - 20) / 31):]:
+        y += 31
+        weight = ' font-weight="bold"' if now else ""
+        out.append(f'<text x="{x}" y="{y}" {FONT} font-size="22"{weight} '
+                   f'fill="{ACCENT if now else DIM}">{escape(part)}</text>')
+    out.append("</svg>")
+    return "".join(out)
+
+
 def svg(board: dict, width: int = 960, height: int = 600) -> str:
+    if (board.get("drawing") or {}).get("kind") == "map":
+        return map_svg(board, width, height)
     pad = 40
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
            f'<rect width="{width}" height="{height}" fill="{BACKGROUND}"/>',

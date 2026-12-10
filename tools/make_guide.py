@@ -32,7 +32,7 @@ CPH = ZoneInfo("Europe/Copenhagen")
 SCENES = [
     ("kvistgaard", dt.datetime(2026, 12, 10, 20, 45, tzinfo=CPH),
      ["q_tonight", "q_sunset", "q_daylength", "q_moon_phase", "q_full_moon", "q_planets", "planet:jupiter",
-      "planet:mercury", "planet:uranus", "q_meteors", "q_eclipse"]),
+      "planet:mercury", "planet:uranus", "q_meteors", "q_eclipse", "q_map"]),
     ("kvistgaard", dt.datetime(2027, 6, 21, 23, 0, tzinfo=CPH), ["q_tonight", "q_sunrise"]),
     ("tromso", dt.datetime(2026, 12, 21, 12, 0, tzinfo=ZoneInfo("Europe/Oslo")), ["q_sunrise"]),
     ("none", dt.datetime(2026, 12, 10, 20, 45, tzinfo=CPH), ["q_tonight"]),
@@ -50,7 +50,7 @@ WORDS = {
         "scene": "{place}, {when}",
         "no_place": "En enhed uden placering",
         "asked": "Spørgsmål",
-        "screens": "Skærmen ved \"hvad kan jeg se på himlen i aften?\" og \"hvilken fase er månen i?\":",
+        "screens": "Skærmen ved \"hvad kan jeg se på himlen i aften?\", \"hvilken fase er månen i?\" og stjernekortet:",
         "sheet": "Gennemsynsark",
         "sheet_intro": "Alle tekster på dansk og engelsk, én linje hver. Skriv dit navn, din rolle (astronom, "
                        "naturfagslærer eller formidler) og datoen ud for de tekster, du har læst og godkendt, og "
@@ -72,7 +72,7 @@ WORDS = {
         "scene": "{place}, {when}",
         "no_place": "A device with no location",
         "asked": "Question",
-        "screens": "The screen for \"what can I see in the sky tonight?\" and \"what phase is the Moon in?\":",
+        "screens": "The screen for \"what can I see in the sky tonight?\", \"what phase is the Moon in?\" and the star map:",
         "sheet": "Review sheet",
         "sheet_intro": "Every text in Danish and English, one line each. Write your name, your role (astronomer, "
                        "science teacher or astronomy educator) and the date next to the texts you have read and "
@@ -132,7 +132,8 @@ def answers_page(short, L):
             out += [f"**{L['asked']}: \"{question(lang, kind, s)}\"**", ""]
             out += [f"> {w}  " for _, w in a.lines] + [""]
         s.shutdown()
-    out += [L["screens"], "", "![](../screens/tonight-%s.svg)" % short, "", "![](../screens/moon-%s.svg)" % short, ""]
+    out += [L["screens"], "", "![](../screens/tonight-%s.svg)" % short, "", "![](../screens/moon-%s.svg)" % short, "",
+            "![](../screens/map-%s.svg)" % short, ""]
     return "\n".join(out)
 
 
@@ -144,6 +145,9 @@ def screens():
         s.clock = dt.datetime(2026, 12, 19, 20, 45, tzinfo=CPH)
         a = s.sky_answer("", "q_moon_phase")
         write(join(GUIDE, "screens", f"moon-{short}.svg"), board.svg(a.board()))
+        s.clock = dt.datetime(2026, 12, 10, 21, 30, tzinfo=CPH)
+        a = s.sky_answer("", "q_map")
+        write(join(GUIDE, "screens", f"map-{short}.svg"), board.svg(a.board()))
         s.shutdown()
 
 

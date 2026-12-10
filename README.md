@@ -16,9 +16,9 @@ devices (Emkay Light). Made for [Emkay](https://github.com/emkay-voice/emkay),
 works on any [OpenVoiceOS](https://openvoiceos.org).
 
 It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core),
-the shared library behind Emkay's teachers. This first release is milestone 1
-of the plan: the everyday answers. The star map, the lessons, star signs and
-the space station come later (see [What comes next](#what-comes-next)).
+the shared library behind Emkay's teachers. Milestones 1 and 2 of the plan are
+here: the everyday answers and the star map. The lessons, star signs and the
+space station come later (see [What comes next](#what-comes-next)).
 
 [![Build](https://github.com/emkay-voice/ovos-skill-space-teacher/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-space-teacher/actions/workflows/publish.yml)
 
@@ -30,12 +30,16 @@ the space station come later (see [What comes next](#what-comes-next)).
 - "Which planets can I see tonight?", "Can I see Jupiter tonight?"
 - "When are there shooting stars?", "When are the Perseids?"
 - "When is the next eclipse?", "When is the next solar eclipse?"
+- "Show me the star map", "Which constellations can I see?" – the whole sky over you right now, or tonight when it's dark
 - "Hvad kan jeg se på himlen i aften?", "Hvornår går solen ned?", "Hvornår er det fuldmåne?"
 
 The questions are answered both as intents and in OVOS' common query, where the
 teacher answers before Wikipedia: it knows the sky here and now, which an
 encyclopedia can't. Every answer is written on the screen as it is said, with
-the Moon drawn in its phase.
+the Moon drawn in its phase. After "what's in the sky tonight?" and the
+planets it offers the **star map**: the whole sky with the stars to magnitude
+5, our own constellation figures, the planets and the Moon – held over your
+head with the top to the north, it matches the sky.
 
 ## The place
 
@@ -64,12 +68,13 @@ Nothing about where you live or look is kept.
 
 ## Data and licences
 
-Apache-2.0, and everything it uses fits with that. The bright stars for the
-star map (milestone 2) will come from the Yale Bright Star Catalog (NASA
-HEASARC, a US government work). HYG and OpenNGC are CC BY-SA 4.0 and will
+Apache-2.0, and everything it uses fits with that. The bright stars on the
+star map are the Yale Bright Star Catalogue's (5th revised edition, via NASA
+HEASARC, a US government work): [stars.json](stars.json), made by
+[tools/make_stars.py](tools/make_stars.py). The constellation figures are our
+own, drawn between stars by their Bayer names ([constellations.py](constellations.py)). HYG and OpenNGC are CC BY-SA 4.0 and will
 only ever be in a separate data package with its own licence and credit –
-never in this repository; a test checks it. Constellation lines are drawn by
-us, or their licence is checked first. NASA and JPL pictures are credited;
+never in this repository; a test checks it. NASA and JPL pictures are credited;
 logos and third-party pictures are not used. The International Space Station
 (milestone 5) is optional: it needs the network, shows in the network log and
 can be turned off. Star signs are explained astronomically, and astrology
@@ -101,7 +106,7 @@ sheet with one line per text. Most of it is made by `tools/make_guide.py`
 ## What comes next
 
 1. ~~"What's in the sky tonight?" and the everyday answers~~ – this release
-2. The star map with the bright stars and the constellations ("shall I show it on the star map?")
+2. ~~The star map with the bright stars and the constellations~~ – done
 3. Levels 1 and 2 with "How big? How far?" and "Which planet?"
 4. Levels 3 and 4, star signs, NASA pictures, the starry sky as a calm screen
 5. The International Space Station (optional, network)

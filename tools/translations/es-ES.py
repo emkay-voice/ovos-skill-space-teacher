@@ -157,3 +157,69 @@ F = {
  "eclipse.intent": ["cuándo es el próximo eclipse", "cuándo es el próximo eclipse de sol", "cuándo es el próximo eclipse de luna",
                     "cuándo puedo ver un eclipse", "cuándo hay luna de sangre"],
 }
+
+
+# Milestone 2: the star map – machine translated from English, not reviewed
+TJ.update({
+ "title_map": "Mapa del cielo",
+ "map_n": "N",
+ "map_e": "E",
+ "map_s": "S",
+ "map_w": "O",
+ "name_star_polaris": "la Estrella Polar",
+ "map_intro_now": "Este es el cielo sobre {place} ahora mismo, a las {time}. El centro del mapa está justo encima de ti, y el borde es el horizonte.",
+ "map_intro_later": "Este es el cielo sobre {place} esta noche a las {time}, cuando ya es de noche. El centro del mapa está justo encima de ti, y el borde es el horizonte.",
+ "map_hold": "Sostén la pantalla sobre tu cabeza con la parte de arriba hacia el norte – así el mapa coincide con el cielo.",
+ "map_planet": "{Planet} es el punto brillante, {height} {dir}.",
+ "map_figure": "Busca {con}, {height} {dir}.",
+ "qa_offer_map": "¿Quieres verlo en el mapa del cielo?",
+ "planet_in": "Ahora mismo {planet} está en la constelación de {con}.",
+ "con_UMa": "la Osa Mayor",
+ "con_UMi": "la Osa Menor",
+ "con_Cas": "Casiopea",
+ "con_Cep": "Cefeo",
+ "con_Ori": "Orión",
+ "con_Cyg": "el Cisne",
+ "con_Lyr": "la Lira",
+ "con_Aql": "el Águila",
+ "con_Leo": "Leo",
+ "con_Tau": "Tauro",
+ "con_Gem": "Géminis",
+ "con_CMa": "el Can Mayor",
+ "con_CMi": "el Can Menor",
+ "con_Sco": "Escorpio",
+ "con_Boo": "el Boyero",
+ "con_CrB": "la Corona Boreal",
+ "con_Per": "Perseo",
+ "con_And": "Andrómeda",
+ "con_Peg": "Pegaso",
+ "con_Aur": "el Cochero",
+ "con_Sgr": "Sagitario",
+ "con_Vir": "Virgo",
+ "con_Lib": "Libra",
+ "con_Cnc": "Cáncer",
+ "con_Ari": "Aries",
+ "con_Psc": "Piscis",
+ "con_Aqr": "Acuario",
+ "con_Cap": "Capricornio",
+ "con_Cru": "la Cruz del Sur",
+ "con_Cen": "el Centauro",
+ "con_Oph": "Ofiuco",
+ "con_Cet": "la Ballena"
+})
+F.update({
+ "q_map.voc": [
+  "mapa del cielo",
+  "qué constelaciones puedo ver",
+  "constelaciones esta noche",
+  "enséñame las estrellas",
+  "enséñame el cielo"
+ ],
+ "map.intent": [
+  "enséñame el mapa del cielo",
+  "enséñame las estrellas",
+  "enséñame el cielo",
+  "qué constelaciones puedo ver esta noche",
+  "abre el mapa del cielo"
+ ]
+})

@@ -58,6 +58,7 @@ Her er, hvad læreren svarer – regnet ud af læreren selv for faste steder og 
 
 > Jupiter kommer op mod øst omkring klokken 22.25 og står højest mod syd omkring klokken 5.00.  
 > Den er meget klar, og den blinker ikke som stjernerne.  
+> Lige nu står Jupiter i stjernebilledet Løven.  
 > Altså hvis det er klart vejr – skyerne kan jeg ikke se.  
 
 **Spørgsmål: "Kan jeg se merkur?"**
@@ -82,6 +83,14 @@ Her er, hvad læreren svarer – regnet ud af læreren selv for faste steder og 
 > Kig aldrig direkte på Solen – heller ikke med solbriller. Brug rigtige solformørkelsesbriller, eller lav en hulkamera af en papkasse.  
 > Den næste måneformørkelse, man kan se herfra, er onsdag den 12. januar 2028: omkring klokken 5.15 dækker Jordens skygge en del af Månen.  
 > En måneformørkelse kan du roligt kigge på med dine egne øjne.  
+
+**Spørgsmål: "Vis mig stjernekortet?"**
+
+> Her er himlen over Kvistgård lige nu, klokken 20.45. Midten af kortet er lige over dig, og kanten er horisonten.  
+> Hold skærmen op over hovedet med toppen mod nord – så passer kortet med himlen.  
+> Saturn er den klare prik halvt oppe mod sydvest.  
+> Kig efter Store Bjørn halvt oppe mod nord.  
+> Kig efter Cassiopeia højt oppe mod nordvest.  
 
 ## Kvistgård, mandag den 21. juni 2027 · 23.00
 
@@ -117,8 +126,10 @@ Her er, hvad læreren svarer – regnet ud af læreren selv for faste steder og 
 
 > Jeg ved ikke, hvor du er, så jeg kan ikke regne din himmel ud – himlen ser forskellig ud fra hvert sted på Jorden. Sæt din by i kontrolpanelet under Placering, så kan jeg fortælle dig det.  
 
-Skærmen ved "hvad kan jeg se på himlen i aften?" og "hvilken fase er månen i?":
+Skærmen ved "hvad kan jeg se på himlen i aften?", "hvilken fase er månen i?" og stjernekortet:
 
 ![](../screens/tonight-da.svg)
 
 ![](../screens/moon-da.svg)
+
+![](../screens/map-da.svg)

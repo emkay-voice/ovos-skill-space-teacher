@@ -6,10 +6,10 @@ The Space Teacher is Apache-2.0. Everything it uses has to fit with that.
 |---|---|---|---|
 | Sun, Moon, planets, phases, eclipses | Astronomy Engine (Don Cross) | MIT | A dependency (`astronomy-engine` on PyPI) |
 | Shooting-star shower dates | International Meteor Organization, Meteor Shower Calendar | Facts, written in by hand | `sky.py` |
-| The bright stars (milestone 2) | Yale Bright Star Catalog via NASA HEASARC | US government work | A small data file |
+| The bright stars (milestone 2) ✅ | Yale Bright Star Catalogue, 5th ed., via NASA HEASARC | US government work | `stars.json`: 2,887 stars to magnitude 5.5, made by `tools/make_stars.py` |
 | More stars, names and distances (later) | The HYG database | CC BY-SA 4.0 | **Only** in a separate data package with its own licence and credit |
 | Galaxies, nebulae and star clusters (later) | OpenNGC | CC BY-SA 4.0 | **Only** in a separate data package with its own licence and credit |
-| Constellation lines (milestone 2) | Drawn by us from the 88 IAU constellations | – | The licence is checked before anyone else's lines (e.g. Stellarium's) are used |
+| Constellation lines (milestone 2) ✅ | Drawn by us between stars by their Bayer names – 30 well-known figures, all twelve of the zodiac | – | `constellations.py`. Which constellation a point is in comes from the IAU boundaries in Astronomy Engine |
 | Pictures (milestone 4) | NASA and JPL | Credited | No logos and no third-party pictures |
 | The International Space Station (milestone 5) | Orbital elements from the internet | – | Optional. Needs the network, shows in the network log and can be turned off |
 
