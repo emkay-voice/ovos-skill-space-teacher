@@ -1,3 +1,6 @@
+{"utterance": "enséñame el cielo estrellado", "lang": "es-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "enseña el cielo de noche", "lang": "es-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "cielo estrellado", "lang": "es-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
 {"utterance": "cuándo es el próximo eclipse", "lang": "es-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "cuándo es el próximo eclipse de sol", "lang": "es-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "cuándo es el próximo eclipse de luna", "lang": "es-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}

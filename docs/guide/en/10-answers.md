@@ -4,7 +4,7 @@ This is what the teacher answers – worked out by the teacher itself for fixed 
 
 ## Kvistgård, Thursday, December 10, 2026 · 8:45 PM
 
-**Question: "What can i find in the sky tonight?"**
+**Question: "Show the night sky?"**
 
 > It's dark now, and it stays dark until about 7:45 AM.  
 > The Moon is a thin crescent that is growing – 3 percent of it is lit.  
@@ -102,7 +102,7 @@ This is what the teacher answers – worked out by the teacher itself for fixed 
 
 ## Kvistgård, Monday, June 21, 2027 · 11:00 PM
 
-**Question: "What can i find in the sky tonight?"**
+**Question: "Show the night sky?"**
 
 > The sun went down at 10:00 PM, and from about 11:05 PM it's dark enough to see the planets.  
 > The Moon is just past full and getting smaller – 93 percent of it is lit.  
@@ -130,7 +130,7 @@ This is what the teacher answers – worked out by the teacher itself for fixed 
 
 ## A device with no location, Thursday, December 10, 2026 · 8:45 PM
 
-**Question: "What can i find in the sky tonight?"**
+**Question: "Show the night sky?"**
 
 > I don't know where you are, so I can't work out your sky – the sky looks different from every place on Earth. Set your town in the control panel under Location, and then I can tell you.  
 

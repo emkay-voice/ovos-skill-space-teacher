@@ -1171,3 +1171,16 @@ F.update({
 F["q_sun_sign.voc"] = list(dict.fromkeys(F["q_sun_sign.voc"] + F["sign.intent"]))
 # horoscopes are the horoscope skill's – the star sign question never takes them
 F["q_sun_sign.voc"] = [x for x in F["q_sun_sign.voc"] if "horo" not in x]
+
+
+# NASA pictures and the calm starry screen – machine translated from English, not reviewed
+TJ.update({
+ "picture_blue_marble": "Hier is de aarde, zoals de astronauten van Apollo 17 haar zagen op weg naar de maan.",
+ "picture_earthrise": "Hier komt de aarde op boven de maan, gezien vanuit Apollo 8 – de eerste mensen die om de maan vlogen.",
+ "picture_pale_blue_dot": "Dat piepkleine stipje in de lichtstreep is de aarde, gezien door Voyager 1 van zes miljard kilometer ver.",
+ "picture_earth_mars": "Hier staan de aarde en Mars naast elkaar, op dezelfde schaal. Mars is ongeveer half zo breed.",
+ "picture_by": "Foto: {credit}",
+ "calm_start": "Hier is de hemel boven je, precies nu. Hij draait langzaam, net als de echte. Zeg stop als je hem weg wilt.",
+ "calm_no_screen": "De sterrenhemel heeft een scherm nodig, en dit apparaat heeft er geen."
+})
+F.update({"calm.intent": ["laat me de sterrenhemel zien", "laat de nachthemel zien", "sterrenhemel", "zet de sterren op het scherm"]})

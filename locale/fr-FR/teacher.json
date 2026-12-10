@@ -609,5 +609,12 @@
  "step_why_myth_north_star_brightest": "Mythe. L'étoile Polaire a un éclat plutôt ordinaire. Elle est célèbre parce qu'elle reste immobile au nord, pas parce qu'elle brille le plus – c'est Sirius.",
  "q_myth_old_light": "Quand tu regardes une étoile, tu la vois telle qu'elle était il y a longtemps. {first} ou {second} ?",
  "step_why_myth_old_light": "Réalité. La lumière a voyagé pendant des années, parfois des milliers d'années. Tu regardes dans le passé.",
- "close_myth_fact_1": "Bien réfléchi ! Ça vaut toujours la peine de demander : comment le sait-on ?"
+ "close_myth_fact_1": "Bien réfléchi ! Ça vaut toujours la peine de demander : comment le sait-on ?",
+ "picture_blue_marble": "Voici la Terre, telle que les astronautes d'Apollo 17 l'ont vue en route vers la Lune.",
+ "picture_earthrise": "Voici la Terre qui se lève au-dessus de la Lune, vue depuis Apollo 8 – les premiers humains à faire le tour de la Lune.",
+ "picture_pale_blue_dot": "Ce tout petit point dans la bande de lumière, c'est la Terre, vue par Voyager 1 à six milliards de kilomètres.",
+ "picture_earth_mars": "Voici la Terre et Mars côte à côte, à la même échelle. Mars est à peu près deux fois moins large.",
+ "picture_by": "Image : {credit}",
+ "calm_start": "Voici le ciel au-dessus de toi en ce moment. Il tourne lentement, comme le vrai. Dis stop quand tu veux qu'il disparaisse.",
+ "calm_no_screen": "Le ciel étoilé a besoin d'un écran, et cet appareil n'en a pas."
 }

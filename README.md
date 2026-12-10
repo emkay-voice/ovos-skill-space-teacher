@@ -18,8 +18,8 @@ works on any [OpenVoiceOS](https://openvoiceos.org).
 It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core),
 the shared library behind Emkay's teachers. The everyday answers, the star
 map, the lessons for all four levels, star signs, "Myth or fact?" and "go out
-and find it" are here. NASA pictures, the starry sky as a calm screen and the
-space station come later (see [What comes next](#what-comes-next)).
+and find it" are here, with NASA pictures and the starry sky as a calm screen. The
+space station comes later (see [What comes next](#what-comes-next)).
 
 [![Build](https://github.com/emkay-voice/ovos-skill-space-teacher/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-space-teacher/actions/workflows/publish.yml)
 
@@ -84,6 +84,13 @@ explained kindly but clearly: an old tradition many enjoy, not science. This
 one needs no place – the Sun is in the same spot among the stars seen from
 everywhere.
 
+## The starry sky as a calm screen
+
+"Show me the starry sky" fills the screen with the sky over you right now –
+only the stars, the Moon and the planets, no words – and turns it with the
+real sky every five minutes, for up to three hours or until you say stop. It
+is part of the Space Teacher, because it is the star map without its labels.
+
 ## Go out and find it
 
 "What can I find in the sky tonight?" picks up to three things that are up
@@ -123,8 +130,11 @@ HEASARC, a US government work): [stars.json](stars.json), made by
 [tools/make_stars.py](tools/make_stars.py). The constellation figures are our
 own, drawn between stars by their Bayer names ([constellations.py](constellations.py)). HYG and OpenNGC are CC BY-SA 4.0 and will
 only ever be in a separate data package with its own licence and credit –
-never in this repository; a test checks it. NASA and JPL pictures are credited;
-logos and third-party pictures are not used. The International Space Station
+never in this repository; a test checks it. Four NASA and NASA/JPL pictures
+(the Earth from Apollo 17, Earthrise, the Pale Blue Dot, the Earth and Mars)
+are in [pictures/](pictures/CREDITS.md), made small by `tools/get_pictures.py`
+and credited on the screen; no logos, no pictures of people, nothing by a
+third party. The International Space Station
 (milestone 5) is optional: it needs the network, shows in the network log and
 can be turned off. Star signs are explained astronomically, and astrology
 kindly but clearly as a tradition, not science. Details in
@@ -157,8 +167,8 @@ sheet with one line per text. Most of it is made by `tools/make_guide.py`
 1. ~~"What's in the sky tonight?" and the everyday answers~~ – done
 2. ~~The star map with the bright stars and the constellations~~ – done
 3. ~~Levels 1 and 2 with "How big? How far?" and "Which planet?"~~ – done
-4. ~~Levels 3 and 4, star signs, "Myth or fact?", "go out and find it"~~ – this release;
-   NASA pictures and the starry sky as a calm screen next
+4. ~~Levels 3 and 4, star signs, "Myth or fact?", "go out and find it", NASA pictures,
+   the starry sky as a calm screen~~ – this release
 5. The International Space Station (optional, network)
 
 ## Settings

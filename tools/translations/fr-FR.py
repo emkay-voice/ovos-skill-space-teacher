@@ -1182,3 +1182,16 @@ F.update({
 F["q_sun_sign.voc"] = list(dict.fromkeys(F["q_sun_sign.voc"] + F["sign.intent"]))
 # horoscopes are the horoscope skill's – the star sign question never takes them
 F["q_sun_sign.voc"] = [x for x in F["q_sun_sign.voc"] if "horo" not in x]
+
+
+# NASA pictures and the calm starry screen – machine translated from English, not reviewed
+TJ.update({
+ "picture_blue_marble": "Voici la Terre, telle que les astronautes d'Apollo 17 l'ont vue en route vers la Lune.",
+ "picture_earthrise": "Voici la Terre qui se lève au-dessus de la Lune, vue depuis Apollo 8 – les premiers humains à faire le tour de la Lune.",
+ "picture_pale_blue_dot": "Ce tout petit point dans la bande de lumière, c'est la Terre, vue par Voyager 1 à six milliards de kilomètres.",
+ "picture_earth_mars": "Voici la Terre et Mars côte à côte, à la même échelle. Mars est à peu près deux fois moins large.",
+ "picture_by": "Image : {credit}",
+ "calm_start": "Voici le ciel au-dessus de toi en ce moment. Il tourne lentement, comme le vrai. Dis stop quand tu veux qu'il disparaisse.",
+ "calm_no_screen": "Le ciel étoilé a besoin d'un écran, et cet appareil n'en a pas."
+})
+F.update({"calm.intent": ["montre-moi le ciel étoilé", "montre le ciel de nuit", "ciel étoilé", "mets les étoiles à l'écran"]})

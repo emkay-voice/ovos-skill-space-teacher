@@ -1155,3 +1155,16 @@ F.update({
 F["q_sun_sign.voc"] = list(dict.fromkeys(F["q_sun_sign.voc"] + F["sign.intent"]))
 # horoscopes are the horoscope skill's – the star sign question never takes them
 F["q_sun_sign.voc"] = [x for x in F["q_sun_sign.voc"] if "horo" not in x]
+
+
+# NASA pictures and the calm starry screen – machine translated from English, not reviewed
+TJ.update({
+ "picture_blue_marble": "Hona hemen Lurra, Apollo 17ko astronautek ilargirako bidean ikusi zuten bezala.",
+ "picture_earthrise": "Hona hemen Lurra ilargiaren gainetik ateratzen, Apollo 8tik ikusita – ilargiari bira eman zioten lehen pertsonak.",
+ "picture_pale_blue_dot": "Argi-bandako puntu txiki-txiki hori Lurra da, Voyager 1ek sei mila milioi kilometrotik ikusita.",
+ "picture_earth_mars": "Hona hemen Lurra eta Marte elkarren ondoan, eskala berean. Martek erdiko zabalera du, gutxi gorabehera.",
+ "picture_by": "Irudia: {credit}",
+ "calm_start": "Hau da zure gaineko zerua oraintxe bertan. Poliki biratzen da, benetakoa bezala. Esan gelditu kendu nahi duzunean.",
+ "calm_no_screen": "Izarrez betetako zeruak pantaila bat behar du, eta gailu honek ez du."
+})
+F.update({"calm.intent": ["erakutsi izarrez betetako zerua", "erakutsi gaueko zerua", "izarrez betetako zerua", "jarri izarrak pantailan"]})

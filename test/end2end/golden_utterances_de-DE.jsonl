@@ -1,3 +1,6 @@
+{"utterance": "zeig mir den sternenhimmel", "lang": "de-DE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "zeig den nachthimmel", "lang": "de-DE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "sternenhimmel", "lang": "de-DE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
 {"utterance": "wann ist die nächste finsternis", "lang": "de-DE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "wann ist die nächste sonnenfinsternis", "lang": "de-DE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "wann ist die nächste mondfinsternis", "lang": "de-DE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}

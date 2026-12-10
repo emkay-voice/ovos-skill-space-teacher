@@ -1,3 +1,6 @@
+{"utterance": "vis mig stjernehimlen", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "vis nattehimlen", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "stjernehimmel", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
 {"utterance": "hvornår er der formørkelse", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "hvornår er den næste formørkelse", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "hvornår er den næste solformørkelse", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}

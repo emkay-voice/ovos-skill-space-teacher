@@ -4,7 +4,7 @@ Her er, hvad læreren svarer – regnet ud af læreren selv for faste steder og 
 
 ## Kvistgård, torsdag den 10. december 2026 · 20.45
 
-**Spørgsmål: "Hvad kan jeg finde på himlen i aften?"**
+**Spørgsmål: "Vis nattehimlen?"**
 
 > Det er mørkt nu, og det bliver ved med at være mørkt til omkring klokken 7.45.  
 > Månen er et tyndt segl, der vokser – 3 procent af den er lyst op.  
@@ -102,7 +102,7 @@ Her er, hvad læreren svarer – regnet ud af læreren selv for faste steder og 
 
 ## Kvistgård, mandag den 21. juni 2027 · 23.00
 
-**Spørgsmål: "Hvad kan jeg finde på himlen i aften?"**
+**Spørgsmål: "Vis nattehimlen?"**
 
 > Solen gik ned klokken 22.00, og fra omkring klokken 23.05 er det mørkt nok til at se planeterne.  
 > Månen har lige været fuld og bliver mindre – 93 procent af den er lyst op.  
@@ -130,7 +130,7 @@ Her er, hvad læreren svarer – regnet ud af læreren selv for faste steder og 
 
 ## En enhed uden placering, torsdag den 10. december 2026 · 20.45
 
-**Spørgsmål: "Hvad kan jeg finde på himlen i aften?"**
+**Spørgsmål: "Vis nattehimlen?"**
 
 > Jeg ved ikke, hvor du er, så jeg kan ikke regne din himmel ud – himlen ser forskellig ud fra hvert sted på Jorden. Sæt din by i kontrolpanelet under Placering, så kan jeg fortælle dig det.  
 

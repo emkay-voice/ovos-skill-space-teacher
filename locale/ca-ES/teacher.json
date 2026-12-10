@@ -609,5 +609,12 @@
  "step_why_myth_north_star_brightest": "Mite. La Polar té una brillantor força normal. És famosa perquè es queda quieta al nord, no perquè brilli més – aquesta és Sírius.",
  "q_myth_old_light": "Quan mires una estrella, la veus com era fa molt de temps. {first} o {second}?",
  "step_why_myth_old_light": "Realitat. La llum ha viatjat durant anys, de vegades milers d'anys. Estàs mirant el passat.",
- "close_myth_fact_1": "Ben pensat! Sempre val la pena preguntar: com ho sabem?"
+ "close_myth_fact_1": "Ben pensat! Sempre val la pena preguntar: com ho sabem?",
+ "picture_blue_marble": "Aquí tens la Terra, tal com la van veure els astronautes de l'Apol·lo 17 de camí cap a la Lluna.",
+ "picture_earthrise": "Aquí surt la Terra sobre la Lluna, vista des de l'Apol·lo 8 – les primeres persones que van fer la volta a la Lluna.",
+ "picture_pale_blue_dot": "Aquest puntet a la franja de llum és la Terra, vista per la Voyager 1 des de sis mil milions de quilòmetres.",
+ "picture_earth_mars": "Aquí tens la Terra i Mart l'una al costat de l'altre, a la mateixa escala. Mart és més o menys la meitat d'ample.",
+ "picture_by": "Imatge: {credit}",
+ "calm_start": "Aquest és el cel que tens a sobre ara mateix. Gira a poc a poc, igual que el de debò. Digues para quan vulguis treure'l.",
+ "calm_no_screen": "El cel estrellat necessita una pantalla, i aquest aparell no en té."
 }

@@ -1,3 +1,6 @@
+{"utterance": "mostrami il cielo stellato", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "mostra il cielo di notte", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
+{"utterance": "cielo stellato", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "calm.intent", "machine_generated": true}
 {"utterance": "quando è la prossima eclissi", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "quando è la prossima eclissi di sole", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "quando è la prossima eclissi di luna", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}

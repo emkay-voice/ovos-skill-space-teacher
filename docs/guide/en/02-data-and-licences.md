@@ -10,7 +10,7 @@ The Space Teacher is Apache-2.0. Everything it uses has to fit with that.
 | More stars, names and distances (later) | The HYG database | CC BY-SA 4.0 | **Only** in a separate data package with its own licence and credit |
 | Galaxies, nebulae and star clusters (later) | OpenNGC | CC BY-SA 4.0 | **Only** in a separate data package with its own licence and credit |
 | Constellation lines (milestone 2) ✅ | Drawn by us between stars by their Bayer names – 30 well-known figures, all twelve of the zodiac | – | `constellations.py`. Which constellation a point is in comes from the IAU boundaries in Astronomy Engine |
-| Pictures (milestone 4) | NASA and JPL | Credited | No logos and no third-party pictures |
+| Pictures (milestone 4) ✅ | NASA and NASA/JPL-Caltech: the Earth from Apollo 17, Earthrise, the Pale Blue Dot, the Earth and Mars | Not under copyright for teaching; credited | `pictures/`, made small by `tools/get_pictures.py`; credited on the screen and in `pictures/CREDITS.md`. No logos, no pictures of people, nothing by a third party |
 | The International Space Station (milestone 5) | Orbital elements from the internet | – | Optional. Needs the network, shows in the network log and can be turned off |
 
 CC BY-SA data must never be in the Apache code. A test in the repository

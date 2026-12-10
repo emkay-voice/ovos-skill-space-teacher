@@ -609,5 +609,12 @@
  "step_why_myth_north_star_brightest": "Myte. Polarstjernen er ganske vanlig å se på. Den er berømt fordi den står stille i nord, ikke fordi den lyser klarest – det gjør Sirius.",
  "q_myth_old_light": "Når du ser på en stjerne, ser du den slik den så ut for lenge siden. {first} eller {second}?",
  "step_why_myth_old_light": "Fakta. Lyset har reist i årevis, noen ganger i tusenvis av år. Du ser tilbake i tid.",
- "close_myth_fact_1": "Godt tenkt! Det er alltid lurt å spørre: hvordan vet vi det?"
+ "close_myth_fact_1": "Godt tenkt! Det er alltid lurt å spørre: hvordan vet vi det?",
+ "picture_blue_marble": "Her er jorden, slik astronautene på Apollo 17 så den på vei til månen.",
+ "picture_earthrise": "Her står jorden opp over månen, sett fra Apollo 8 – de første menneskene som fløy rundt månen.",
+ "picture_pale_blue_dot": "Den bittelille prikken i lysstripen er jorden, sett av Voyager 1 fra seks milliarder kilometers avstand.",
+ "picture_earth_mars": "Her er jorden og Mars ved siden av hverandre, tegnet i samme målestokk. Mars er omtrent halvparten så bred.",
+ "picture_by": "Bilde: {credit}",
+ "calm_start": "Her er himmelen over deg akkurat nå. Den dreier sakte, akkurat som den ekte. Si stopp når du vil ha den bort.",
+ "calm_no_screen": "Stjernehimmelen trenger en skjerm, og denne enheten har ingen."
 }

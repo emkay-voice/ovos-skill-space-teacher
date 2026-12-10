@@ -73,6 +73,13 @@ one of the twelve. Every answer ends the same way: horoscopes are an old
 tradition many people enjoy, but not science – the stars don't decide who you
 are. It is said kindly, and never makes fun of anyone.
 
+## Pictures and the calm screen
+
+Some lessons start with a NASA picture on the screen, credited: the Earth
+from Apollo 17, Earthrise, the Pale Blue Dot, the Earth and Mars side by side.
+"Show me the starry sky" fills the screen with the sky over you – only stars,
+the Moon and the planets – and turns it with the real sky until you say stop.
+
 ## Go out and find it
 
 "What can I find in the sky tonight?" picks up to three things that are up
@@ -81,7 +88,6 @@ where to look, asks "did you find it?" and gives a hint if not.
 
 ## What comes next
 
-4. NASA pictures (credited, no logos) and the starry sky as a calm screen.
 5. The International Space Station (optional, needs the network).
 
 ## What it isn't

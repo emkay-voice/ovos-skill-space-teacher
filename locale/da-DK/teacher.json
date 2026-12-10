@@ -608,5 +608,12 @@
  "step_why_myth_north_star_brightest": "Myte. Nordstjernen er ret almindelig at se på. Den er berømt, fordi den står stille mod nord, ikke fordi den lyser klarest – det gør Sirius.",
  "q_myth_old_light": "Når du kigger på en stjerne, ser du den, som den så ud for længe siden. {first} eller {second}?",
  "step_why_myth_old_light": "Fakta. Lyset har rejst i årevis, nogle gange i tusinder af år. Du kigger tilbage i tiden.",
- "close_myth_fact_1": "Godt tænkt! Det er altid værd at spørge: hvordan ved vi det?"
+ "close_myth_fact_1": "Godt tænkt! Det er altid værd at spørge: hvordan ved vi det?",
+ "picture_blue_marble": "Her er Jorden, sådan som astronauterne på Apollo 17 så den på vej til Månen.",
+ "picture_earthrise": "Her står Jorden op over Månen, set fra Apollo 8 – de første mennesker, der fløj rundt om Månen.",
+ "picture_pale_blue_dot": "Den lillebitte prik i lysbåndet er Jorden, set af Voyager 1 fra seks milliarder kilometers afstand.",
+ "picture_earth_mars": "Her er Jorden og Mars ved siden af hinanden, tegnet i samme målestok. Mars er cirka halvt så bred.",
+ "picture_by": "Billede: {credit}",
+ "calm_start": "Her er himlen over dig lige nu. Den drejer langsomt, ligesom den rigtige. Sig stop, når du vil have den væk.",
+ "calm_no_screen": "Stjernehimlen skal bruge en skærm, og den her enhed har ikke nogen."
 }

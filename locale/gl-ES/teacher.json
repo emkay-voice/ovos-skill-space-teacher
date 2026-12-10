@@ -609,5 +609,12 @@
  "step_why_myth_north_star_brightest": "Mito. A Polar ten un brillo bastante normal. É famosa porque fica quieta no norte, non porque brille máis – esa é Sirio.",
  "q_myth_old_light": "Cando miras unha estrela, vela como era hai moito tempo. {first} ou {second}?",
  "step_why_myth_old_light": "Realidade. A luz viaxou durante anos, ás veces miles de anos. Estás a mirar ao pasado.",
- "close_myth_fact_1": "Ben pensado! Sempre paga a pena preguntar: como o sabemos?"
+ "close_myth_fact_1": "Ben pensado! Sempre paga a pena preguntar: como o sabemos?",
+ "picture_blue_marble": "Aquí está a Terra, tal como a viron os astronautas do Apolo 17 camiño da Lúa.",
+ "picture_earthrise": "Aquí sae a Terra sobre a Lúa, vista desde o Apolo 8 – as primeiras persoas que lle deron a volta á Lúa.",
+ "picture_pale_blue_dot": "Ese puntiño na franxa de luz é a Terra, vista pola Voyager 1 desde seis mil millóns de quilómetros.",
+ "picture_earth_mars": "Aquí están a Terra e Marte un ao lado do outro, á mesma escala. Marte é máis ou menos a metade de ancho.",
+ "picture_by": "Imaxe: {credit}",
+ "calm_start": "Este é o ceo que tes enriba agora mesmo. Xira amodo, igual có de verdade. Di para cando queiras quitalo.",
+ "calm_no_screen": "O ceo estrelado precisa dunha pantalla, e este aparello non ten."
 }

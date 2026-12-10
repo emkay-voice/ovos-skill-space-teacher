@@ -609,5 +609,12 @@
  "step_why_myth_north_star_brightest": "Myt. Polstjärnan är ganska vanlig i ljusstyrka. Den är berömd för att den står still i norr, inte för att den lyser starkast – det gör Sirius.",
  "q_myth_old_light": "När du tittar på en stjärna ser du den som den såg ut för länge sedan. {first} eller {second}?",
  "step_why_myth_old_light": "Fakta. Ljuset har varit på väg i åratal, ibland i tusentals år. Du tittar tillbaka i tiden.",
- "close_myth_fact_1": "Bra tänkt! Det är alltid värt att fråga: hur vet vi det?"
+ "close_myth_fact_1": "Bra tänkt! Det är alltid värt att fråga: hur vet vi det?",
+ "picture_blue_marble": "Här är jorden, så som astronauterna på Apollo 17 såg den på väg till månen.",
+ "picture_earthrise": "Här går jorden upp över månen, sedd från Apollo 8 – de första människorna som flög runt månen.",
+ "picture_pale_blue_dot": "Den pyttelilla pricken i ljusbandet är jorden, sedd av Voyager 1 från sex miljarder kilometers avstånd.",
+ "picture_earth_mars": "Här är jorden och Mars bredvid varandra, ritade i samma skala. Mars är ungefär hälften så bred.",
+ "picture_by": "Bild: {credit}",
+ "calm_start": "Här är himlen över dig just nu. Den snurrar långsamt, precis som den riktiga. Säg stopp när du vill att den ska försvinna.",
+ "calm_no_screen": "Stjärnhimlen behöver en skärm, och den här enheten har ingen."
 }

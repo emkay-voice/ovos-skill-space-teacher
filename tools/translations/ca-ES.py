@@ -1168,3 +1168,16 @@ F.update({
 F["q_sun_sign.voc"] = list(dict.fromkeys(F["q_sun_sign.voc"] + F["sign.intent"]))
 # horoscopes are the horoscope skill's – the star sign question never takes them
 F["q_sun_sign.voc"] = [x for x in F["q_sun_sign.voc"] if "horo" not in x]
+
+
+# NASA pictures and the calm starry screen – machine translated from English, not reviewed
+TJ.update({
+ "picture_blue_marble": "Aquí tens la Terra, tal com la van veure els astronautes de l'Apol·lo 17 de camí cap a la Lluna.",
+ "picture_earthrise": "Aquí surt la Terra sobre la Lluna, vista des de l'Apol·lo 8 – les primeres persones que van fer la volta a la Lluna.",
+ "picture_pale_blue_dot": "Aquest puntet a la franja de llum és la Terra, vista per la Voyager 1 des de sis mil milions de quilòmetres.",
+ "picture_earth_mars": "Aquí tens la Terra i Mart l'una al costat de l'altre, a la mateixa escala. Mart és més o menys la meitat d'ample.",
+ "picture_by": "Imatge: {credit}",
+ "calm_start": "Aquest és el cel que tens a sobre ara mateix. Gira a poc a poc, igual que el de debò. Digues para quan vulguis treure'l.",
+ "calm_no_screen": "El cel estrellat necessita una pantalla, i aquest aparell no en té."
+})
+F.update({"calm.intent": ["ensenya'm el cel estrellat", "ensenya el cel de nit", "cel estrellat", "posa les estrelles a la pantalla"]})

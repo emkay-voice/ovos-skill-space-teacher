@@ -609,5 +609,12 @@
  "step_why_myth_north_star_brightest": "Mitoa. Iparrizarrak distira nahiko arrunta du. Ospetsua da iparraldean geldi dagoelako, ez gehien distiratzen duelako – hori Sirius da.",
  "q_myth_old_light": "Izar bati begiratzen diozunean, duela asko zen bezala ikusten duzu. {first} ala {second}?",
  "step_why_myth_old_light": "Egia. Argiak urteak daramatza bidaiatzen, batzuetan milaka urte. Iraganera begira zaude.",
- "close_myth_fact_1": "Ondo pentsatuta! Beti merezi du galdetzea: nola dakigu hori?"
+ "close_myth_fact_1": "Ondo pentsatuta! Beti merezi du galdetzea: nola dakigu hori?",
+ "picture_blue_marble": "Hona hemen Lurra, Apollo 17ko astronautek ilargirako bidean ikusi zuten bezala.",
+ "picture_earthrise": "Hona hemen Lurra ilargiaren gainetik ateratzen, Apollo 8tik ikusita – ilargiari bira eman zioten lehen pertsonak.",
+ "picture_pale_blue_dot": "Argi-bandako puntu txiki-txiki hori Lurra da, Voyager 1ek sei mila milioi kilometrotik ikusita.",
+ "picture_earth_mars": "Hona hemen Lurra eta Marte elkarren ondoan, eskala berean. Martek erdiko zabalera du, gutxi gorabehera.",
+ "picture_by": "Irudia: {credit}",
+ "calm_start": "Hau da zure gaineko zerua oraintxe bertan. Poliki biratzen da, benetakoa bezala. Esan gelditu kendu nahi duzunean.",
+ "calm_no_screen": "Izarrez betetako zeruak pantaila bat behar du, eta gailu honek ez du."
 }

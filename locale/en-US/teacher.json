@@ -608,5 +608,12 @@
  "step_why_myth_north_star_brightest": "Myth. The North Star is quite ordinary in brightness. It's famous because it stays still in the north, not because it shines brightest – that's Sirius.",
  "q_myth_old_light": "When you look at a star, you see it as it was long ago. {first} or {second}?",
  "step_why_myth_old_light": "Fact. The light has been travelling for years, sometimes thousands of years. You're looking back in time.",
- "close_myth_fact_1": "Good thinking! It's always worth asking: how do we know?"
+ "close_myth_fact_1": "Good thinking! It's always worth asking: how do we know?",
+ "picture_blue_marble": "Here is the Earth, as the astronauts on Apollo 17 saw it on their way to the Moon.",
+ "picture_earthrise": "Here is the Earth rising over the Moon, seen from Apollo 8 – the first people to fly round the Moon.",
+ "picture_pale_blue_dot": "That tiny dot in the band of light is the Earth, seen by Voyager 1 from six billion kilometres away.",
+ "picture_earth_mars": "Here are the Earth and Mars side by side, drawn to the same scale. Mars is about half as wide.",
+ "picture_by": "Picture: {credit}",
+ "calm_start": "Here is the sky over you right now. It turns slowly, just like the real one. Say stop when you want it gone.",
+ "calm_no_screen": "The starry sky needs a screen, and this device hasn't got one."
 }

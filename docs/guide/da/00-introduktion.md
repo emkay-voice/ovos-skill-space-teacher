@@ -73,6 +73,13 @@ tradition, som mange hygger sig med, men ikke videnskab – stjernerne
 bestemmer ikke, hvem du er. Det bliver sagt venligt og gør aldrig grin med
 nogen.
 
+## Billeder og den rolige skærm
+
+Nogle lektioner starter med et billede fra NASA på skærmen, krediteret: Jorden
+fra Apollo 17, Earthrise, Pale Blue Dot, Jorden og Mars side om side. "Vis mig
+stjernehimlen" fylder skærmen med himlen over dig – kun stjerner, Månen og
+planeterne – og drejer den med den rigtige himmel, til du siger stop.
+
 ## Gå ud og find det
 
 "Hvad kan jeg finde på himlen i aften?" vælger op til tre ting, der er oppe,
@@ -81,8 +88,6 @@ hvor man skal kigge, spørger "fandt du den?" og giver et tip, hvis ikke.
 
 ## Hvad der kommer
 
-4. Billeder fra NASA (krediteret, uden logoer) og stjernehimlen som rolig
-   skærm.
 5. Den Internationale Rumstation (valgfri, kræver netværk).
 
 ## Hvad den ikke er

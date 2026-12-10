@@ -50,6 +50,13 @@ FAINT = ("uranus", "neptune")
 CONF = 0.92
 #: after these answers: "shall I show it on the star map?"
 MAP_AFTER = ("q_tonight", "q_planets", "planet")
+#: a NASA picture shown before these talks (pictures/, tools/get_pictures.py)
+PICTURES = {"day_night": "blue_marble", "solar_system": "earth_mars", "spaceflight": "earthrise",
+            "how_big": "pale_blue_dot"}
+PICTURE_CREDITS = {"blue_marble": "NASA", "earthrise": "NASA", "pale_blue_dot": "NASA/JPL-Caltech",
+                   "earth_mars": "NASA/JPL"}
+#: the calm starry screen: a new picture every 5 minutes, for 3 hours at most
+CALM_EVERY, CALM_TICKS = 300, 36
 
 
 def _norm(text: str) -> str:
@@ -111,6 +118,7 @@ class SpaceTeacherSkill(TeacherSkill):
         for name in ("tonight", "sun", "moon", "planets", "meteors", "eclipse", "map", "sign"):
             self.register_intent_file(f"{name}.intent", self.handle_sky)
         self.register_intent_file("find.intent", self.handle_find)
+        self.register_intent_file("calm.intent", self.handle_calm)
 
     # ---- where and when ---------------------------------------------------------
     def place(self) -> Optional[sky.Place]:
@@ -745,9 +753,62 @@ class SpaceTeacherSkill(TeacherSkill):
         items = rng.sample(lvl.params["questions"], min(ASK[eid], len(lvl.params["questions"])))
         return [e.problem(i, rng) for i in items]
 
+    def show_picture(self, eid: str):
+        """A NASA picture before the talk, when the topic has one and there is a
+        screen – credited on the screen (pictures/CREDITS.md)."""
+        pid = PICTURES.get(eid)
+        if not pid or not self.has_screen():
+            return
+        r = self._teacher().renderer
+        caption = r.line(f"picture_{pid}")
+        title = r.line(f"topic_{eid}")
+        self.show_board({"title": title[:1].upper() + title[1:], "lines": [caption], "current": caption,
+                         "drawing": {"kind": "picture", "id": pid,
+                                     "credit": r.line("picture_by", {"credit": PICTURE_CREDITS[pid]})}})
+        self.say(caption)
+
     def start_talk(self, learner: dict, eid: str):
+        self.show_picture(eid)
         self.run(Talk(self._teacher(), learner, eid, covered=self.covered,
                       questions=self.talk_questions(eid, learner)))
+
+    # ---- the starry sky as a calm screen ------------------------------------------------------
+    def calm_board(self, place) -> dict:
+        m = starmap.make(place, self.now(place), max_mag=5.5)
+        return {"title": "", "lines": [], "drawing": {
+            "kind": "calm", "stars": m.stars, "moon": m.moon[:3] if m.moon else None, "south": place.lat < 0,
+            "planets": [[x, y, "", starmap.COLOURS[p]] for x, y, p, *_ in m.planets]}}
+
+    def handle_calm(self, message):
+        r = self._teacher().renderer
+        place = self.place()
+        if place is None:
+            self.say_answer(Answer(r.pair("title_no_place")[1]).add(r.pair("no_place")))
+            return
+        if not self.has_screen():
+            self._say("calm_no_screen")
+            return
+        self.show_board(self.calm_board(place))
+        self._say("calm_start")
+        self._calm_left = CALM_TICKS
+        self.cancel_scheduled_event("space_calm")
+        self.schedule_repeating_event(self._calm_tick, None, CALM_EVERY, name="space_calm")
+
+    def _calm_tick(self, message=None):
+        """The sky turns: a new picture every few minutes, for a few hours at most."""
+        self._calm_left = getattr(self, "_calm_left", 0) - 1
+        place = self.place()
+        if self._calm_left <= 0 or place is None:
+            self.cancel_scheduled_event("space_calm")
+            return
+        self.show_board(self.calm_board(place))
+
+    def stop(self):
+        calm = getattr(self, "_calm_left", 0) > 0
+        if calm:
+            self._calm_left = 0
+            self.cancel_scheduled_event("space_calm")
+        return super().stop() or calm
 
     def _talk(self, message):
         learner = self._learner()

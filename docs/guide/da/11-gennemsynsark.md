@@ -616,6 +616,13 @@ Alle tekster på dansk og engelsk, én linje hver. Skriv dit navn, din rolle (as
 | `q_myth_old_light` | Når du kigger på en stjerne, ser du den, som den så ud for længe siden. {first} eller {second}? |  |  |
 | `step_why_myth_old_light` | Fakta. Lyset har rejst i årevis, nogle gange i tusinder af år. Du kigger tilbage i tiden. |  |  |
 | `close_myth_fact_1` | Godt tænkt! Det er altid værd at spørge: hvordan ved vi det? |  |  |
+| `picture_blue_marble` | Her er Jorden, sådan som astronauterne på Apollo 17 så den på vej til Månen. |  |  |
+| `picture_earthrise` | Her står Jorden op over Månen, set fra Apollo 8 – de første mennesker, der fløj rundt om Månen. |  |  |
+| `picture_pale_blue_dot` | Den lillebitte prik i lysbåndet er Jorden, set af Voyager 1 fra seks milliarder kilometers afstand. |  |  |
+| `picture_earth_mars` | Her er Jorden og Mars ved siden af hinanden, tegnet i samme målestok. Mars er cirka halvt så bred. |  |  |
+| `picture_by` | Billede: {credit} |  |  |
+| `calm_start` | Her er himlen over dig lige nu. Den drejer langsomt, ligesom den rigtige. Sig stop, når du vil have den væk. |  |  |
+| `calm_no_screen` | Stjernehimlen skal bruge en skærm, og den her enhed har ikke nogen. |  |  |
 
 ## en-US
 
@@ -1231,3 +1238,10 @@ Alle tekster på dansk og engelsk, én linje hver. Skriv dit navn, din rolle (as
 | `q_myth_old_light` | When you look at a star, you see it as it was long ago. {first} or {second}? |  |  |
 | `step_why_myth_old_light` | Fact. The light has been travelling for years, sometimes thousands of years. You're looking back in time. |  |  |
 | `close_myth_fact_1` | Good thinking! It's always worth asking: how do we know? |  |  |
+| `picture_blue_marble` | Here is the Earth, as the astronauts on Apollo 17 saw it on their way to the Moon. |  |  |
+| `picture_earthrise` | Here is the Earth rising over the Moon, seen from Apollo 8 – the first people to fly round the Moon. |  |  |
+| `picture_pale_blue_dot` | That tiny dot in the band of light is the Earth, seen by Voyager 1 from six billion kilometres away. |  |  |
+| `picture_earth_mars` | Here are the Earth and Mars side by side, drawn to the same scale. Mars is about half as wide. |  |  |
+| `picture_by` | Picture: {credit} |  |  |
+| `calm_start` | Here is the sky over you right now. It turns slowly, just like the real one. Say stop when you want it gone. |  |  |
+| `calm_no_screen` | The starry sky needs a screen, and this device hasn't got one. |  |  |

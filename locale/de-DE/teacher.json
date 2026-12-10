@@ -609,5 +609,12 @@
  "step_why_myth_north_star_brightest": "Mythos. Der Polarstern ist eher gewöhnlich hell. Berühmt ist er, weil er im Norden stillsteht, nicht weil er am hellsten leuchtet – das tut Sirius.",
  "q_myth_old_light": "Wenn du einen Stern anschaust, siehst du ihn so, wie er vor langer Zeit war. {first} oder {second}?",
  "step_why_myth_old_light": "Fakt. Das Licht war jahrelang unterwegs, manchmal Tausende Jahre. Du schaust zurück in die Zeit.",
- "close_myth_fact_1": "Gut überlegt! Es lohnt sich immer zu fragen: Woher wissen wir das?"
+ "close_myth_fact_1": "Gut überlegt! Es lohnt sich immer zu fragen: Woher wissen wir das?",
+ "picture_blue_marble": "Hier ist die Erde, wie die Astronauten von Apollo 17 sie auf dem Weg zum Mond gesehen haben.",
+ "picture_earthrise": "Hier geht die Erde über dem Mond auf, gesehen von Apollo 8 – den ersten Menschen, die um den Mond geflogen sind.",
+ "picture_pale_blue_dot": "Der winzige Punkt im Lichtstreifen ist die Erde, gesehen von Voyager 1 aus sechs Milliarden Kilometern Entfernung.",
+ "picture_earth_mars": "Hier sind die Erde und der Mars nebeneinander, im selben Maßstab. Der Mars ist etwa halb so breit.",
+ "picture_by": "Bild: {credit}",
+ "calm_start": "Hier ist der Himmel über dir, genau jetzt. Er dreht sich langsam, wie der echte. Sag Stopp, wenn er weg soll.",
+ "calm_no_screen": "Der Sternenhimmel braucht einen Bildschirm, und dieses Gerät hat keinen."
 }

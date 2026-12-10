@@ -321,7 +321,7 @@ def test_the_golden_utterances_are_understood(skill, lang):
         rows = [json.loads(line) for line in f if line.strip()]
     assert rows
     for row in rows:
-        if row["intent_label"] in ("lesson.intent", "progress.intent", "find.intent"):
+        if row["intent_label"] in ("lesson.intent", "progress.intent", "find.intent", "calm.intent"):
             # lessons are intents, not questions about the sky: the sentence is in the intent file
             with open(join(ROOT, "locale", lang, row["intent_label"]), encoding="utf-8") as f:
                 assert row["utterance"] in [line.strip().lower() for line in f], (lang, row["utterance"])
@@ -446,3 +446,42 @@ def test_myth_or_fact(skill):
 def test_black_holes_for_a_teenager(skill):
     text = _talk(skill, "sorte huller", ["jeg hedder Asta", "jeg er fjorten år", "nej", "skyggen"])
     assert "begivenhedshorisonten" in text and "Event Horizon Telescope" in text
+
+
+# ---- NASA pictures and the calm starry screen -----------------------------------------
+
+def test_the_pictures_are_there_credited_and_shown(skill):
+    from ovos_skill_space_teacher import PICTURES, PICTURE_CREDITS
+    credits = open(join(ROOT, "pictures", "CREDITS.md"), encoding="utf-8").read()
+    for pid in PICTURES.values():
+        assert os.path.getsize(join(ROOT, "pictures", f"{pid}.jpg")) < 80_000, pid
+        assert f"`{pid}.jpg`" in credits and PICTURE_CREDITS[pid] in credits
+        assert PICTURE_CREDITS[pid] in ("NASA", "NASA/JPL", "NASA/JPL-Caltech")    # nothing by a third party
+    skill.has_screen = lambda: True
+    skill.show_picture("day_night")
+    b = skill.boards[-1]
+    assert b["drawing"]["kind"] == "picture" and b["drawing"]["credit"] == "Billede: NASA"
+    assert "data:image/jpeg;base64," in board.svg(b) and "Apollo 17" in skill.said[-1]
+
+
+def test_no_picture_without_a_screen(skill):
+    skill.has_screen = lambda: False
+    skill.show_picture("day_night")
+    assert skill.boards == [] and skill.said == []
+
+
+def test_the_calm_starry_screen(skill):
+    skill.has_screen = lambda: True
+    skill.handle_calm(Message("x", {"utterance": "vis mig stjernehimlen"}))
+    b = skill.boards[-1]
+    assert b["drawing"]["kind"] == "calm" and len(b["drawing"]["stars"]) > 500
+    assert board.svg(b).count("<text") == 0          # only the sky – no words on it
+    skill._calm_tick()
+    assert len(skill.boards) == 2
+    assert skill.stop() and skill._calm_left == 0
+
+
+def test_the_calm_screen_needs_a_screen(skill):
+    skill.has_screen = lambda: False
+    skill.handle_calm(Message("x", {"utterance": "vis mig stjernehimlen"}))
+    assert skill.boards == [] and any("skærm" in t for t in skill.said if t)

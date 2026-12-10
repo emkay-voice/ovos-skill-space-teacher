@@ -9,6 +9,7 @@ Emkay's colours, as teacher-core's board (emkay-voice/design). A board::
 """
 import math
 from html import escape
+from os.path import dirname, join
 from textwrap import wrap
 
 from ovos_teacher_core.board import ACCENT, BACKGROUND, CARD, DIM, LINE, TEXT
@@ -75,9 +76,10 @@ def sky_map(d: dict, cx: float, cy: float, r: float) -> str:
         out.append(f'<g transform="translate({2 * a:.1f} 0) scale(-1 1)">{drawn}</g>' if d.get("south") else drawn)
     for x, y, text, colour in d.get("planets", []):
         a, b = p(x, y)
-        out.append(f'<circle cx="{a:.1f}" cy="{b:.1f}" r="6" fill="{colour}" stroke="#000" stroke-width="1"/>'
-                   f'<text x="{a + 9:.1f}" y="{b + 5:.1f}" {FONT} font-size="17" font-weight="bold" '
-                   f'fill="{colour}">{escape(text)}</text>')
+        out.append(f'<circle cx="{a:.1f}" cy="{b:.1f}" r="6" fill="{colour}" stroke="#000" stroke-width="1"/>')
+        if text:
+            out.append(f'<text x="{a + 9:.1f}" y="{b + 5:.1f}" {FONT} font-size="17" font-weight="bold" '
+                       f'fill="{colour}">{escape(text)}</text>')
     dirs = d.get("dirs") or {}
     for key, (x, y) in {"n": (0, -1), "e": (-1, 0), "s": (0, 1), "w": (1, 0)}.items():
         if key in dirs:
@@ -110,16 +112,38 @@ def map_svg(board: dict, width: int = 960, height: int = 600) -> str:
     return "".join(out)
 
 
+def calm_svg(board: dict, width: int = 960, height: int = 600) -> str:
+    """The starry sky over you and nothing else – a calm screen for the evening."""
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">'
+            f'<rect width="{width}" height="{height}" fill="#000"/>'
+            f'{sky_map(board["drawing"], width / 2, height / 2, height / 2 - 12)}</svg>')
+
+
+def picture(drawing: dict, x: float, y: float, w: float, h: float) -> str:
+    """A picture from pictures/ fitted in a box, with its credit under it."""
+    import base64
+    path = join(dirname(__file__), "pictures", f'{drawing["id"]}.jpg')
+    with open(path, "rb") as f:
+        data = base64.b64encode(f.read()).decode("ascii")
+    return (f'<image x="{x}" y="{y}" width="{w}" height="{h - 30}" preserveAspectRatio="xMidYMid meet" '
+            f'href="data:image/jpeg;base64,{data}"/>'
+            f'<text x="{x + w / 2}" y="{y + h - 6}" {FONT} font-size="18" fill="{DIM}" '
+            f'text-anchor="middle">{escape(drawing.get("credit") or "")}</text>')
+
+
 def svg(board: dict, width: int = 960, height: int = 600) -> str:
-    if (board.get("drawing") or {}).get("kind") == "map":
+    kind = (board.get("drawing") or {}).get("kind")
+    if kind == "map":
         return map_svg(board, width, height)
+    if kind == "calm":
+        return calm_svg(board, width, height)
     pad = 40
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
            f'<rect width="{width}" height="{height}" fill="{BACKGROUND}"/>',
            f'<rect x="16" y="16" width="{width - 32}" height="{height - 32}" rx="28" fill="{CARD}" '
            f'stroke="{LINE}" stroke-width="3"/>']
     drawing = board.get("drawing") or {}
-    right = 300 if drawing.get("kind") == "moon" else 0
+    right = {"moon": 300, "picture": 400}.get(drawing.get("kind"), 0)
     y = pad + 56
     title = board.get("title") or ""
     if title:
@@ -131,7 +155,9 @@ def svg(board: dict, width: int = 960, height: int = 600) -> str:
         out.append(f'<text x="{pad + 22}" y="{y}" {FONT} font-size="26" fill="{DIM}">{escape(board["place"])}</text>')
     y += 22
     out.append(f'<line x1="{pad + 20}" y1="{y}" x2="{width - pad - 20}" y2="{y}" stroke="{LINE}" stroke-width="3"/>')
-    if right:
+    if drawing.get("kind") == "picture":
+        out.append(picture(drawing, width - pad - right, y + 20, right - 10, height - y - pad - 20))
+    elif right:
         cx, cy, r = width - pad - right / 2, y + 40 + (height - y - 2 * pad) / 2 - 20, 110
         drawn = moon(cx, cy, r, float(drawing.get("angle", 0)))
         if drawing.get("south"):

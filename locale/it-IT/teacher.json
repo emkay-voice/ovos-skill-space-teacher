@@ -609,5 +609,12 @@
  "step_why_myth_north_star_brightest": "Mito. La Polare ha una luminosità piuttosto normale. È famosa perché resta ferma a nord, non perché brilli di più – quella è Sirio.",
  "q_myth_old_light": "Quando guardi una stella, la vedi com'era tanto tempo fa. {first} o {second}?",
  "step_why_myth_old_light": "Realtà. La luce ha viaggiato per anni, a volte per migliaia di anni. Stai guardando nel passato.",
- "close_myth_fact_1": "Ben ragionato! Vale sempre la pena chiedersi: come facciamo a saperlo?"
+ "close_myth_fact_1": "Ben ragionato! Vale sempre la pena chiedersi: come facciamo a saperlo?",
+ "picture_blue_marble": "Ecco la Terra, come l'hanno vista gli astronauti dell'Apollo 17 mentre andavano verso la Luna.",
+ "picture_earthrise": "Ecco la Terra che sorge sopra la Luna, vista dall'Apollo 8 – le prime persone a volare intorno alla Luna.",
+ "picture_pale_blue_dot": "Quel puntino minuscolo nella striscia di luce è la Terra, vista dalla Voyager 1 da sei miliardi di chilometri.",
+ "picture_earth_mars": "Ecco la Terra e Marte uno accanto all'altro, nella stessa scala. Marte è largo circa la metà.",
+ "picture_by": "Immagine: {credit}",
+ "calm_start": "Ecco il cielo sopra di te in questo momento. Gira piano, proprio come quello vero. Di' stop quando vuoi toglierlo.",
+ "calm_no_screen": "Il cielo stellato ha bisogno di uno schermo, e questo dispositivo non ce l'ha."
 }

@@ -609,5 +609,12 @@
  "step_why_myth_north_star_brightest": "Mito. A Polar tem um brilho bastante normal. É famosa porque fica parada a norte, não porque brilhe mais – essa é Sirius.",
  "q_myth_old_light": "Quando você olha para uma estrela, vê a estrela como ela era muito tempo atrás. {first} ou {second}?",
  "step_why_myth_old_light": "Fato. A luz viajou durante anos, às vezes milhares de anos. Você está olhando para o passado.",
- "close_myth_fact_1": "Boa! Sempre vale a pena perguntar: como a gente sabe disso?"
+ "close_myth_fact_1": "Boa! Sempre vale a pena perguntar: como a gente sabe disso?",
+ "picture_blue_marble": "Aqui está a Terra, do jeito que os astronautas da Apollo 17 viram a caminho da Lua.",
+ "picture_earthrise": "Aqui a Terra nasce sobre a Lua, vista da Apollo 8 – as primeiras pessoas a dar a volta na Lua.",
+ "picture_pale_blue_dot": "Aquele pontinho na faixa de luz é a Terra, vista pela Voyager 1 a seis bilhões de quilômetros.",
+ "picture_earth_mars": "Aqui estão a Terra e Marte lado a lado, na mesma escala. Marte tem mais ou menos metade da largura.",
+ "picture_by": "Imagem: {credit}",
+ "calm_start": "Este é o céu em cima de você agora. Ele gira devagar, igual ao de verdade. Diga pare quando quiser tirar.",
+ "calm_no_screen": "O céu estrelado precisa de uma tela, e este aparelho não tem."
 }
