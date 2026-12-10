@@ -24,7 +24,7 @@
  "teacher.calm": "Mode tranquil",
  "teacher.calm.hint": "Mode tranquil sí o no per a aquest perfil",
  "space.title": "Professor de l'espai",
- "space.intro": "El cel on ets. Pregunta «què puc veure al cel aquesta nit?», «a quina hora es pon el sol?», «quan hi ha lluna plena?», «puc veure Júpiter aquesta nit?», «quan hi ha estels fugaços?» o «quan és el proper eclipsi?». Tot es calcula en aquest dispositiu per al seu lloc i l'hora d'ara – no es baixa res d'internet. Més endavant hi haurà lliçons sobre els planetes, les estrelles i l'univers, i un mapa del cel.",
+ "space.intro": "El cel on ets. Pregunta «què puc veure al cel aquesta nit?», «a quina hora es pon el sol?», «quan hi ha lluna plena?», «puc veure Júpiter aquesta nit?», «quan hi ha estels fugaços?» o «quan és el proper eclipsi?». Tot es calcula en aquest dispositiu per al seu lloc i l'hora d'ara – no es baixa res d'internet. Digues «ensenya'm el mapa del cel» per veure el cel que tens a sobre, i «ensenya'm sobre l'espai» per a lliçons i petites endevinalles sobre el dia i la nit, la Lluna, els planetes, les estrelles i com n'és de gran tot.",
  "space.not_reviewed": "Els textos encara no els ha llegit cap astrònom ni cap professor de ciències, i 12 dels 14 idiomes són traducció automàtica. És una versió alfa: llegeix la guia i digues-nos si alguna cosa no està bé. La botiga d'Emkay la marca com a no revisada.",
  "space.place": "El lloc és la ubicació d'aquest dispositiu (Ubicació a la configuració). Sense ubicació – o amb la predeterminada d'OpenVoiceOS, Lawrence a Kansas, que ningú no ha triat – el professor diu que no sap on ets, en lloc de respondre per al cel equivocat. No es guarda res sobre on vius o on mires."
 }

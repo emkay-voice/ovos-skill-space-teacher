@@ -15,8 +15,8 @@ sted. Den siger:
 > Placering, så kan jeg fortælle dig det.
 
 Læreren gemmer intet om, hvor du bor eller kigger. Den gemmer kun, hvilke
-emner en profil har været igennem, og det bliver først relevant, når
-lektionerne kommer.
+lektionsemner en profil har været igennem, så den næste lektion starter
+med et nyt.
 
 ## Regnestykket
 

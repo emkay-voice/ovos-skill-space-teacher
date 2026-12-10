@@ -161,3 +161,166 @@ F.update({
   "abre o mapa do céu"
  ]
 })
+
+
+# Milestone 3: the lessons – machine translated from English, not reviewed
+TJ.pop("lessons_later", None)
+TJ.update({
+ "step_why_who_moves": "A Terra gira. A gente não sente porque gira junto com ela – como num trem que anda macio, você não percebe que ele está se mexendo.",
+ "talk_moon_phases_1": "A Lua não brilha sozinha. É uma grande bola de rocha cinza iluminada pelo sol.",
+ "step_why_moon_light": "É luz do sol. A Lua é como um grande espelho cinza e poeirento que nos manda um pouco da luz do sol.",
+ "talk_planets_order_2": "Mercúrio, Vênus, a Terra, Marte – e depois os grandes: Júpiter, Saturno, Urano e Netuno.",
+ "step_why_closest_planet": "Mercúrio é o mais próximo. Dá a volta ao sol em apenas 88 dias. Netuno é o mais distante e demora 165 anos.",
+ "step_why_our_planet": "Vivemos na Terra, o terceiro planeta a partir do sol – nem quente demais nem frio demais, com água e ar.",
+ "hint_planets_order": "Mercúrio, Vênus, a Terra, Marte …",
+ "close_planets_order_1": "Você consegue dizer todos? Mercúrio, Vênus, a Terra, Marte, Júpiter, Saturno, Urano, Netuno.",
+ "talk_stars_suns_2": "Algumas são muito maiores que o sol, outras menores. A luz delas viajou muitos anos até chegar aos seus olhos.",
+ "talk_solar_system_1": "O sistema solar é o sol e tudo o que gira em volta dele: oito planetas, as luas deles e muitas coisas menores.",
+ "talk_solar_system_2": "Os quatro planetas de dentro são de rocha. Júpiter, Saturno, Urano e Netuno são gigantes de gás e gelo, e todos os quatro têm anéis.",
+ "step_why_jupiter_made": "Principalmente de gás – hidrogênio e hélio, como o sol. Você não consegue ficar em pé em Júpiter: não tem onde pisar.",
+ "talk_seasons_1": "A Terra está um pouquinho inclinada – como um pião que tomba para um lado.",
+ "opt_eclipse_glasses": "óculos de eclipse de verdade",
+ "step_why_solar_look": "Só com óculos de eclipse de verdade ou com uma câmara escura de orifício. Óculos de sol não protegem os olhos – nunca olhe direto para o sol.",
+ "opt_real_stars": "sim, uma estrela de verdade",
+ "step_why_are_stars": "É um grão de poeira. Uma estrela de verdade é um sol, muito maior do que a Terra – não pode cair.",
+ "opt_about_100_km": "a uns 100 quilômetros",
+ "step_why_how_high": "A uns 100 quilômetros – muito mais alto do que voam os aviões. Quase nunca chegam ao chão.",
+ "talk_constellations_2": "Hoje há 88, e cobrem o céu todo como as peças de um quebra-cabeça.",
+ "talk_spaceflight_1": "Para chegar ao espaço, um foguete tem que ir muito rápido – uns 28 000 quilômetros por hora.",
+ "talk_spaceflight_2": "A Estação Espacial Internacional gira em volta da Terra a uns 400 quilômetros de altura, com astronautas lá dentro.",
+ "talk_spaceflight_3": "Ninguém foi a Marte ainda. Mas robôs com rodas, chamados rovers, andam por lá e mandam fotos para a gente.",
+ "opt_a_billion": "um bilhão",
+ "hint_jupiter_earths": "Júpiter é grande, mas muito menor do que o sol.",
+ "step_why_walk_moon": "Uns {walk_years} anos, dia e noite. A Lua está a 384 000 quilômetros.",
+ "hint_light_sun": "A luz é a coisa mais rápida que existe, e o sol está a 150 milhões de quilômetros.",
+ "opt_km_384": "384 quilômetros",
+ "opt_km_384_thousand": "384 mil quilômetros",
+ "opt_km_384_million": "384 milhões de quilômetros",
+ "step_why_moon_distance": "Uns 384 mil quilômetros. Caberiam trinta Terras em fila entre nós e a Lua.",
+ "opt_km_150_thousand": "150 mil quilômetros",
+ "opt_km_150_million": "150 milhões de quilômetros",
+ "opt_km_150_billion": "150 bilhões de quilômetros",
+ "step_why_sun_distance": "Uns 150 milhões de quilômetros. Um avião levaria uns 20 anos para chegar lá.",
+ "close_how_big_1": "O espaço é enorme – e nós somos só um pedacinho dele.",
+ "hint_planet_biggest": "É um gigante gasoso, o quinto a partir do sol.",
+ "step_why_planet_closest": "É Mercúrio – o planeta menor e o mais rápido à volta do sol.",
+ "step_why_planet_hottest": "É Vênus. As nuvens grossas guardam o calor, por isso é ainda mais quente do que Mercúrio.",
+ "step_why_planet_on_its_side": "É Urano – provavelmente alguma coisa grande bateu nele muito tempo atrás.",
+ "hint_planet_on_its_side": "É um gigante de gelo, o sétimo a partir do sol.",
+ "step_why_planet_farthest": "É Netuno. Ele leva 165 anos para dar uma volta no sol.",
+ "step_why_planet_backwards": "É Vênus – e gira tão devagar que um dia lá dura mais do que o seu ano.",
+ "q_planet_volcano": "Este planeta tem o maior vulcão do sistema solar, quase três vezes mais alto do que o Everest. É {first}, {second} ou {third}?",
+ "step_why_planet_windy": "É Netuno – lá o vento sopra a mais de 2000 quilômetros por hora.",
+ "close_which_planet_1": "Boa, acertou! Me pergunte «dá para ver Júpiter hoje à noite?» e talvez você veja um de verdade.",
+ "topic_unknown": "Ainda não conheço esse tema. Posso te ensinar {topics}.",
+ "talk_day_night_2": "Mas o sol não gira em volta da gente. É a Terra que gira – como um pião grande e lento.",
+ "talk_day_night_3": "Quando o seu lado da Terra se vira para o sol, é dia. Quando se vira para o outro lado, é noite.",
+ "hint_day_night": "Pense no que acontece de uma manhã para a outra.",
+ "close_day_night_1": "Então o sol está parado, e somos nós que giramos – o tempo todo, até enquanto você dorme.",
+ "talk_moon_phases_2": "A Lua gira em volta da Terra. No caminho, a gente vê mais ou menos do lado que o sol ilumina.",
+ "close_moon_phases_1": "Me pergunte hoje à noite como está a Lua e eu te digo em que fase ela está.",
+ "talk_planets_order_1": "Oito planetas giram em volta do sol. Aqui estão eles, começando pelo mais próximo:",
+ "talk_stars_suns_3": "No norte tem uma estrela que fica no mesmo lugar a noite toda: a estrela Polar. A Ursa Maior aponta para ela.",
+ "opt_small_lamp": "uma lampadinha no céu",
+ "q_north_star": "A estrela Polar se mexe no céu durante a noite: {first} ou {second}?",
+ "opt_moves": "se mexe",
+ "step_why_north_star": "Fica parada. Ela está bem em cima do polo norte da Terra, então o céu todo parece girar em volta dela.",
+ "close_stars_suns_1": "Numa noite limpa, procure as estrelas da Ursa Maior – e siga as duas estrelas da frente para cima até a Polar.",
+ "talk_solar_system_3": "Entre Marte e Júpiter tem um monte de rochas chamadas asteroides. E bem longe tem cometas: bolas de gelo e poeira.",
+ "talk_solar_system_4": "Quando um cometa chega perto do sol, o gelo esquenta e aparece nele uma cauda comprida e brilhante.",
+ "hint_solar_system": "Pense nos planetas gigantes e no frio lá longe.",
+ "close_solar_system_1": "Experimente «que planeta?» – eu te dou uma pista e você adivinha o planeta.",
+ "q_why_summer": "Por que é verão: {first} ou {second}?",
+ "opt_tilt": "a Terra se inclina para o sol",
+ "talk_seasons_2": "No verão, a nossa metade da Terra se inclina para o sol. O sol sobe alto, os dias são longos e faz calor.",
+ "talk_seasons_3": "No inverno, a nossa metade se inclina para o outro lado. O sol fica baixo, e os dias são curtos e frios.",
+ "q_south_summer": "É verão na Austrália quando aqui é inverno: {first} ou {second}?",
+ "step_why_south_summer": "Sim! Quando a nossa metade se afasta do sol, a metade sul se inclina para ele. Na Austrália, o Natal é no verão.",
+ "hint_seasons": "Pense em como a Terra está inclinada.",
+ "talk_eclipses_1": "Às vezes o sol, a Terra e a Lua ficam bem em linha. Aí acontece um eclipse.",
+ "talk_eclipses_3": "Num eclipse do sol, a Lua passa na frente do sol e cobre ele – um pouco ou todo.",
+ "close_eclipses_1": "Me pergunte «quando é o próximo eclipse?» e eu te conto do próximo que dá para ver daqui.",
+ "talk_shooting_stars_2": "Ele entra no ar tão rápido que fica em brasa e queima, bem lá no alto.",
+ "q_how_high": "Em que altura uma estrela cadente queima: {first} ou {second}?",
+ "hint_shooting_stars": "Pense em como ele é pequenininho.",
+ "close_shooting_stars_1": "Me pergunte «quando tem estrelas cadentes?» e eu te conto da próxima grande chuva.",
+ "talk_constellations_1": "Muito tempo atrás, as pessoas viam desenhos nas estrelas: um urso, um caçador, um cisne. A gente chama de constelações.",
+ "talk_constellations_3": "As sete estrelas brilhantes da Ursa Maior formam uma figura bem conhecida, que lembra uma panela.",
+ "opt_pointer_stars": "as duas estrelas da frente da Ursa Maior",
+ "step_why_find_north": "Siga para cima as duas estrelas da frente da Ursa Maior. A Polar não é a estrela mais brilhante – mas ela não se mexe.",
+ "hint_constellations": "A Ursa Maior pode te ajudar.",
+ "close_constellations_1": "Diga «me mostra o mapa do céu» e eu te mostro as constelações em cima de você hoje à noite.",
+ "q_iss_round": "Quanto tempo a estação espacial leva para dar a volta na Terra: {first} ou {second}?",
+ "step_why_iss_round": "Mais ou menos uma hora e meia. Os astronautas veem o sol nascer e se pôr 16 vezes por dia.",
+ "close_spaceflight_1": "Quem sabe um dia alguém da sua turma vai para Marte.",
+ "talk_how_big_1": "O espaço é tão grande que é difícil imaginar. Vamos tentar com umas adivinhações.",
+ "talk_how_big_2": "Eu pergunto e você escolhe uma de três respostas.",
+ "q_one_turn": "Quanto tempo a Terra leva para dar uma volta em torno de si mesma: {first} ou {second}?",
+ "step_why_one_turn": "Uma volta dura um dia – 24 horas. Um ano é o tempo que a Terra leva para dar a volta inteira no sol.",
+ "q_walk_moon": "Se você pudesse ir a pé até a Lua sem parar, quanto tempo levaria: {first}, {second} ou {third}?",
+ "q_light_sun": "Quanto tempo a luz do sol leva para chegar até nós: {first}, {second} ou {third}?",
+ "step_why_light_sun": "{sun_minutes} minutos e {sun_seconds} segundos. Quando você vê o sol, vê ele como era 8 minutos atrás.",
+ "q_light_moon": "Quanto tempo a luz da Lua leva para chegar até nós: {first}, {second} ou {third}?",
+ "step_why_light_moon": "Pouco mais de um segundo. Nesse segundo, a luz poderia dar sete voltas na Terra.",
+ "hint_moon_distance": "Os astronautas levaram três dias para chegar lá voando.",
+ "q_mars_age": "Um ano em Marte dura quase dois dos nossos. Se você tem {age} anos na Terra, quantos anos você tem em Marte: {first}, {second} ou {third}?",
+ "step_why_mars_age": "Uns {answer}. Marte leva 687 dias para dar a volta no sol, então lá a gente faz menos aniversários.",
+ "hint_mars_age": "Um ano marciano é mais longo, então você tem menos.",
+ "talk_which_planet_1": "Estou pensando num planeta. Eu te dou uma pista e você adivinha qual é.",
+ "hint_planet_red": "Tem robôs andando por lá.",
+ "q_planet_home": "Este planeta tem água, ar – e você! É {first}, {second} ou {third}?",
+ "hint_planet_home": "Olhe para baixo.",
+ "hint_planet_short_year": "Pense no que está mais perto do sol.",
+ "q_planet_farthest": "Este planeta é o mais distante do sol. É {first}, {second} ou {third}?",
+ "step_why_mars_drivers": "Robôs. Pessoas já andaram na Lua, mas nunca em Marte – a viagem levaria mais de meio ano."
+})
+F.update({
+ "topic_spaceflight.voc": [
+  "as viagens espaciais",
+  "foguetes",
+  "astronautas"
+ ],
+ "opt_moves.voc": [
+  "se mexe",
+  "mexe"
+ ],
+ "opt_tilt.voc": [
+  "se inclina",
+  "inclinada"
+ ],
+ "opt_small_lamp.voc": [
+  "uma lampadinha",
+  "lâmpada"
+ ],
+ "opt_pointer_stars.voc": [
+  "a ursa maior",
+  "estrelas da frente"
+ ],
+ "opt_km_384.voc": [
+  "384 quilômetros",
+  "só 384"
+ ],
+ "opt_about_100_km.voc": [
+  "100 quilômetros",
+  "cem quilômetros"
+ ],
+ "opt_km_150_billion.voc": [
+  "150 bilhões",
+  "bilhões"
+ ],
+ "opt_a_billion.voc": [
+  "um bilhão",
+  "bilhão"
+ ],
+ "lesson.intent": [
+  "me ensina sobre o espaço",
+  "me ensina astronomia",
+  "começa o professor do espaço",
+  "me ensina {topic}",
+  "vamos falar de {topic}",
+  "quero aprender {topic}",
+  "vamos jogar {topic}"
+ ]
+})
+
+PANEL["space.intro"] = "O céu onde você está. Pergunte “o que eu posso ver no céu hoje à noite?”, “que horas o sol se põe?”, “quando é lua cheia?”, “dá para ver Júpiter hoje à noite?”, “quando tem estrelas cadentes?” ou “quando é o próximo eclipse?”. Tudo é calculado neste aparelho para o lugar dele e a hora atual – nada é buscado na internet. Diga «me mostra o mapa do céu» para ver o céu em cima de você, e «me ensina sobre o espaço» para lições e pequenas adivinhações sobre o dia e a noite, a Lua, os planetas, as estrelas e o tamanho de tudo."

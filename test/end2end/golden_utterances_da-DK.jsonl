@@ -1,6 +1,9 @@
 {"utterance": "hvornår er der formørkelse", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "hvornår er den næste formørkelse", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "hvornår er den næste solformørkelse", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "lær mig om rummet", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "lær mig om astronomi", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "start rumlæreren", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "vis mig stjernekortet", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
 {"utterance": "vis mig stjernerne", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
 {"utterance": "vis mig himlen", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
@@ -13,6 +16,8 @@
 {"utterance": "hvilke planeter kan jeg se i aften", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
 {"utterance": "hvilke planeter kan jeg se", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
 {"utterance": "kan jeg se jupiter i aften", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "hvad har vi været igennem i rumlæreren", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "hvad har jeg lært om rummet", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
 {"utterance": "hvornår går solen ned", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
 {"utterance": "hvornår står solen op", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
 {"utterance": "hvornår er det solnedgang", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}

@@ -1,6 +1,9 @@
 {"utterance": "quand est la prochaine éclipse", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "quand est la prochaine éclipse de soleil", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "quand est la prochaine éclipse de lune", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "apprends-moi l'espace", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "apprends-moi l'astronomie", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "lance le professeur de l'espace", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "montre-moi la carte du ciel", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
 {"utterance": "montre-moi les étoiles", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
 {"utterance": "montre-moi le ciel", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
@@ -13,6 +16,8 @@
 {"utterance": "quelles planètes je peux voir ce soir", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
 {"utterance": "quelles planètes sont dans le ciel", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
 {"utterance": "est-ce que je peux voir jupiter ce soir", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "qu'avons-nous vu avec le professeur de l'espace", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "qu'est-ce que j'ai appris sur l'espace", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
 {"utterance": "à quelle heure le soleil se couche", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
 {"utterance": "à quelle heure le soleil se lève", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
 {"utterance": "quand est le coucher du soleil", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}

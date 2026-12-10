@@ -16,9 +16,10 @@ devices (Emkay Light). Made for [Emkay](https://github.com/emkay-voice/emkay),
 works on any [OpenVoiceOS](https://openvoiceos.org).
 
 It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core),
-the shared library behind Emkay's teachers. Milestones 1 and 2 of the plan are
-here: the everyday answers and the star map. The lessons, star signs and the
-space station come later (see [What comes next](#what-comes-next)).
+the shared library behind Emkay's teachers. Milestones 1 to 3 of the plan are
+here: the everyday answers, the star map and the lessons for levels 1 and 2.
+Levels 3 and 4, star signs and the space station come later (see
+[What comes next](#what-comes-next)).
 
 [![Build](https://github.com/emkay-voice/ovos-skill-space-teacher/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-space-teacher/actions/workflows/publish.yml)
 
@@ -40,6 +41,27 @@ the Moon drawn in its phase. After "what's in the sky tonight?" and the
 planets it offers the **star map**: the whole sky with the stars to magnitude
 5, our own constellation figures, the planets and the Moon – held over your
 head with the top to the north, it matches the sky.
+
+## Lessons
+
+"Teach me about space" starts a lesson for the learner, at their level, like
+the other teachers: a short talk and two small questions with choices, and it
+remembers what you have been through ("what have I learned about space?").
+
+- **Level 1** (the youngest): day and night, the Moon's phases, the planets in
+  order, the stars are suns – and the game **"How big? How far?"**: how many
+  Earths fit in the Sun, how long it takes to walk to the Moon, how long the
+  Sun's light takes to reach us.
+- **Level 2** (the older children): the solar system, the seasons, eclipses,
+  shooting stars, the constellations, spaceflight – how old you'd be on Mars
+  – and the game **"Which planet?"**: a clue, three planets, guess which.
+
+Every number in "How big? How far?" is worked out from the sizes and
+distances, not typed in, and a test checks every lesson text in every
+language.
+
+- "Teach me about space", "Teach me about the planets", "Let's play which planet"
+- "Lær mig om rummet", "Lær mig om månens faser", "Lad os spille hvor stort og hvor langt"
 
 ## The place
 
@@ -105,9 +127,9 @@ sheet with one line per text. Most of it is made by `tools/make_guide.py`
 
 ## What comes next
 
-1. ~~"What's in the sky tonight?" and the everyday answers~~ – this release
+1. ~~"What's in the sky tonight?" and the everyday answers~~ – done
 2. ~~The star map with the bright stars and the constellations~~ – done
-3. Levels 1 and 2 with "How big? How far?" and "Which planet?"
+3. ~~Levels 1 and 2 with "How big? How far?" and "Which planet?"~~ – this release
 4. Levels 3 and 4, star signs, NASA pictures, the starry sky as a calm screen
 5. The International Space Station (optional, network)
 

@@ -8,7 +8,7 @@ Rumlæreren er en af Emkays lærere. Den er bygget på ovos-teacher-core og
 virker på enhver OpenVoiceOS. Den skal ikke stille mange skoleopgaver. Den
 skal fortælle om himlen – og især om *din* himmel, i aften, dér hvor du bor.
 
-## Hvad den kan nu (milepæl 1)
+## Hvad den kan nu (milepæl 1–3)
 
 - **"Hvad kan jeg se på himlen i aften?"** – hvornår det bliver mørkt, månens
   fase, og om Månen er oppe, hvilke planeter man kan se med det blotte øje
@@ -28,10 +28,33 @@ Det hele bliver regnet ud på enheden. Der bliver ikke hentet noget fra
 internettet. Hvert svar står også på skærmen, mens det bliver sagt, og ved
 spørgsmål om Månen er den tegnet i sin fase.
 
+## Lektionerne (niveau 1 og 2)
+
+"Lær mig om rummet" starter en lektion på elevens niveau, ligesom de andre
+lærere: en kort fortælling, så to små spørgsmål, hvor man vælger mellem to
+svar, og en forklaring uanset hvad man svarer. Den husker, hvilke emner en
+elev har været igennem ("hvad har jeg lært om rummet?"), og starter med et,
+eleven ikke har hørt.
+
+- **Niveau 1 – Solen, Månen og stjernerne:** dag og nat (Jorden drejer rundt,
+  Solen står stille), månens faser (måneskin er sollys), de otte planeter i
+  rækkefølge, og at stjernerne er sole langt væk. Plus legen **"Hvor stort og
+  hvor langt?"**: hvor mange jordkloder der kan være i Solen, hvor mange på
+  tværs af Jupiter, hvor lang tid det tager at gå til Månen, hvor længe
+  sollyset er om at nå os – tre svar at vælge imellem, og hvert tal er regnet
+  ud fra de rigtige størrelser og afstande.
+- **Niveau 2 – solsystemet og himlen:** solsystemet og kometer, årstiderne
+  (hældningen, ikke afstanden), formørkelser (med advarslen om Solen),
+  stjerneskud, stjernebillederne og hvordan man finder Nordstjernen, rumfart,
+  og hvor gammel man ville være på Mars. Plus legen **"Hvilken planet?"**: et
+  spor – rust, ringe, den varmeste, den der ligger på siden – og tre planeter
+  at vælge imellem.
+
+Svarene i lektionerne skal gennemses som alt andet: de står alle på
+gennemsynsarket.
+
 ## Hvad der kommer
 
-3. Lektioner på niveau 1 og 2 ("Solen, Månen og stjernerne", "Solsystemet og
-   himlen") med opgaver som "Hvor stor? Hvor langt?" og "Hvilken planet?".
 4. Niveau 3 og 4 (universet, sorte huller, for voksne og nysgerrige),
    stjernetegn, billeder fra NASA og stjernehimlen som rolig skærm.
 5. Den Internationale Rumstation (valgfri, kræver netværk).

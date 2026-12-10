@@ -24,7 +24,7 @@
  "teacher.calm": "Rolig tilstand",
  "teacher.calm.hint": "Rolig tilstand til eller fra for denne profil",
  "space.title": "Rumlæreren",
- "space.intro": "Himlen, dér hvor du er. Spørg \"hvad kan jeg se på himlen i aften?\", \"hvornår går solen ned?\", \"hvornår er det fuldmåne?\", \"kan jeg se Jupiter i aften?\", \"hvornår er der stjerneskud?\" eller \"hvornår er den næste formørkelse?\". Alt regnes ud på denne enhed for dens sted og tidspunktet lige nu – intet hentes fra internettet. Lektioner om planeterne, stjernerne og universet og et stjernekort kommer senere.",
+ "space.intro": "Himlen, dér hvor du er. Spørg \"hvad kan jeg se på himlen i aften?\", \"hvornår går solen ned?\", \"hvornår er det fuldmåne?\", \"kan jeg se Jupiter i aften?\", \"hvornår er der stjerneskud?\" eller \"hvornår er den næste formørkelse?\". Alt regnes ud på denne enhed for dens sted og tidspunktet lige nu – intet hentes fra internettet. Sig \"vis mig stjernekortet\" for at se himlen over dig, og \"lær mig om rummet\" for lektioner og små gætteopgaver om dag og nat, månen, planeterne, stjernerne og hvor stort det hele er.",
  "space.not_reviewed": "Teksterne er ikke gennemset af en astronom eller en naturfagslærer endnu, og 12 af de 14 sprog er maskinoversat. Det er en alpha: læs guiden, og sig til, hvis noget er forkert. Emkay-butikken markerer den som ikke gennemset.",
  "space.place": "Stedet er enhedens placering (Placering i indstillingerne). Uden en placering – eller med OpenVoiceOS' standard, Lawrence i Kansas, som ingen har valgt – siger læreren, at den ikke ved, hvor du er, i stedet for at svare for den forkerte himmel. Intet om, hvor du bor eller kigger, bliver gemt."
 }

@@ -1,6 +1,9 @@
 {"utterance": "när är nästa förmörkelse", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "när är nästa solförmörkelse", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "när är nästa månförmörkelse", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "lär mig om rymden", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "lär mig astronomi", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "starta rymdläraren", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "visa mig stjärnkartan", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
 {"utterance": "visa mig stjärnorna", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
 {"utterance": "visa mig himlen", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "map.intent", "machine_generated": true}
@@ -13,6 +16,8 @@
 {"utterance": "vilka planeter kan jag se i kväll", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
 {"utterance": "vilka planeter är på himlen", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
 {"utterance": "kan jag se jupiter i kväll", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "vad har vi gått igenom i rymdläraren", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "vad har jag lärt mig om rymden", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
 {"utterance": "när går solen ner", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
 {"utterance": "när går solen upp", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
 {"utterance": "när är solnedgången", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}

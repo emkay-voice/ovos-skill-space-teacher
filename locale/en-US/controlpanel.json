@@ -24,7 +24,7 @@
  "teacher.calm": "Calm mode",
  "teacher.calm.hint": "Calm mode on or off for this learner",
  "space.title": "Space Teacher",
- "space.intro": "The sky where you are. Ask \"what can I see in the sky tonight?\", \"when does the sun set?\", \"when is it full moon?\", \"can I see Jupiter tonight?\", \"when are there shooting stars?\" or \"when is the next eclipse?\". Everything is worked out on this device for its place and the time now – nothing is fetched from the internet. Lessons about the planets, the stars and the universe, and a star map, come later.",
+ "space.intro": "The sky where you are. Ask \"what can I see in the sky tonight?\", \"when does the sun set?\", \"when is it full moon?\", \"can I see Jupiter tonight?\", \"when are there shooting stars?\" or \"when is the next eclipse?\". Everything is worked out on this device for its place and the time now – nothing is fetched from the internet. Say \"show me the star map\" to see the sky above you, and \"teach me about space\" for lessons and little guessing games about day and night, the moon, the planets, the stars and how big it all is.",
  "space.not_reviewed": "The texts have not been read through by an astronomer or a science teacher yet, and 12 of the 14 languages are machine translated. It is an alpha: read the guide, and tell us if something is wrong. The Emkay store marks it as not reviewed.",
  "space.place": "The place is this device's location (Location in the settings). Without one – or with OpenVoiceOS' default, Lawrence in Kansas, which nobody chose – the teacher says it doesn't know where you are instead of answering for the wrong sky. Nothing about where you live or look is kept."
 }

@@ -9,7 +9,7 @@ ovos-teacher-core and works on any OpenVoiceOS. It isn't meant to set lots
 of school exercises. It tells you about the sky – above all *your* sky,
 tonight, where you live.
 
-## What it can do now (milestone 1)
+## What it can do now (milestones 1–3)
 
 - **"What can I see in the sky tonight?"** – when it gets dark, the Moon's
   phase and whether it is up, which planets you can see with your own eyes
@@ -29,10 +29,33 @@ All of it is worked out on the device. Nothing is fetched from the internet.
 Every answer is also written on the screen as it is said, and when the
 question is about the Moon, the Moon is drawn in its phase.
 
+## The lessons (levels 1 and 2)
+
+"Teach me about space" starts a lesson at the learner's level, like the other
+teachers: a short talk, then two small questions where you pick between two
+answers, and an explanation either way. It remembers which topics a learner
+has been through ("what have I learned about space?") and starts with one
+they haven't heard.
+
+- **Level 1 – the Sun, the Moon and the stars:** day and night (the Earth
+  spins, the Sun doesn't move), the Moon's phases (moonlight is sunlight), the
+  eight planets in order, and that the stars are suns far away. Plus the game
+  **"How big? How far?"**: how many Earths fit in the Sun, how many across
+  Jupiter, how long it would take to walk to the Moon, how long sunlight takes
+  to reach us – three answers to choose from, and every number is worked out
+  from the real sizes and distances.
+- **Level 2 – the solar system and the sky:** the solar system and comets,
+  the seasons (the tilt, not the distance), eclipses (with the warning about
+  the Sun), shooting stars, the constellations and how to find the North Star,
+  spaceflight, and how old you would be on Mars. Plus the game **"Which
+  planet?"**: a clue – rust, rings, the hottest, the one lying on its side –
+  and three planets to choose from.
+
+The answers in the lessons are for reviewers to check like everything else:
+they are all on the review sheet.
+
 ## What comes next
 
-3. Lessons at levels 1 and 2 ("The Sun, the Moon and the stars", "The solar
-   system and the sky") with "How big? How far?" and "Which planet?".
 4. Levels 3 and 4 (the universe, black holes, for grown-ups and the curious),
    star signs, NASA pictures and the starry sky as a calm screen.
 5. The International Space Station (optional, needs the network).

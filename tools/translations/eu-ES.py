@@ -223,3 +223,533 @@ F.update({
   "ireki zeruko mapa"
  ]
 })
+
+
+# Milestone 3: the lessons – machine translated from English, not reviewed
+TJ.pop("lessons_later", None)
+TJ.update({
+ "progress_none": "Oraindik ez dugu espazioari buruz ezer ikusi, {name}.",
+ "progress_talked": "{name} eta biok hau ikusi dugu: {topics}.",
+ "topic_unknown": "Gai hori oraindik ez dakit. Hau irakats diezazuket: {topics}.",
+ "questions_intro": "Orain, galdera labur batzuk.",
+ "chose_right": "Bai, zuzena!",
+ "chose_other": "Ez guztiz – honela da.",
+ "topic_day_night": "eguna eta gaua",
+ "talk_day_night_1": "Goizero eguzkia ateratzen dela dirudi, eta arratsaldero sartzen dela.",
+ "talk_day_night_2": "Baina eguzkiak ez du gure inguruan bira egiten. Lurrak egiten du bira – ziba handi eta motel baten antzera.",
+ "talk_day_night_3": "Lurraren zure aldea eguzkirantz biratzen denean, eguna da. Beste aldera biratzen denean, gaua.",
+ "q_who_moves": "Eguzkiak Lurrari bira ematen dio egunero, ala Lurrak egiten du bira? {first} ala {second}?",
+ "opt_earth_spins": "Lurrak bira egiten du",
+ "opt_sun_moves": "eguzkiak bira ematen du",
+ "step_why_who_moves": "Lurrak egiten du bira. Ez dugu sentitzen, harekin batera biratzen garelako – leun doan tren batean mugitzen ari dela nabaritzen ez duzun bezala.",
+ "q_one_turn": "Zenbat behar du Lurrak bere buruaren inguruan bira bat emateko: {first} ala {second}?",
+ "opt_one_day": "egun bat",
+ "opt_one_year": "urte bat",
+ "step_why_one_turn": "Bira batek egun bat irauten du – 24 ordu. Urte bat da Lurrak eguzkiaren inguruko bira osoa emateko behar duen denbora.",
+ "hint_day_night": "Pentsa goiz batetik hurrengora zer gertatzen den.",
+ "close_day_night_1": "Beraz, eguzkia geldi dago, eta gu gara biratzen garenak – denbora guztian, lo zauden bitartean ere.",
+ "topic_moon_phases": "ilargiaren faseak",
+ "talk_moon_phases_1": "Ilargiak ez du berez distiratzen. Eguzkiak argitzen duen harri grisezko bola handi bat da.",
+ "talk_moon_phases_2": "Ilargiak Lurraren inguruan bira egiten du. Bidean, eguzkiak argitzen duen aldetik gehiago edo gutxiago ikusten dugu.",
+ "talk_moon_phases_3": "Horregatik hazten da ilargia igitai mehe batetik ilbetera arte, eta gero berriz txikitzen da.",
+ "q_moon_light": "Nondik dator ilargiaren argia: {first} ala {second}?",
+ "opt_from_sun": "eguzkitik",
+ "opt_own_light": "bere argitik",
+ "step_why_moon_light": "Eguzkiaren argia da. Ilargia ispilu handi, gris eta hautsez betea bezalakoa da, eguzkiaren argi apur bat guregana bidaltzen duena.",
+ "q_full_to_full": "Zenbat denbora pasatzen da ilbete batetik hurrengora: {first} ala {second}?",
+ "opt_about_month": "hilabete bat inguru",
+ "opt_one_week": "aste bat",
+ "step_why_full_to_full": "Hilabete bat inguru – 29 egun eta erdi. Hilabete hitzak ilargiarekin du zerikusia.",
+ "hint_moon_phases": "Hilabete hitzak ilargiarekin du zerikusia.",
+ "close_moon_phases_1": "Galdetu iezadazu gaur gauean nolakoa den ilargia, eta zein fasetan dagoen esango dizut.",
+ "topic_planets_order": "planetak",
+ "talk_planets_order_1": "Zortzi planetak egiten dute bira eguzkiaren inguruan. Hona hemen, hurbilenetik hasita:",
+ "talk_planets_order_2": "Merkurio, Artizarra, Lurra, Marte – eta gero handiak: Jupiter, Saturno, Urano eta Neptuno.",
+ "talk_planets_order_3": "Lehen laurak txikiak eta harrizkoak dira. Azken laurak gas eta izotzezko erraldoiak dira.",
+ "q_closest_planet": "Zein planeta dago eguzkitik hurbilen: {first} ala {second}?",
+ "step_why_closest_planet": "Merkurio da hurbilena. 88 egunean bakarrik ematen dio bira eguzkiari. Neptuno da urrunena, eta 165 urte behar ditu.",
+ "q_our_planet": "Zein planetatan bizi gara: {first} ala {second}?",
+ "step_why_our_planet": "Lurrean bizi gara, eguzkitik hirugarren planetan – ez beroegia ez hotzegia, urarekin eta airearekin.",
+ "hint_planets_order": "Merkurio, Artizarra, Lurra, Marte …",
+ "close_planets_order_1": "Zuk esan ditzakezu? Merkurio, Artizarra, Lurra, Marte, Jupiter, Saturno, Urano, Neptuno.",
+ "topic_stars_suns": "izarrak",
+ "talk_stars_suns_1": "Izarrak eguzkiak dira – gure eguzkia bezala, baina hain urrun, puntu txikiak dirudite.",
+ "talk_stars_suns_2": "Batzuk eguzkia baino askoz handiagoak dira, beste batzuk txikiagoak. Haien argiak urte asko eman ditu zure begietara iristeko.",
+ "talk_stars_suns_3": "Iparraldean izar bat dago gau osoan leku berean geratzen dena: Iparrizarra. Hartz Nagusiak hura seinalatzen du.",
+ "q_what_star": "Zer da izar bat: {first} ala {second}?",
+ "opt_far_sun": "oso urruneko eguzki bat",
+ "opt_small_lamp": "zeruko lanpara txiki bat",
+ "step_why_what_star": "Izar bat oso urruneko eguzki bat da. Eguzkiaren ondoren hurbilen dagoen izarra hain urrun dago, bere argiak lau urte behar ditu hona iristeko.",
+ "q_north_star": "Iparrizarra zeruan mugitzen da gauean zehar: {first} ala {second}?",
+ "opt_stays": "geldi geratzen da",
+ "opt_moves": "mugitzen da",
+ "step_why_north_star": "Geldi geratzen da. Lurraren ipar poloaren gainean dago, beraz zeru osoak haren inguruan biratzen duela dirudi.",
+ "hint_stars_suns": "Gure eguzkia horietako bat da.",
+ "close_stars_suns_1": "Gau garbi batean, bilatu Gurdia – eta jarraitu bere aurreko bi izarrak gora Iparrizarreraino.",
+ "topic_solar_system": "eguzki-sistema",
+ "talk_solar_system_1": "Eguzki-sistema eguzkia eta haren inguruan biratzen duen guztia da: zortzi planeta, haien ilargiak eta gauza txiki asko-asko.",
+ "talk_solar_system_2": "Barneko lau planetak harrizkoak dira. Jupiter, Saturno, Urano eta Neptuno gas eta izotzezko erraldoiak dira, eta laurek dituzte eraztunak.",
+ "talk_solar_system_3": "Marte eta Jupiter artean harri asko daude, asteroide deituak. Eta oso urrun kometak daude: izotz eta hautsezko bolak.",
+ "talk_solar_system_4": "Kometa bat eguzkira hurbiltzen denean, izotza berotu egiten da eta isats luze eta distiratsu bat ateratzen zaio.",
+ "q_jupiter_made": "Zerez egina dago batez ere Jupiter: {first} ala {second}?",
+ "opt_gas": "gasez",
+ "opt_rock": "harriz",
+ "step_why_jupiter_made": "Batez ere gasez – hidrogenoz eta helioz, eguzkia bezala. Ezin zara Jupiterren zutik egon: ez dago ezer zapaltzeko.",
+ "q_comet_tail": "Zerez egina dago kometa baten isatsa: {first} ala {second}?",
+ "opt_ice_dust": "izotzez eta hautsez",
+ "opt_fire": "suz",
+ "step_why_comet_tail": "Eguzkiak berotzen dituen izotzez eta hautsez, kanpora ateratzen diren arte. Isatsak beti eguzkiaren kontrako norabidea seinalatzen du.",
+ "hint_solar_system": "Pentsa planeta erraldoietan eta urruneko hotzean.",
+ "close_solar_system_1": "Probatu «zein planeta?» – pista bat emango dizut eta zuk planeta asmatuko duzu.",
+ "topic_seasons": "urtaroak",
+ "talk_seasons_1": "Lurra pixka bat okertuta dago – alde batera makurtzen den ziba bat bezala.",
+ "talk_seasons_2": "Udan, Lurraren gure erdia eguzkirantz makurtzen da. Eguzkia gora igotzen da, egunak luzeak dira eta beroa egiten du.",
+ "talk_seasons_3": "Neguan, gure erdia beste aldera makurtzen da. Eguzkia behean dago, eta egunak laburrak eta hotzak dira.",
+ "q_why_summer": "Zergatik da uda: {first} ala {second}?",
+ "opt_tilt": "Lurra eguzkirantz makurtzen da",
+ "opt_closer": "Lurra eguzkitik hurbilago dago",
+ "step_why_why_summer": "Lurra okertuta dagoelako. Izatez, Lurra pixka bat hurbilago dago eguzkitik urtarrilean uztailean baino.",
+ "q_south_summer": "Uda da Australian hemen negua denean: {first} ala {second}?",
+ "opt_true": "bai",
+ "opt_false": "ez",
+ "step_why_south_summer": "Bai! Gure erdia eguzkitik urruntzen denean, hegoaldeko erdia harantz makurtzen da. Australian, Gabonak udan dira.",
+ "hint_seasons": "Pentsa nola dagoen Lurra okertuta.",
+ "close_seasons_1": "Urteko egunik laburrena abenduaren 21 inguruan da, eta luzeena ekainaren 21 inguruan.",
+ "topic_eclipses": "eklipseak",
+ "talk_eclipses_1": "Batzuetan eguzkia, Lurra eta ilargia lerro zuzenean jartzen dira. Orduan eklipse bat dago.",
+ "talk_eclipses_2": "Ilargi-eklipse batean, Lurraren itzala ilargiaren gainera erortzen da, eta gorri ilun bihur daiteke.",
+ "talk_eclipses_3": "Eguzki-eklipse batean, ilargia eguzkiaren aurretik pasatzen da eta estali egiten du – pixka bat edo osorik.",
+ "q_lunar_when": "Noiz egon daiteke ilargi-eklipse bat: {first} denean ala {second} denean?",
+ "opt_full_moon": "ilbetea",
+ "opt_new_moon": "ilberria",
+ "step_why_lunar_when": "Ilbetean – orduan Lurra eguzkiaren eta ilargiaren artean dago, eta bere itzala ilargira irits daiteke. Eguzki-eklipsea ilberrian gertatzen da.",
+ "q_solar_look": "Nola begira daiteke eguzki-eklipse bat: {first} ala {second}?",
+ "opt_eclipse_glasses": "benetako eklipse-betaurrekoekin",
+ "opt_sunglasses": "eguzkitako betaurrekoekin",
+ "step_why_solar_look": "Benetako eklipse-betaurrekoekin edo zulo-kamera batekin bakarrik. Eguzkitako betaurrekoek ez dituzte begiak babesten – ez begiratu inoiz zuzenean eguzkira.",
+ "hint_eclipses": "Non egon behar du Lurrak bere itzala ilargira iristeko?",
+ "close_eclipses_1": "Galdetu iezadazu «noiz da hurrengo eklipsea?», eta hemendik ikus daitekeen hurrengoaz hitz egingo dizut.",
+ "topic_shooting_stars": "izar iheskorrak",
+ "talk_shooting_stars_1": "Izar iheskor bat ez da izar bat. Espazioko hauts-ale txiki-txiki bat da, askotan harea-ale bat baino handiagoa ez dena.",
+ "talk_shooting_stars_2": "Hain azkar sartzen da airean, gori-gori jartzen dela eta erre egiten dela, gure gainetik oso goian.",
+ "talk_shooting_stars_3": "Lurrak kometa baten hauts-arrastoa zeharkatzen duenean, asko batera etortzen dira: izar-euri bat.",
+ "q_are_stars": "Izar iheskor bat izar bat da: {first} ala {second}?",
+ "opt_dust": "ez, hauts-ale bat",
+ "opt_real_stars": "bai, benetako izar bat",
+ "step_why_are_stars": "Hauts-ale bat da. Benetako izar bat eguzki bat da, Lurra baino askoz handiagoa – ezin da erori.",
+ "q_how_high": "Zein altueratan erretzen da izar iheskor bat: {first} ala {second}?",
+ "opt_about_100_km": "100 kilometro inguruan",
+ "opt_in_the_garden": "lorategian",
+ "step_why_how_high": "100 kilometro inguruan – hegazkinak hegan egiten duten baino askoz gorago. Ia inoiz ez dira lurrera iristen.",
+ "hint_shooting_stars": "Pentsa zein txikia den.",
+ "close_shooting_stars_1": "Galdetu iezadazu «noiz daude izar iheskorrak?», eta hurrengo izar-euri handiaz hitz egingo dizut.",
+ "topic_constellations": "konstelazioak",
+ "talk_constellations_1": "Aspaldi, jendeak irudiak ikusten zituen izarretan: hartz bat, ehiztari bat, beltxarga bat. Konstelazio deitzen diegu.",
+ "talk_constellations_2": "Gaur egun 88 daude, eta zeru osoa estaltzen dute puzzle baten piezak bezala.",
+ "talk_constellations_3": "Hartz Nagusiko zazpi izar distiratsuei Gurdia deitzen diegu.",
+ "talk_constellations_4": "Konstelazio bateko izarrak elkarren ondoan daudela dirudi bakarrik. Gehienak oso urrun daude elkarrengandik.",
+ "q_close_together": "Konstelazio bateko izarrak elkarren ondoan daude: {first} ala {second}?",
+ "opt_far_apart": "ez, oso urrun elkarrengandik",
+ "opt_close": "bai, elkarren ondoan",
+ "step_why_close_together": "Oso urrun daude elkarrengandik. Hurbil daudela dirudi norabide berean ikusten ditugulako bakarrik.",
+ "q_find_north": "Nola aurkitzen da Iparrizarra: {first} ala {second}?",
+ "opt_pointer_stars": "Gurdiaren aurreko bi izarrekin",
+ "opt_brightest_star": "zeruko izarrik distiratsuenarekin",
+ "step_why_find_north": "Jarraitu gora Gurdiaren aurreko bi izarrak. Iparrizarra ez da izarrik distiratsuena – baina ez da mugitzen.",
+ "hint_constellations": "Gurdiak lagun zaitzake.",
+ "close_constellations_1": "Esan «erakutsi zeruko mapa», eta gaur gauean zure gainean dauden konstelazioak erakutsiko dizkizut.",
+ "topic_spaceflight": "espazio-bidaiak",
+ "talk_spaceflight_1": "Espaziora iristeko, suziri batek oso azkar joan behar du – orduko 28 000 kilometro inguru.",
+ "talk_spaceflight_2": "Nazioarteko Espazio Estazioak Lurrari bira ematen dio 400 kilometro inguruko altueran, astronautak barruan dituela.",
+ "talk_spaceflight_3": "Inor ez da oraindik Martera joan. Baina gurpildun robotak, rover deituak, han dabiltza eta argazkiak bidaltzen dizkigute.",
+ "q_mars_drivers": "Nor dabil Marten: {first} ala {second}?",
+ "opt_robots": "robotak",
+ "opt_astronauts": "astronautak",
+ "step_why_mars_drivers": "Robotak. Pertsonak ilargian ibili dira, baina inoiz ez Marten – bidaiak urte erdi baino gehiago iraungo luke.",
+ "q_iss_round": "Zenbat behar du espazio-estazioak Lurrari bira emateko: {first} ala {second}?",
+ "opt_ninety_minutes": "ordu eta erdi inguru",
+ "step_why_iss_round": "Ordu eta erdi inguru. Astronautek eguzkia 16 aldiz ikusten dute ateratzen eta sartzen egunean.",
+ "hint_spaceflight": "Espazio-estazioa oso-oso azkar doa.",
+ "close_spaceflight_1": "Agian egunen batean zure klaseko norbait Martera joango da.",
+ "topic_how_big": "zein handia eta zein urrun",
+ "talk_how_big_1": "Espazioa hain da handia, zaila dela imajinatzea. Saia gaitezen asmakizun batzuekin.",
+ "talk_how_big_2": "Nik galdetzen dut, eta zuk hiru erantzunetako bat aukeratzen duzu.",
+ "q_earths_in_sun": "Zenbat Lur sartuko lirateke eguzkiaren barruan: {first}, {second} ala {third}?",
+ "opt_a_thousand": "mila",
+ "opt_a_million": "milioi bat",
+ "opt_a_billion": "mila milioi",
+ "step_why_earths_in_sun": "Milioi bat inguru – zehazki 1,3 milioi. Eguzkia Lurra baino {sun_wide} aldiz zabalagoa da.",
+ "hint_earths_in_sun": "Eguzkia Lurra baino ehun aldiz baino gehiago zabalagoa da.",
+ "q_jupiter_earths": "Zenbat Lur jar litezke lerroan Jupiterren alde batetik bestera: {first}, {second} ala {third}?",
+ "opt_two": "bi",
+ "opt_eleven": "hamaika",
+ "opt_a_hundred": "ehun",
+ "step_why_jupiter_earths": "{jupiter_wide} inguru. Jupiter da planetarik handiena – beste planeta guztiak sartuko lirateke barruan.",
+ "hint_jupiter_earths": "Jupiter handia da, baina eguzkia baino askoz txikiagoa.",
+ "q_walk_moon": "Ilargiraino oinez joan ahal izango bazina gelditu gabe, zenbat beharko zenuke: {first}, {second} ala {third}?",
+ "opt_nine_days": "bederatzi egun",
+ "opt_nine_years": "bederatzi urte",
+ "opt_nine_hundred_years": "bederatziehun urte",
+ "step_why_walk_moon": "{walk_years} urte inguru, egunez eta gauez. Ilargia 384 000 kilometrora dago.",
+ "hint_walk_moon": "Oso urrun dago – baina ez eguzkia bezain urrun.",
+ "q_light_sun": "Zenbat behar du eguzkiaren argiak guregana iristeko: {first}, {second} ala {third}?",
+ "opt_eight_seconds": "zortzi segundo",
+ "opt_eight_minutes": "zortzi minutu",
+ "opt_eight_hours": "zortzi ordu",
+ "step_why_light_sun": "{sun_minutes} minutu eta {sun_seconds} segundo. Eguzkia ikusten duzunean, duela 8 minutu zen bezala ikusten duzu.",
+ "hint_light_sun": "Argia da dagoen gauzarik azkarrena, eta eguzkia 150 milioi kilometrora dago.",
+ "q_light_moon": "Zenbat behar du ilargiaren argiak guregana iristeko: {first}, {second} ala {third}?",
+ "opt_one_second": "segundo bat inguru",
+ "opt_one_minute": "minutu bat",
+ "opt_one_hour": "ordu bat",
+ "step_why_light_moon": "Segundo bat pasatxo. Segundo horretan, argiak zazpi bira eman liezazkioke Lurrari.",
+ "hint_light_moon": "Ilargia eguzkia baino askoz hurbilago dago.",
+ "q_moon_distance": "Zein distantziatara dago ilargia: {first}, {second} ala {third}?",
+ "opt_km_384": "384 kilometro",
+ "opt_km_384_thousand": "384 mila kilometro",
+ "opt_km_384_million": "384 milioi kilometro",
+ "step_why_moon_distance": "384 mila kilometro inguru. Hogeita hamar Lur sartuko lirateke lerroan gure eta ilargiaren artean.",
+ "hint_moon_distance": "Astronautek hiru egun behar izan zituzten hara hegan iristeko.",
+ "q_sun_distance": "Zein distantziatara dago eguzkia: {first}, {second} ala {third}?",
+ "opt_km_150_thousand": "150 mila kilometro",
+ "opt_km_150_million": "150 milioi kilometro",
+ "opt_km_150_billion": "150 mila milioi kilometro",
+ "step_why_sun_distance": "150 milioi kilometro inguru. Hegazkin batek 20 urte inguru beharko lituzke hara iristeko.",
+ "hint_sun_distance": "Ilargia baino 400 aldiz urrunago dago, gutxi gorabehera.",
+ "q_mars_age": "Marteko urte batek gure ia bi urte irauten du. Lurrean {age} urte badituzu, zenbat dituzu Marten: {first}, {second} ala {third}?",
+ "step_why_mars_age": "{answer} inguru. Martek 687 egun behar ditu eguzkiari bira emateko, beraz han urtebetetze gutxiago dituzu.",
+ "hint_mars_age": "Marteko urtea luzeagoa da, beraz gutxiago dituzu.",
+ "close_how_big_1": "Espazioa izugarri handia da – eta gu horren zati txiki bat baino ez gara.",
+ "topic_which_planet": "zein planeta",
+ "talk_which_planet_1": "Planeta batean pentsatzen ari naiz. Pista bat emango dizut, eta zuk zein den asmatuko duzu.",
+ "q_planet_red": "Planeta hau gorria ikusten da, bere lurra herdoilez beteta dagoelako. {first}, {second} ala {third}?",
+ "step_why_planet_red": "Marte da – planeta gorria.",
+ "hint_planet_red": "Robotak dabiltza bertan.",
+ "q_planet_rings": "Planeta honek izotzezko eraztun handi eta distiratsuak ditu. {first}, {second} ala {third}?",
+ "step_why_planet_rings": "Saturno da. Beste erraldoiek ere badituzte eraztunak, baina Saturnorenak dira, alde handiz, handienak eta distiratsuenak.",
+ "hint_planet_rings": "Bigarren planetarik handiena da.",
+ "q_planet_biggest": "Hau da planeta guztien artean handiena. {first}, {second} ala {third}?",
+ "step_why_planet_biggest": "Jupiter da – beste planeta guztiak sartuko lirateke barruan.",
+ "hint_planet_biggest": "Gas-erraldoi bat da, eguzkitik bosgarrena.",
+ "q_planet_home": "Planeta honek ura, airea – eta zu! ditu. {first}, {second} ala {third}?",
+ "step_why_planet_home": "Lurra da, noski.",
+ "hint_planet_home": "Begiratu behera.",
+ "q_planet_closest": "Planeta hau da eguzkitik hurbilena. {first}, {second} ala {third}?",
+ "step_why_planet_closest": "Merkurio da – planetarik txikiena eta eguzkiaren inguruan azkarrena.",
+ "hint_planet_closest": "Ilarako lehena da.",
+ "q_planet_hottest": "Hau da planetarik beroena – beruna urtzeko bezain beroa. {first}, {second} ala {third}?",
+ "step_why_planet_hottest": "Artizarra da. Bere hodei lodiek beroa gordetzen dute, beraz Merkurio baino beroagoa da.",
+ "hint_planet_hottest": "Gure zeruko planetarik distiratsuena da.",
+ "q_planet_on_its_side": "Planeta hau alboz etzanda doa eguzkiari bira ematen dion bitartean. {first}, {second} ala {third}?",
+ "step_why_planet_on_its_side": "Urano da – seguru asko zerbait handik jo zuen aspaldi-aspaldi.",
+ "hint_planet_on_its_side": "Izotz-erraldoi bat da, eguzkitik zazpigarrena.",
+ "q_planet_farthest": "Planeta hau da eguzkitik urrunena. {first}, {second} ala {third}?",
+ "step_why_planet_farthest": "Neptuno da. 165 urte behar ditu eguzkiari bira bat emateko.",
+ "hint_planet_farthest": "Ilarako azkena da.",
+ "q_planet_backwards": "Planeta honek alderantziz egiten du bira, beraz han eguzkia mendebaldetik ateratzen da. {first}, {second} ala {third}?",
+ "step_why_planet_backwards": "Artizarra da – eta hain poliki biratzen da, han egun batek bere urteak baino gehiago irauten duela.",
+ "hint_planet_backwards": "Gure bizilaguna da, eguzkitik hurbilago.",
+ "q_planet_volcano": "Planeta honek eguzki-sistemako sumendirik handiena du, Everest baino ia hiru aldiz altuagoa. {first}, {second} ala {third}?",
+ "step_why_planet_volcano": "Marte da. Sumendiak Olympus Mons du izena.",
+ "hint_planet_volcano": "Planeta gorria da.",
+ "q_planet_red_spot": "Planeta honek Lur osoa baino handiagoa den ekaitz bat du – orban gorri erraldoi bat. {first}, {second} ala {third}?",
+ "step_why_planet_red_spot": "Jupiter da. Orban Gorri Handiak ehunka urte daramatza putzka.",
+ "hint_planet_red_spot": "Planetarik handiena da.",
+ "q_planet_short_year": "Planeta honetan, urte batek 88 egun bakarrik irauten du. {first}, {second} ala {third}?",
+ "step_why_planet_short_year": "Merkurio da – eguzkitik hurbilena da, beraz bere bira da laburrena.",
+ "hint_planet_short_year": "Pentsa eguzkitik hurbilen dagoenean.",
+ "q_planet_windy": "Planeta honek eguzki-sistemako haizerik indartsuenak ditu. {first}, {second} ala {third}?",
+ "step_why_planet_windy": "Neptuno da – han haizeak orduko 2000 kilometrotik gora jotzen du.",
+ "hint_planet_windy": "Planetarik urrunena da.",
+ "q_planet_would_float": "Planeta hau hain da arina bere tamainarako, bainuontzi erraldoi batean flotatuko lukeela. {first}, {second} ala {third}?",
+ "step_why_planet_would_float": "Saturno da – ura baino arinagoa da bere tamainarako.",
+ "hint_planet_would_float": "Eraztun handiak ditu.",
+ "close_which_planet_1": "Ondo asmatuta! Galdetu iezadazu «ikus dezaket Jupiter gaur gauean?», eta agian benetan ikusiko duzu bat."
+})
+F.update({
+ "topic_day_night.voc": [
+  "eguna eta gaua",
+  "gaua eta eguna"
+ ],
+ "topic_moon_phases.voc": [
+  "ilargiaren faseak",
+  "ilargi faseak"
+ ],
+ "topic_planets_order.voc": [
+  "planetak"
+ ],
+ "topic_stars_suns.voc": [
+  "izarrak"
+ ],
+ "topic_solar_system.voc": [
+  "eguzki-sistema",
+  "eguzki sistema",
+  "kometak"
+ ],
+ "topic_seasons.voc": [
+  "urtaroak"
+ ],
+ "topic_eclipses.voc": [
+  "eklipseak",
+  "eklipsea"
+ ],
+ "topic_shooting_stars.voc": [
+  "izar iheskorrak"
+ ],
+ "topic_constellations.voc": [
+  "konstelazioak"
+ ],
+ "topic_spaceflight.voc": [
+  "espazio-bidaiak",
+  "espazio bidaiak",
+  "suziriak",
+  "astronautak"
+ ],
+ "topic_how_big.voc": [
+  "zein handia eta zein urrun",
+  "zein handia",
+  "zein urrun"
+ ],
+ "topic_which_planet.voc": [
+  "zein planeta",
+  "asmatu planeta"
+ ],
+ "opt_earth_spins.voc": [
+  "lurrak bira egiten du",
+  "lurra"
+ ],
+ "opt_sun_moves.voc": [
+  "eguzkiak bira ematen du",
+  "eguzkia"
+ ],
+ "opt_one_day.voc": [
+  "egun bat",
+  "eguna"
+ ],
+ "opt_one_year.voc": [
+  "urte bat",
+  "urtea"
+ ],
+ "opt_from_sun.voc": [
+  "eguzkitik",
+  "eguzkia"
+ ],
+ "opt_own_light.voc": [
+  "bere argitik",
+  "bere argia"
+ ],
+ "opt_about_month.voc": [
+  "hilabete bat",
+  "hilabetea"
+ ],
+ "opt_one_week.voc": [
+  "aste bat",
+  "astea"
+ ],
+ "opt_far_sun.voc": [
+  "urruneko eguzki bat",
+  "eguzki bat"
+ ],
+ "opt_small_lamp.voc": [
+  "lanpara txiki bat",
+  "lanpara"
+ ],
+ "opt_stays.voc": [
+  "geldi geratzen da",
+  "geldi"
+ ],
+ "opt_moves.voc": [
+  "mugitzen da",
+  "mugitu"
+ ],
+ "opt_gas.voc": [
+  "gasez",
+  "gasa"
+ ],
+ "opt_rock.voc": [
+  "harriz",
+  "harria"
+ ],
+ "opt_ice_dust.voc": [
+  "izotzez eta hautsez",
+  "izotza",
+  "hautsa"
+ ],
+ "opt_fire.voc": [
+  "suz",
+  "sua"
+ ],
+ "opt_tilt.voc": [
+  "makurtzen da",
+  "okertuta"
+ ],
+ "opt_closer.voc": [
+  "hurbilago dago",
+  "hurbilago"
+ ],
+ "opt_true.voc": [
+  "bai",
+  "egia"
+ ],
+ "opt_false.voc": [
+  "ez",
+  "gezurra"
+ ],
+ "opt_full_moon.voc": [
+  "ilbetea",
+  "ilbetean"
+ ],
+ "opt_new_moon.voc": [
+  "ilberria",
+  "ilberrian"
+ ],
+ "opt_eclipse_glasses.voc": [
+  "eklipse-betaurrekoekin",
+  "eklipse betaurrekoak"
+ ],
+ "opt_sunglasses.voc": [
+  "eguzkitako betaurrekoekin",
+  "eguzkitako betaurrekoak"
+ ],
+ "opt_dust.voc": [
+  "hauts-ale bat",
+  "hauts ale",
+  "hautsa"
+ ],
+ "opt_real_stars.voc": [
+  "benetako izar bat",
+  "benetako izarra"
+ ],
+ "opt_about_100_km.voc": [
+  "100 kilometro",
+  "ehun kilometro"
+ ],
+ "opt_in_the_garden.voc": [
+  "lorategian",
+  "lorategia"
+ ],
+ "opt_far_apart.voc": [
+  "oso urrun",
+  "urrun"
+ ],
+ "opt_close.voc": [
+  "elkarren ondoan",
+  "hurbil"
+ ],
+ "opt_pointer_stars.voc": [
+  "gurdia",
+  "aurreko bi izarrak"
+ ],
+ "opt_brightest_star.voc": [
+  "izarrik distiratsuena",
+  "distiratsuena"
+ ],
+ "opt_robots.voc": [
+  "robotak",
+  "robota",
+  "roverrak"
+ ],
+ "opt_astronauts.voc": [
+  "astronautak",
+  "pertsonak"
+ ],
+ "opt_ninety_minutes.voc": [
+  "ordu eta erdi",
+  "laurogeita hamar minutu",
+  "90 minutu"
+ ],
+ "opt_a_thousand.voc": [
+  "mila",
+  "1000"
+ ],
+ "opt_a_million.voc": [
+  "milioi bat",
+  "milioi"
+ ],
+ "opt_a_billion.voc": [
+  "mila milioi"
+ ],
+ "opt_two.voc": [
+  "bi",
+  "2"
+ ],
+ "opt_eleven.voc": [
+  "hamaika",
+  "11"
+ ],
+ "opt_a_hundred.voc": [
+  "ehun",
+  "100"
+ ],
+ "opt_nine_days.voc": [
+  "bederatzi egun",
+  "egun"
+ ],
+ "opt_nine_years.voc": [
+  "bederatzi urte"
+ ],
+ "opt_nine_hundred_years.voc": [
+  "bederatziehun urte",
+  "900 urte"
+ ],
+ "opt_eight_seconds.voc": [
+  "zortzi segundo",
+  "segundo"
+ ],
+ "opt_eight_minutes.voc": [
+  "zortzi minutu",
+  "minutu"
+ ],
+ "opt_eight_hours.voc": [
+  "zortzi ordu",
+  "ordu"
+ ],
+ "opt_one_second.voc": [
+  "segundo bat"
+ ],
+ "opt_one_minute.voc": [
+  "minutu bat"
+ ],
+ "opt_one_hour.voc": [
+  "ordu bat"
+ ],
+ "opt_km_384.voc": [
+  "384 kilometro",
+  "384 bakarrik"
+ ],
+ "opt_km_384_thousand.voc": [
+  "384 mila",
+  "mila"
+ ],
+ "opt_km_384_million.voc": [
+  "384 milioi",
+  "milioi"
+ ],
+ "opt_km_150_thousand.voc": [
+  "150 mila",
+  "mila"
+ ],
+ "opt_km_150_million.voc": [
+  "150 milioi",
+  "milioi"
+ ],
+ "opt_km_150_billion.voc": [
+  "150 mila milioi",
+  "mila milioi"
+ ],
+ "lesson.intent": [
+  "irakatsi espazioari buruz",
+  "irakatsi astronomia",
+  "hasi espazioko irakaslea",
+  "irakatsi {topic}",
+  "hitz egin dezagun {topic} buruz",
+  "{topic} ikasi nahi dut",
+  "jolas gaitezen {topic}"
+ ],
+ "progress.intent": [
+  "zer ikusi dugu espazioko irakaslearekin",
+  "zer ikasi dut espazioari buruz"
+ ]
+})
+
+PANEL["space.intro"] = "Zauden lekuko zerua. Galdetu «zer ikus dezaket zeruan gaur gauean?», «noiz sartzen da eguzkia?», «noiz da ilargi betea?», «Jupiter ikus dezaket gaur gauean?», «noiz daude izar iheskorrak?» edo «noiz da hurrengo eklipsea?». Dena gailu honetan kalkulatzen da, bere lekurako eta oraingo ordurako – ez da ezer hartzen internetetik. Esan «erakutsi zeruko mapa» zure gaineko zerua ikusteko, eta «irakatsi espazioari buruz» eguna eta gauari, ilargiari, planetei, izarrei eta dena zein handia den buruzko ikasgai eta asmakizun txikietarako."

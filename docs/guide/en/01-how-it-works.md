@@ -15,7 +15,8 @@ wrong place. It says:
 > under Location, and then I can tell you.
 
 The teacher keeps nothing about where you live or look. It only keeps which
-topics a profile has gone through, which matters once the lessons come.
+lesson topics a profile has gone through, so the next lesson starts with a
+new one.
 
 ## The arithmetic
 

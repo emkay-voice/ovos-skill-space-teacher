@@ -24,7 +24,7 @@
  "teacher.calm": "Modo tranquilo",
  "teacher.calm.hint": "Modo tranquilo sí o no para este perfil",
  "space.title": "Profesor del espacio",
- "space.intro": "El cielo donde estás. Pregunta «¿qué puedo ver en el cielo esta noche?», «¿a qué hora se pone el sol?», «¿cuándo hay luna llena?», «¿puedo ver Júpiter esta noche?», «¿cuándo hay estrellas fugaces?» o «¿cuándo es el próximo eclipse?». Todo se calcula en este dispositivo para su lugar y la hora actual – no se descarga nada de internet. Más adelante llegarán lecciones sobre los planetas, las estrellas y el universo, y un mapa del cielo.",
+ "space.intro": "El cielo donde estás. Pregunta «¿qué puedo ver en el cielo esta noche?», «¿a qué hora se pone el sol?», «¿cuándo hay luna llena?», «¿puedo ver Júpiter esta noche?», «¿cuándo hay estrellas fugaces?» o «¿cuándo es el próximo eclipse?». Todo se calcula en este dispositivo para su lugar y la hora actual – no se descarga nada de internet. Di «enséñame el mapa del cielo» para ver el cielo sobre ti, y «enséñame sobre el espacio» para lecciones y pequeñas adivinanzas sobre el día y la noche, la Luna, los planetas, las estrellas y lo grande que es todo.",
  "space.not_reviewed": "Los textos aún no los ha leído un astrónomo ni un profesor de ciencias, y 12 de los 14 idiomas son traducción automática. Es una versión alfa: lee la guía y avísanos si algo está mal. La tienda de Emkay la marca como no revisada.",
  "space.place": "El lugar es la ubicación de este dispositivo (Ubicación en los ajustes). Sin ubicación – o con la predeterminada de OpenVoiceOS, Lawrence en Kansas, que nadie eligió – el profesor dice que no sabe dónde estás, en lugar de responder para el cielo equivocado. No se guarda nada sobre dónde vives o miras."
 }

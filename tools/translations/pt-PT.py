@@ -224,3 +224,544 @@ F.update({
   "abre o mapa do céu"
  ]
 })
+
+
+# Milestone 3: the lessons – machine translated from English, not reviewed
+TJ.pop("lessons_later", None)
+TJ.update({
+ "progress_none": "Ainda não vimos nada sobre o espaço, {name}.",
+ "progress_talked": "{name} e eu já vimos {topics}.",
+ "topic_unknown": "Ainda não conheço esse tema. Posso ensinar-te {topics}.",
+ "questions_intro": "Agora, umas perguntas curtinhas.",
+ "chose_right": "Sim, está certo!",
+ "chose_other": "Não é bem assim – é desta maneira.",
+ "topic_day_night": "o dia e a noite",
+ "talk_day_night_1": "Todas as manhãs parece que o sol nasce, e todas as tardes parece que se põe.",
+ "talk_day_night_2": "Mas o sol não anda à nossa volta. É a Terra que gira – como um pião grande e lento.",
+ "talk_day_night_3": "Quando o teu lado da Terra se vira para o sol, é dia. Quando se vira para o outro lado, é noite.",
+ "q_who_moves": "O sol dá a volta à Terra todos os dias, ou é a Terra que gira? É {first} ou {second}?",
+ "opt_earth_spins": "a Terra gira",
+ "opt_sun_moves": "o sol dá a volta",
+ "step_why_who_moves": "A Terra gira. Não sentimos porque giramos com ela – tal como num comboio que anda suave não notas que se mexe.",
+ "q_one_turn": "Quanto tempo demora a Terra a dar uma volta sobre si mesma: {first} ou {second}?",
+ "opt_one_day": "um dia",
+ "opt_one_year": "um ano",
+ "step_why_one_turn": "Uma volta dura um dia – 24 horas. Um ano é o tempo que a Terra demora a dar a volta toda ao sol.",
+ "hint_day_night": "Pensa no que acontece de uma manhã para a seguinte.",
+ "close_day_night_1": "Então o sol está parado, e somos nós que giramos – o tempo todo, mesmo enquanto dormes.",
+ "topic_moon_phases": "as fases da Lua",
+ "talk_moon_phases_1": "A Lua não brilha sozinha. É uma grande bola de rocha cinzenta iluminada pelo sol.",
+ "talk_moon_phases_2": "A Lua anda à volta da Terra. Pelo caminho vemos mais ou menos do lado que o sol ilumina.",
+ "talk_moon_phases_3": "É por isso que a Lua cresce de um quarto fininho até à lua cheia, e depois volta a minguar.",
+ "q_moon_light": "De onde vem a luz da Lua: {first} ou {second}?",
+ "opt_from_sun": "do sol",
+ "opt_own_light": "da sua própria luz",
+ "step_why_moon_light": "É luz do sol. A Lua é como um grande espelho cinzento e poeirento que nos manda um pouco da luz do sol.",
+ "q_full_to_full": "Quanto tempo passa de uma lua cheia à seguinte: {first} ou {second}?",
+ "opt_about_month": "mais ou menos um mês",
+ "opt_one_week": "uma semana",
+ "step_why_full_to_full": "Mais ou menos um mês – 29 dias e meio. Os meses vêm precisamente da Lua.",
+ "hint_moon_phases": "Os meses têm a ver com a Lua.",
+ "close_moon_phases_1": "Pergunta-me esta noite como está a Lua e eu digo-te em que fase está.",
+ "topic_planets_order": "os planetas",
+ "talk_planets_order_1": "Oito planetas andam à volta do sol. Aqui estão eles, a começar pelo mais próximo:",
+ "talk_planets_order_2": "Mercúrio, Vénus, a Terra, Marte – e depois os grandes: Júpiter, Saturno, Úrano e Neptuno.",
+ "talk_planets_order_3": "Os quatro primeiros são pequenos e de rocha. Os quatro últimos são gigantes de gás e gelo.",
+ "q_closest_planet": "Que planeta está mais perto do sol: {first} ou {second}?",
+ "step_why_closest_planet": "Mercúrio é o mais próximo. Dá a volta ao sol em apenas 88 dias. Neptuno é o mais distante e demora 165 anos.",
+ "q_our_planet": "Em que planeta vivemos: {first} ou {second}?",
+ "step_why_our_planet": "Vivemos na Terra, o terceiro planeta a contar do sol – nem quente demais nem frio demais, com água e ar.",
+ "hint_planets_order": "Mercúrio, Vénus, a Terra, Marte …",
+ "close_planets_order_1": "Consegues dizê-los tu? Mercúrio, Vénus, a Terra, Marte, Júpiter, Saturno, Úrano, Neptuno.",
+ "topic_stars_suns": "as estrelas",
+ "talk_stars_suns_1": "As estrelas são sóis – como o nosso sol, mas tão longe que parecem pontinhos.",
+ "talk_stars_suns_2": "Algumas são muito maiores do que o sol, outras mais pequenas. A sua luz viajou muitos anos até chegar aos teus olhos.",
+ "talk_stars_suns_3": "A norte há uma estrela que fica no mesmo sítio a noite toda: a estrela Polar. A Ursa Maior aponta para ela.",
+ "q_what_star": "O que é uma estrela: {first} ou {second}?",
+ "opt_far_sun": "um sol muito distante",
+ "opt_small_lamp": "uma lampadazinha no céu",
+ "step_why_what_star": "Uma estrela é um sol muito distante. A estrela mais próxima a seguir ao sol está tão longe que a sua luz demora quatro anos a chegar.",
+ "q_north_star": "A estrela Polar mexe-se no céu durante a noite: {first} ou {second}?",
+ "opt_stays": "fica parada",
+ "opt_moves": "mexe-se",
+ "step_why_north_star": "Fica parada. Está mesmo por cima do polo norte da Terra, por isso o céu todo parece girar à volta dela.",
+ "hint_stars_suns": "O nosso sol é uma delas.",
+ "close_stars_suns_1": "Numa noite limpa, procura o Carro – e segue as duas estrelas da frente para cima até à Polar.",
+ "topic_solar_system": "o sistema solar",
+ "talk_solar_system_1": "O sistema solar é o sol e tudo o que anda à volta dele: oito planetas, as suas luas e muitíssimas coisas mais pequenas.",
+ "talk_solar_system_2": "Os quatro planetas de dentro são de rocha. Júpiter, Saturno, Úrano e Neptuno são gigantes de gás e gelo, e todos os quatro têm anéis.",
+ "talk_solar_system_3": "Entre Marte e Júpiter há montes de rochas chamadas asteroides. E muito longe há cometas: bolas de gelo e poeira.",
+ "talk_solar_system_4": "Quando um cometa se aproxima do sol, o gelo aquece e aparece-lhe uma cauda comprida e brilhante.",
+ "q_jupiter_made": "De que é feito sobretudo Júpiter: de {first} ou de {second}?",
+ "opt_gas": "gás",
+ "opt_rock": "rocha",
+ "step_why_jupiter_made": "Sobretudo de gás – hidrogénio e hélio, como o sol. Não podes ficar de pé em Júpiter: não há onde pisar.",
+ "q_comet_tail": "De que é feita a cauda de um cometa: de {first} ou de {second}?",
+ "opt_ice_dust": "gelo e poeira",
+ "opt_fire": "fogo",
+ "step_why_comet_tail": "De gelo e poeira que o sol aquece até saírem disparados. A cauda aponta sempre para o lado contrário ao sol.",
+ "hint_solar_system": "Pensa nos planetas gigantes e no frio lá longe.",
+ "close_solar_system_1": "Experimenta «que planeta?» – eu dou-te uma pista e tu adivinhas o planeta.",
+ "topic_seasons": "as estações do ano",
+ "talk_seasons_1": "A Terra está um bocadinho inclinada – como um pião que se inclina para um lado.",
+ "talk_seasons_2": "No verão, a nossa metade da Terra inclina-se para o sol. O sol sobe alto, os dias são longos e faz calor.",
+ "talk_seasons_3": "No inverno, a nossa metade inclina-se para o outro lado. O sol fica baixo, e os dias são curtos e frios.",
+ "q_why_summer": "Porque é que é verão: {first} ou {second}?",
+ "opt_tilt": "a Terra inclina-se para o sol",
+ "opt_closer": "a Terra está mais perto do sol",
+ "step_why_why_summer": "Porque a Terra está inclinada. Na verdade, a Terra está um pouco mais perto do sol em janeiro do que em julho.",
+ "q_south_summer": "É verão na Austrália quando cá é inverno: {first} ou {second}?",
+ "opt_true": "sim",
+ "opt_false": "não",
+ "step_why_south_summer": "Sim! Quando a nossa metade se afasta do sol, a metade sul inclina-se para ele. Na Austrália, o Natal é no verão.",
+ "hint_seasons": "Pensa em como a Terra está inclinada.",
+ "close_seasons_1": "O dia mais curto do ano é por volta de 21 de dezembro, e o mais longo por volta de 21 de junho.",
+ "topic_eclipses": "os eclipses",
+ "talk_eclipses_1": "Às vezes o sol, a Terra e a Lua ficam mesmo em linha. Aí há um eclipse.",
+ "talk_eclipses_2": "Num eclipse da Lua, a sombra da Terra cai sobre a Lua, que pode ficar vermelho-escura.",
+ "talk_eclipses_3": "Num eclipse do sol, a Lua passa à frente do sol e tapa-o – um pouco ou todo.",
+ "q_lunar_when": "Quando pode haver um eclipse da Lua: na {first} ou na {second}?",
+ "opt_full_moon": "lua cheia",
+ "opt_new_moon": "lua nova",
+ "step_why_lunar_when": "Na lua cheia – aí a Terra está entre o sol e a Lua, e a sua sombra pode chegar à Lua. Um eclipse do sol acontece na lua nova.",
+ "q_solar_look": "Como se pode olhar para um eclipse do sol: com {first} ou com {second}?",
+ "opt_eclipse_glasses": "óculos de eclipse a sério",
+ "opt_sunglasses": "óculos de sol",
+ "step_why_solar_look": "Só com óculos de eclipse a sério ou com uma câmara escura de orifício. Os óculos de sol não protegem os olhos – nunca olhes diretamente para o sol.",
+ "hint_eclipses": "Onde tem de estar a Terra para a sua sombra chegar à Lua?",
+ "close_eclipses_1": "Pergunta-me «quando é o próximo eclipse?» e eu falo-te do próximo que se vê daqui.",
+ "topic_shooting_stars": "as estrelas cadentes",
+ "talk_shooting_stars_1": "Uma estrela cadente não é uma estrela. É um grãozinho de poeira do espaço, muitas vezes não maior do que um grão de areia.",
+ "talk_shooting_stars_2": "Entra no ar tão depressa que fica em brasa e arde, muito lá em cima.",
+ "talk_shooting_stars_3": "Quando a Terra atravessa o rasto de poeira de um cometa, vêm muitas de uma vez: uma chuva de estrelas.",
+ "q_are_stars": "Uma estrela cadente é uma estrela: {first} ou {second}?",
+ "opt_dust": "não, um grão de poeira",
+ "opt_real_stars": "sim, uma estrela a sério",
+ "step_why_are_stars": "É um grão de poeira. Uma estrela a sério é um sol, muito maior do que a Terra – não pode cair.",
+ "q_how_high": "A que altura arde uma estrela cadente: {first} ou {second}?",
+ "opt_about_100_km": "a uns 100 quilómetros",
+ "opt_in_the_garden": "no jardim",
+ "step_why_how_high": "A uns 100 quilómetros – muito mais alto do que voam os aviões. Quase nunca chegam ao chão.",
+ "hint_shooting_stars": "Pensa em como é pequenino.",
+ "close_shooting_stars_1": "Pergunta-me «quando há estrelas cadentes?» e eu falo-te da próxima grande chuva.",
+ "topic_constellations": "as constelações",
+ "talk_constellations_1": "Há muito tempo, as pessoas viam desenhos nas estrelas: um urso, um caçador, um cisne. Chamamos-lhes constelações.",
+ "talk_constellations_2": "Hoje há 88, e cobrem o céu todo como as peças de um puzzle.",
+ "talk_constellations_3": "Às sete estrelas brilhantes da Ursa Maior chamamos o Carro.",
+ "talk_constellations_4": "As estrelas de uma constelação só parecem estar perto. A maioria está muito longe umas das outras.",
+ "q_close_together": "As estrelas de uma constelação estão perto umas das outras: {first} ou {second}?",
+ "opt_far_apart": "não, muito longe umas das outras",
+ "opt_close": "sim, perto",
+ "step_why_close_together": "Estão muito longe umas das outras. Só parecem perto porque as vemos na mesma direção.",
+ "q_find_north": "Como se encontra a estrela Polar: com {first} ou com {second}?",
+ "opt_pointer_stars": "as duas estrelas da frente do Carro",
+ "opt_brightest_star": "a estrela mais brilhante do céu",
+ "step_why_find_north": "Segue para cima as duas estrelas da frente do Carro. A Polar não é a estrela mais brilhante – mas não se mexe.",
+ "hint_constellations": "O Carro pode ajudar-te.",
+ "close_constellations_1": "Diz «mostra-me o mapa do céu» e eu mostro-te as constelações por cima de ti esta noite.",
+ "topic_spaceflight": "as viagens espaciais",
+ "talk_spaceflight_1": "Para chegar ao espaço, um foguetão tem de ir muito depressa – uns 28 000 quilómetros por hora.",
+ "talk_spaceflight_2": "A Estação Espacial Internacional anda à volta da Terra a uns 400 quilómetros de altura, com astronautas lá dentro.",
+ "talk_spaceflight_3": "Ainda ninguém foi a Marte. Mas robôs com rodas, chamados rovers, andam por lá e mandam-nos fotografias.",
+ "q_mars_drivers": "Quem anda por Marte: {first} ou {second}?",
+ "opt_robots": "robôs",
+ "opt_astronauts": "astronautas",
+ "step_why_mars_drivers": "Robôs. As pessoas já andaram na Lua, mas nunca em Marte – a viagem demoraria mais de meio ano.",
+ "q_iss_round": "Quanto tempo demora a estação espacial a dar a volta à Terra: {first} ou {second}?",
+ "opt_ninety_minutes": "mais ou menos hora e meia",
+ "step_why_iss_round": "Mais ou menos hora e meia. Os astronautas veem o sol nascer e pôr-se 16 vezes por dia.",
+ "hint_spaceflight": "A estação espacial vai muito, muito depressa.",
+ "close_spaceflight_1": "Talvez um dia alguém da tua turma vá a Marte.",
+ "topic_how_big": "quão grande e quão longe",
+ "talk_how_big_1": "O espaço é tão grande que é difícil imaginar. Vamos tentar com umas adivinhas.",
+ "talk_how_big_2": "Eu pergunto e tu escolhes uma de três respostas.",
+ "q_earths_in_sun": "Quantas Terras caberiam dentro do sol: {first}, {second} ou {third}?",
+ "opt_a_thousand": "mil",
+ "opt_a_million": "um milhão",
+ "opt_a_billion": "mil milhões",
+ "step_why_earths_in_sun": "Mais ou menos um milhão – na verdade 1,3 milhões. O sol é {sun_wide} vezes mais largo do que a Terra.",
+ "hint_earths_in_sun": "O sol é mais de cem vezes mais largo do que a Terra.",
+ "q_jupiter_earths": "Quantas Terras se poderiam pôr em fila de um lado ao outro de Júpiter: {first}, {second} ou {third}?",
+ "opt_two": "duas",
+ "opt_eleven": "onze",
+ "opt_a_hundred": "cem",
+ "step_why_jupiter_earths": "Umas {jupiter_wide}. Júpiter é o maior planeta – todos os outros planetas caberiam lá dentro.",
+ "hint_jupiter_earths": "Júpiter é grande, mas muito mais pequeno do que o sol.",
+ "q_walk_moon": "Se pudesses ir a pé até à Lua sem parar, quanto tempo demorarias: {first}, {second} ou {third}?",
+ "opt_nine_days": "nove dias",
+ "opt_nine_years": "nove anos",
+ "opt_nine_hundred_years": "novecentos anos",
+ "step_why_walk_moon": "Uns {walk_years} anos, dia e noite. A Lua está a 384 000 quilómetros.",
+ "hint_walk_moon": "É muito longe – mas não tanto como o sol.",
+ "q_light_sun": "Quanto tempo demora a luz do sol a chegar até nós: {first}, {second} ou {third}?",
+ "opt_eight_seconds": "oito segundos",
+ "opt_eight_minutes": "oito minutos",
+ "opt_eight_hours": "oito horas",
+ "step_why_light_sun": "{sun_minutes} minutos e {sun_seconds} segundos. Quando vês o sol, vês o sol como era há 8 minutos.",
+ "hint_light_sun": "A luz é a coisa mais rápida que existe, e o sol está a 150 milhões de quilómetros.",
+ "q_light_moon": "Quanto tempo demora a luz da Lua a chegar até nós: {first}, {second} ou {third}?",
+ "opt_one_second": "mais ou menos um segundo",
+ "opt_one_minute": "um minuto",
+ "opt_one_hour": "uma hora",
+ "step_why_light_moon": "Pouco mais de um segundo. Nesse segundo, a luz podia dar sete voltas à Terra.",
+ "hint_light_moon": "A Lua está muito mais perto do que o sol.",
+ "q_moon_distance": "A que distância está a Lua: {first}, {second} ou {third}?",
+ "opt_km_384": "384 quilómetros",
+ "opt_km_384_thousand": "384 mil quilómetros",
+ "opt_km_384_million": "384 milhões de quilómetros",
+ "step_why_moon_distance": "Uns 384 mil quilómetros. Caberiam trinta Terras em fila entre nós e a Lua.",
+ "hint_moon_distance": "Os astronautas demoraram três dias a chegar lá a voar.",
+ "q_sun_distance": "A que distância está o sol: {first}, {second} ou {third}?",
+ "opt_km_150_thousand": "150 mil quilómetros",
+ "opt_km_150_million": "150 milhões de quilómetros",
+ "opt_km_150_billion": "150 mil milhões de quilómetros",
+ "step_why_sun_distance": "Uns 150 milhões de quilómetros. Um avião demoraria uns 20 anos a chegar lá.",
+ "hint_sun_distance": "Está umas 400 vezes mais longe do que a Lua.",
+ "q_mars_age": "Um ano em Marte dura quase dois dos nossos. Se tens {age} anos na Terra, quantos tens em Marte: {first}, {second} ou {third}?",
+ "step_why_mars_age": "Uns {answer}. Marte demora 687 dias a dar a volta ao sol, por isso lá fazem-se menos anos.",
+ "hint_mars_age": "Um ano marciano é mais longo, por isso tens menos.",
+ "close_how_big_1": "O espaço é enorme – e nós somos só um bocadinho pequenino dele.",
+ "topic_which_planet": "que planeta",
+ "talk_which_planet_1": "Estou a pensar num planeta. Eu dou-te uma pista e tu adivinhas qual é.",
+ "q_planet_red": "Este planeta parece vermelho porque o chão está cheio de ferrugem. É {first}, {second} ou {third}?",
+ "step_why_planet_red": "É Marte – o planeta vermelho.",
+ "hint_planet_red": "Há robôs a andar por lá.",
+ "q_planet_rings": "Este planeta tem grandes anéis brilhantes de gelo. É {first}, {second} ou {third}?",
+ "step_why_planet_rings": "É Saturno. Os outros gigantes também têm anéis, mas os de Saturno são de longe os maiores e mais brilhantes.",
+ "hint_planet_rings": "É o segundo maior planeta.",
+ "q_planet_biggest": "Este é o maior planeta de todos. É {first}, {second} ou {third}?",
+ "step_why_planet_biggest": "É Júpiter – todos os outros planetas caberiam lá dentro.",
+ "hint_planet_biggest": "É um gigante gasoso, o quinto a contar do sol.",
+ "q_planet_home": "Este planeta tem água, ar – e tu! É {first}, {second} ou {third}?",
+ "step_why_planet_home": "É a Terra, claro.",
+ "hint_planet_home": "Olha para baixo.",
+ "q_planet_closest": "Este planeta é o mais próximo do sol. É {first}, {second} ou {third}?",
+ "step_why_planet_closest": "É Mercúrio – o planeta mais pequeno e o mais rápido à volta do sol.",
+ "hint_planet_closest": "É o primeiro da fila.",
+ "q_planet_hottest": "Este é o planeta mais quente – tão quente que derretia chumbo. É {first}, {second} ou {third}?",
+ "step_why_planet_hottest": "É Vénus. As nuvens grossas guardam o calor, por isso é ainda mais quente do que Mercúrio.",
+ "hint_planet_hottest": "É o planeta mais brilhante do nosso céu.",
+ "q_planet_on_its_side": "Este planeta anda deitado de lado enquanto dá a volta ao sol. É {first}, {second} ou {third}?",
+ "step_why_planet_on_its_side": "É Úrano – provavelmente algo grande bateu nele há muitíssimo tempo.",
+ "hint_planet_on_its_side": "É um gigante de gelo, o sétimo a contar do sol.",
+ "q_planet_farthest": "Este planeta é o mais distante do sol. É {first}, {second} ou {third}?",
+ "step_why_planet_farthest": "É Neptuno. Demora 165 anos a dar uma volta ao sol.",
+ "hint_planet_farthest": "É o último da fila.",
+ "q_planet_backwards": "Este planeta gira ao contrário, por isso lá o sol nasce a oeste. É {first}, {second} ou {third}?",
+ "step_why_planet_backwards": "É Vénus – e gira tão devagar que um dia lá dura mais do que o seu ano.",
+ "hint_planet_backwards": "É o nosso vizinho, mais perto do sol.",
+ "q_planet_volcano": "Este planeta tem o maior vulcão do sistema solar, quase três vezes mais alto do que o Evereste. É {first}, {second} ou {third}?",
+ "step_why_planet_volcano": "É Marte. O vulcão chama-se Olympus Mons.",
+ "hint_planet_volcano": "É o planeta vermelho.",
+ "q_planet_red_spot": "Este planeta tem uma tempestade maior do que a Terra inteira – uma enorme mancha vermelha. É {first}, {second} ou {third}?",
+ "step_why_planet_red_spot": "É Júpiter. A Grande Mancha Vermelha sopra há centenas de anos.",
+ "hint_planet_red_spot": "É o maior planeta.",
+ "q_planet_short_year": "Neste planeta, um ano dura só 88 dias. É {first}, {second} ou {third}?",
+ "step_why_planet_short_year": "É Mercúrio – é o mais próximo do sol, por isso a sua volta é a mais curta.",
+ "hint_planet_short_year": "Pensa no que está mais perto do sol.",
+ "q_planet_windy": "Este planeta tem os ventos mais fortes do sistema solar. É {first}, {second} ou {third}?",
+ "step_why_planet_windy": "É Neptuno – lá o vento sopra a mais de 2000 quilómetros por hora.",
+ "hint_planet_windy": "É o planeta mais distante.",
+ "q_planet_would_float": "Este planeta é tão leve para o seu tamanho que flutuaria numa banheira gigante. É {first}, {second} ou {third}?",
+ "step_why_planet_would_float": "É Saturno – é mais leve do que a água para o seu tamanho.",
+ "hint_planet_would_float": "Tem grandes anéis.",
+ "close_which_planet_1": "Bem adivinhado! Pergunta-me «consigo ver Júpiter esta noite?» e talvez vejas um a sério."
+})
+F.update({
+ "topic_day_night.voc": [
+  "o dia e a noite",
+  "dia e noite"
+ ],
+ "topic_moon_phases.voc": [
+  "as fases da lua",
+  "fases da lua"
+ ],
+ "topic_planets_order.voc": [
+  "os planetas",
+  "planetas"
+ ],
+ "topic_stars_suns.voc": [
+  "as estrelas",
+  "estrelas"
+ ],
+ "topic_solar_system.voc": [
+  "o sistema solar",
+  "sistema solar",
+  "cometas"
+ ],
+ "topic_seasons.voc": [
+  "as estações do ano",
+  "estações do ano",
+  "estações"
+ ],
+ "topic_eclipses.voc": [
+  "os eclipses",
+  "eclipses",
+  "eclipse"
+ ],
+ "topic_shooting_stars.voc": [
+  "as estrelas cadentes",
+  "estrelas cadentes"
+ ],
+ "topic_constellations.voc": [
+  "as constelações",
+  "constelações"
+ ],
+ "topic_spaceflight.voc": [
+  "as viagens espaciais",
+  "foguetões",
+  "foguetes",
+  "astronautas"
+ ],
+ "topic_how_big.voc": [
+  "quão grande e quão longe",
+  "quão grande",
+  "quão longe"
+ ],
+ "topic_which_planet.voc": [
+  "que planeta",
+  "adivinha o planeta"
+ ],
+ "opt_earth_spins.voc": [
+  "a terra gira",
+  "a terra"
+ ],
+ "opt_sun_moves.voc": [
+  "o sol dá a volta",
+  "o sol"
+ ],
+ "opt_one_day.voc": [
+  "um dia",
+  "dia"
+ ],
+ "opt_one_year.voc": [
+  "um ano",
+  "ano"
+ ],
+ "opt_from_sun.voc": [
+  "do sol",
+  "sol"
+ ],
+ "opt_own_light.voc": [
+  "sua própria luz",
+  "própria luz"
+ ],
+ "opt_about_month.voc": [
+  "mais ou menos um mês",
+  "um mês",
+  "mês"
+ ],
+ "opt_one_week.voc": [
+  "uma semana",
+  "semana"
+ ],
+ "opt_far_sun.voc": [
+  "um sol distante",
+  "um sol"
+ ],
+ "opt_small_lamp.voc": [
+  "uma lampadazinha",
+  "lâmpada"
+ ],
+ "opt_stays.voc": [
+  "fica parada",
+  "parada"
+ ],
+ "opt_moves.voc": [
+  "mexe-se",
+  "se mexe",
+  "mexe"
+ ],
+ "opt_gas.voc": [
+  "gás"
+ ],
+ "opt_rock.voc": [
+  "rocha"
+ ],
+ "opt_ice_dust.voc": [
+  "gelo e poeira",
+  "gelo",
+  "poeira"
+ ],
+ "opt_fire.voc": [
+  "fogo"
+ ],
+ "opt_tilt.voc": [
+  "inclina-se",
+  "inclinada"
+ ],
+ "opt_closer.voc": [
+  "mais perto do sol",
+  "mais perto"
+ ],
+ "opt_true.voc": [
+  "sim",
+  "verdade"
+ ],
+ "opt_false.voc": [
+  "não",
+  "falso"
+ ],
+ "opt_full_moon.voc": [
+  "lua cheia"
+ ],
+ "opt_new_moon.voc": [
+  "lua nova"
+ ],
+ "opt_eclipse_glasses.voc": [
+  "óculos de eclipse"
+ ],
+ "opt_sunglasses.voc": [
+  "óculos de sol"
+ ],
+ "opt_dust.voc": [
+  "um grão de poeira",
+  "grão de poeira",
+  "poeira"
+ ],
+ "opt_real_stars.voc": [
+  "uma estrela a sério",
+  "estrela a sério",
+  "estrela de verdade"
+ ],
+ "opt_about_100_km.voc": [
+  "100 quilómetros",
+  "100 quilômetros",
+  "cem quilómetros"
+ ],
+ "opt_in_the_garden.voc": [
+  "no jardim",
+  "jardim"
+ ],
+ "opt_far_apart.voc": [
+  "muito longe",
+  "longe"
+ ],
+ "opt_close.voc": [
+  "perto"
+ ],
+ "opt_pointer_stars.voc": [
+  "o carro",
+  "estrelas da frente"
+ ],
+ "opt_brightest_star.voc": [
+  "a estrela mais brilhante",
+  "a mais brilhante"
+ ],
+ "opt_robots.voc": [
+  "robôs",
+  "robô",
+  "rovers"
+ ],
+ "opt_astronauts.voc": [
+  "astronautas",
+  "pessoas"
+ ],
+ "opt_ninety_minutes.voc": [
+  "hora e meia",
+  "noventa minutos",
+  "90 minutos"
+ ],
+ "opt_a_thousand.voc": [
+  "mil",
+  "1000"
+ ],
+ "opt_a_million.voc": [
+  "um milhão",
+  "milhão"
+ ],
+ "opt_a_billion.voc": [
+  "mil milhões",
+  "um bilhão",
+  "bilhão"
+ ],
+ "opt_two.voc": [
+  "duas",
+  "dois",
+  "2"
+ ],
+ "opt_eleven.voc": [
+  "onze",
+  "11"
+ ],
+ "opt_a_hundred.voc": [
+  "cem",
+  "100"
+ ],
+ "opt_nine_days.voc": [
+  "nove dias",
+  "dias"
+ ],
+ "opt_nine_years.voc": [
+  "nove anos"
+ ],
+ "opt_nine_hundred_years.voc": [
+  "novecentos anos",
+  "900 anos"
+ ],
+ "opt_eight_seconds.voc": [
+  "oito segundos",
+  "segundos"
+ ],
+ "opt_eight_minutes.voc": [
+  "oito minutos",
+  "minutos"
+ ],
+ "opt_eight_hours.voc": [
+  "oito horas",
+  "horas"
+ ],
+ "opt_one_second.voc": [
+  "um segundo",
+  "segundo"
+ ],
+ "opt_one_minute.voc": [
+  "um minuto",
+  "minuto"
+ ],
+ "opt_one_hour.voc": [
+  "uma hora",
+  "hora"
+ ],
+ "opt_km_384.voc": [
+  "384 quilómetros",
+  "384 quilômetros",
+  "só 384"
+ ],
+ "opt_km_384_thousand.voc": [
+  "384 mil",
+  "mil"
+ ],
+ "opt_km_384_million.voc": [
+  "384 milhões",
+  "milhões"
+ ],
+ "opt_km_150_thousand.voc": [
+  "150 mil",
+  "mil"
+ ],
+ "opt_km_150_million.voc": [
+  "150 milhões",
+  "milhões"
+ ],
+ "opt_km_150_billion.voc": [
+  "150 mil milhões",
+  "150 bilhões",
+  "bilhões"
+ ],
+ "lesson.intent": [
+  "ensina-me sobre o espaço",
+  "ensina-me astronomia",
+  "começa o professor do espaço",
+  "ensina-me {topic}",
+  "vamos falar de {topic}",
+  "quero aprender {topic}",
+  "vamos jogar {topic}"
+ ],
+ "progress.intent": [
+  "o que vimos com o professor do espaço",
+  "o que aprendi sobre o espaço"
+ ]
+})
+
+PANEL["space.intro"] = "O céu onde estás. Pergunta «o que posso ver no céu esta noite?», «a que horas se põe o sol?», «quando é lua cheia?», «posso ver Júpiter esta noite?», «quando há estrelas cadentes?» ou «quando é o próximo eclipse?». Tudo é calculado neste dispositivo para o seu lugar e a hora atual – nada é obtido da internet. Diz «mostra-me o mapa do céu» para veres o céu por cima de ti, e «ensina-me sobre o espaço» para lições e pequenas adivinhas sobre o dia e a noite, a Lua, os planetas, as estrelas e o tamanho de tudo."

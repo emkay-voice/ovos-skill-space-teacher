@@ -228,3 +228,543 @@ F.update({
   "ouvre la carte du ciel"
  ]
 })
+
+
+# Milestone 3: the lessons – machine translated from English, not reviewed
+TJ.pop("lessons_later", None)
+TJ.update({
+ "progress_none": "Nous n'avons encore rien vu sur l'espace, {name}.",
+ "progress_talked": "{name} et moi avons vu {topics}.",
+ "topic_unknown": "Je ne connais pas encore ce sujet. Je peux t'apprendre {topics}.",
+ "questions_intro": "Maintenant, quelques petites questions.",
+ "chose_right": "Oui, c'est juste !",
+ "chose_other": "Pas tout à fait – voilà comment c'est.",
+ "topic_day_night": "le jour et la nuit",
+ "talk_day_night_1": "Chaque matin, on dirait que le soleil se lève, et chaque soir qu'il se couche.",
+ "talk_day_night_2": "Mais le soleil ne tourne pas autour de nous. C'est la Terre qui tourne – comme une grosse toupie très lente.",
+ "talk_day_night_3": "Quand ton côté de la Terre se tourne vers le soleil, il fait jour. Quand il se détourne, il fait nuit.",
+ "q_who_moves": "Est-ce que le soleil fait le tour de la Terre chaque jour, ou est-ce que la Terre tourne ? C'est {first} ou {second} ?",
+ "opt_earth_spins": "la Terre tourne",
+ "opt_sun_moves": "le soleil fait le tour",
+ "step_why_who_moves": "La Terre tourne. On ne le sent pas, parce qu'on tourne avec elle – comme dans un train qui roule doucement, on ne sent pas qu'il avance.",
+ "q_one_turn": "Combien de temps met la Terre pour faire un tour sur elle-même : {first} ou {second} ?",
+ "opt_one_day": "un jour",
+ "opt_one_year": "un an",
+ "step_why_one_turn": "Un tour dure un jour – 24 heures. Une année, c'est le temps que met la Terre pour faire tout le tour du soleil.",
+ "hint_day_night": "Pense à ce qui se passe d'un matin au suivant.",
+ "close_day_night_1": "Donc le soleil reste immobile, et c'est nous qui tournons – tout le temps, même pendant que tu dors.",
+ "topic_moon_phases": "les phases de la Lune",
+ "talk_moon_phases_1": "La Lune ne brille pas toute seule. C'est une grosse boule de roche grise éclairée par le soleil.",
+ "talk_moon_phases_2": "La Lune tourne autour de la Terre. En chemin, on voit plus ou moins de son côté éclairé par le soleil.",
+ "talk_moon_phases_3": "C'est pour ça que la Lune grandit, d'un fin croissant jusqu'à la pleine lune, puis rapetisse.",
+ "q_moon_light": "D'où vient la lumière de la Lune : {first} ou {second} ?",
+ "opt_from_sun": "du soleil",
+ "opt_own_light": "sa propre lumière",
+ "step_why_moon_light": "C'est la lumière du soleil. La Lune est comme un grand miroir gris et poussiéreux qui nous renvoie un peu de lumière du soleil.",
+ "q_full_to_full": "Combien de temps y a-t-il d'une pleine lune à la suivante : {first} ou {second} ?",
+ "opt_about_month": "environ un mois",
+ "opt_one_week": "une semaine",
+ "step_why_full_to_full": "Environ un mois – 29 jours et demi. Dans beaucoup de langues, le mot mois vient même du mot lune.",
+ "hint_moon_phases": "Le mot mois a un lien avec la Lune.",
+ "close_moon_phases_1": "Demande-moi ce soir à quoi ressemble la Lune, et je te dirai dans quelle phase elle est.",
+ "topic_planets_order": "les planètes",
+ "talk_planets_order_1": "Huit planètes tournent autour du soleil. Les voici, en commençant par la plus proche :",
+ "talk_planets_order_2": "Mercure, Vénus, la Terre, Mars – puis les grosses : Jupiter, Saturne, Uranus et Neptune.",
+ "talk_planets_order_3": "Les quatre premières sont petites et en roche. Les quatre dernières sont des géantes de gaz et de glace.",
+ "q_closest_planet": "Quelle planète est la plus proche du soleil : {first} ou {second} ?",
+ "step_why_closest_planet": "C'est Mercure. Elle fait le tour du soleil en seulement 88 jours. Neptune est la plus loin et met 165 ans.",
+ "q_our_planet": "Sur quelle planète vivons-nous : {first} ou {second} ?",
+ "step_why_our_planet": "Nous vivons sur la Terre, la troisième planète depuis le soleil – ni trop chaude ni trop froide, avec de l'eau et de l'air.",
+ "hint_planets_order": "Mercure, Vénus, la Terre, Mars …",
+ "close_planets_order_1": "Tu peux les dire toi-même ? Mercure, Vénus, la Terre, Mars, Jupiter, Saturne, Uranus, Neptune.",
+ "topic_stars_suns": "les étoiles",
+ "talk_stars_suns_1": "Les étoiles sont des soleils – comme notre soleil, mais si loin qu'elles ressemblent à de petits points.",
+ "talk_stars_suns_2": "Certaines sont bien plus grandes que le soleil, d'autres plus petites. Leur lumière a voyagé pendant des années pour arriver jusqu'à tes yeux.",
+ "talk_stars_suns_3": "Au nord, il y a une étoile qui reste au même endroit toute la nuit : l'étoile Polaire. La Grande Ourse la montre du doigt.",
+ "q_what_star": "Qu'est-ce qu'une étoile : {first} ou {second} ?",
+ "opt_far_sun": "un soleil très lointain",
+ "opt_small_lamp": "une petite lampe dans le ciel",
+ "step_why_what_star": "Une étoile est un soleil très lointain. L'étoile la plus proche après le soleil est si loin que sa lumière met quatre ans pour arriver ici.",
+ "q_north_star": "Est-ce que l'étoile Polaire se déplace dans le ciel pendant la nuit : {first} ou {second} ?",
+ "opt_stays": "elle reste immobile",
+ "opt_moves": "elle se déplace",
+ "step_why_north_star": "Elle reste immobile. Elle est juste au-dessus du pôle Nord, alors tout le ciel semble tourner autour d'elle.",
+ "hint_stars_suns": "Notre soleil en est une.",
+ "close_stars_suns_1": "Un soir sans nuages, cherche la Grande Casserole – et suis ses deux étoiles de devant jusqu'à l'étoile Polaire.",
+ "topic_solar_system": "le système solaire",
+ "talk_solar_system_1": "Le système solaire, c'est le soleil et tout ce qui tourne autour : huit planètes, leurs lunes et plein de choses plus petites.",
+ "talk_solar_system_2": "Les quatre planètes les plus proches sont en roche. Jupiter, Saturne, Uranus et Neptune sont des géantes de gaz et de glace, et toutes les quatre ont des anneaux.",
+ "talk_solar_system_3": "Entre Mars et Jupiter, il y a plein de cailloux qu'on appelle des astéroïdes. Et très loin, il y a des comètes : des boules de glace et de poussière.",
+ "talk_solar_system_4": "Quand une comète s'approche du soleil, sa glace se réchauffe et elle reçoit une longue queue brillante.",
+ "q_jupiter_made": "De quoi est surtout faite Jupiter : {first} ou {second} ?",
+ "opt_gas": "de gaz",
+ "opt_rock": "de roche",
+ "step_why_jupiter_made": "Surtout de gaz – de l'hydrogène et de l'hélium, comme le soleil. On ne peut pas se poser sur Jupiter : il n'y a rien sur quoi marcher.",
+ "q_comet_tail": "De quoi est faite la queue d'une comète : {first} ou {second} ?",
+ "opt_ice_dust": "de glace et de poussière",
+ "opt_fire": "de feu",
+ "step_why_comet_tail": "De glace et de poussière que le soleil réchauffe jusqu'à ce qu'elles s'échappent. La queue pointe toujours à l'opposé du soleil.",
+ "hint_solar_system": "Pense aux planètes géantes et au froid tout là-bas.",
+ "close_solar_system_1": "Essaie « quelle planète ? » – je te donne un indice et tu devines la planète.",
+ "topic_seasons": "les saisons",
+ "talk_seasons_1": "La Terre est un peu penchée – comme une toupie qui penche d'un côté.",
+ "talk_seasons_2": "En été, notre moitié de la Terre penche vers le soleil. Le soleil monte haut, les jours sont longs, et il fait chaud.",
+ "talk_seasons_3": "En hiver, notre moitié penche de l'autre côté. Le soleil reste bas, et les jours sont courts et froids.",
+ "q_why_summer": "Pourquoi fait-il été : {first} ou {second} ?",
+ "opt_tilt": "la Terre penche vers le soleil",
+ "opt_closer": "la Terre est plus près du soleil",
+ "step_why_why_summer": "Parce que la Terre est penchée. En fait, la Terre est un peu plus près du soleil en janvier qu'en juillet.",
+ "q_south_summer": "Est-ce que c'est l'été en Australie quand c'est l'hiver chez nous : {first} ou {second} ?",
+ "opt_true": "oui",
+ "opt_false": "non",
+ "step_why_south_summer": "Oui ! Quand notre moitié penche loin du soleil, la moitié sud penche vers lui. En Australie, Noël tombe en été.",
+ "hint_seasons": "Pense à la façon dont la Terre penche.",
+ "close_seasons_1": "Le jour le plus court de l'année est vers le 21 décembre, et le plus long vers le 21 juin.",
+ "topic_eclipses": "les éclipses",
+ "talk_eclipses_1": "Parfois, le soleil, la Terre et la Lune sont parfaitement alignés. Alors il y a une éclipse.",
+ "talk_eclipses_2": "Pendant une éclipse de Lune, l'ombre de la Terre tombe sur la Lune, qui peut devenir rouge foncé.",
+ "talk_eclipses_3": "Pendant une éclipse de soleil, la Lune glisse devant le soleil et le cache – un peu ou complètement.",
+ "q_lunar_when": "Quand peut-il y avoir une éclipse de Lune : à la {first} ou à la {second} ?",
+ "opt_full_moon": "pleine lune",
+ "opt_new_moon": "nouvelle lune",
+ "step_why_lunar_when": "À la pleine lune – la Terre est alors entre le soleil et la Lune, et son ombre peut atteindre la Lune. Une éclipse de soleil arrive à la nouvelle lune.",
+ "q_solar_look": "Comment peut-on regarder une éclipse de soleil : avec {first} ou avec {second} ?",
+ "opt_eclipse_glasses": "de vraies lunettes d'éclipse",
+ "opt_sunglasses": "des lunettes de soleil",
+ "step_why_solar_look": "Seulement avec de vraies lunettes d'éclipse ou un sténopé. Les lunettes de soleil ne protègent pas les yeux – ne regarde jamais le soleil directement.",
+ "hint_eclipses": "Où doit être la Terre pour que son ombre atteigne la Lune ?",
+ "close_eclipses_1": "Demande-moi « quand est la prochaine éclipse ? », et je te parlerai de la prochaine visible d'ici.",
+ "topic_shooting_stars": "les étoiles filantes",
+ "talk_shooting_stars_1": "Une étoile filante n'est pas une étoile. C'est un minuscule grain de poussière venu de l'espace, souvent pas plus gros qu'un grain de sable.",
+ "talk_shooting_stars_2": "Il entre dans l'air si vite qu'il se met à briller et brûle, très haut au-dessus de nous.",
+ "talk_shooting_stars_3": "Quand la Terre traverse la traînée de poussière d'une comète, il y en a beaucoup à la fois : une pluie d'étoiles filantes.",
+ "q_are_stars": "Est-ce qu'une étoile filante est une étoile : {first} ou {second} ?",
+ "opt_dust": "non, un grain de poussière",
+ "opt_real_stars": "oui, une vraie étoile",
+ "step_why_are_stars": "C'est un grain de poussière. Une vraie étoile est un soleil, bien plus grand que la Terre – elle ne peut pas tomber.",
+ "q_how_high": "À quelle hauteur une étoile filante brûle-t-elle : {first} ou {second} ?",
+ "opt_about_100_km": "à environ 100 kilomètres",
+ "opt_in_the_garden": "dans le jardin",
+ "step_why_how_high": "À environ 100 kilomètres – bien plus haut que les avions. Elles n'atteignent presque jamais le sol.",
+ "hint_shooting_stars": "Pense à sa toute petite taille.",
+ "close_shooting_stars_1": "Demande-moi « quand y a-t-il des étoiles filantes ? », et je te parlerai de la prochaine grande pluie.",
+ "topic_constellations": "les constellations",
+ "talk_constellations_1": "Il y a très longtemps, les gens voyaient des images dans les étoiles : un ours, un chasseur, un cygne. On les appelle des constellations.",
+ "talk_constellations_2": "Aujourd'hui, il y en a 88, et elles couvrent tout le ciel comme les pièces d'un puzzle.",
+ "talk_constellations_3": "Les sept étoiles brillantes de la Grande Ourse, on les appelle la Grande Casserole.",
+ "talk_constellations_4": "Les étoiles d'une constellation semblent seulement proches. La plupart sont très loin les unes des autres.",
+ "q_close_together": "Est-ce que les étoiles d'une constellation sont proches les unes des autres : {first} ou {second} ?",
+ "opt_far_apart": "non, très éloignées",
+ "opt_close": "oui, proches",
+ "step_why_close_together": "Elles sont très éloignées. Elles semblent proches seulement parce qu'on les voit dans la même direction.",
+ "q_find_north": "Comment trouve-t-on l'étoile Polaire : avec {first} ou avec {second} ?",
+ "opt_pointer_stars": "les deux étoiles de devant de la Grande Casserole",
+ "opt_brightest_star": "l'étoile la plus brillante du ciel",
+ "step_why_find_north": "Suis vers le haut les deux étoiles de devant de la Grande Casserole. L'étoile Polaire n'est pas la plus brillante – mais elle ne bouge pas.",
+ "hint_constellations": "La Grande Casserole peut t'aider.",
+ "close_constellations_1": "Dis « montre-moi la carte du ciel », et je te montrerai les constellations au-dessus de toi ce soir.",
+ "topic_spaceflight": "les voyages dans l'espace",
+ "talk_spaceflight_1": "Pour aller dans l'espace, une fusée doit aller très vite – environ 28 000 kilomètres à l'heure.",
+ "talk_spaceflight_2": "La Station spatiale internationale tourne autour de la Terre à environ 400 kilomètres d'altitude, avec des astronautes à bord.",
+ "talk_spaceflight_3": "Personne n'est encore allé sur Mars. Mais des robots à roues, des rovers, y roulent et nous envoient des photos.",
+ "q_mars_drivers": "Qui roule sur Mars : {first} ou {second} ?",
+ "opt_robots": "des robots",
+ "opt_astronauts": "des astronautes",
+ "step_why_mars_drivers": "Des robots. Des humains ont marché sur la Lune, mais jamais sur Mars – le voyage prendrait plus de six mois.",
+ "q_iss_round": "Combien de temps met la station spatiale pour faire le tour de la Terre : {first} ou {second} ?",
+ "opt_ninety_minutes": "environ une heure et demie",
+ "step_why_iss_round": "Environ une heure et demie. Les astronautes voient le soleil se lever et se coucher 16 fois par jour.",
+ "hint_spaceflight": "La station spatiale va très, très vite.",
+ "close_spaceflight_1": "Peut-être que quelqu'un de ta classe ira un jour sur Mars.",
+ "topic_how_big": "grand comment et loin comment",
+ "talk_how_big_1": "L'espace est si grand qu'on a du mal à l'imaginer. Essayons avec quelques devinettes.",
+ "talk_how_big_2": "Je pose une question, et tu choisis une réponse parmi trois.",
+ "q_earths_in_sun": "Combien de Terres pourraient tenir dans le soleil : {first}, {second} ou {third} ?",
+ "opt_a_thousand": "mille",
+ "opt_a_million": "un million",
+ "opt_a_billion": "un milliard",
+ "step_why_earths_in_sun": "Environ un million – en fait 1,3 million. Le soleil est {sun_wide} fois plus large que la Terre.",
+ "hint_earths_in_sun": "Le soleil est plus de cent fois plus large que la Terre.",
+ "q_jupiter_earths": "Combien de Terres pourrait-on aligner d'un bord à l'autre de Jupiter : {first}, {second} ou {third} ?",
+ "opt_two": "deux",
+ "opt_eleven": "onze",
+ "opt_a_hundred": "cent",
+ "step_why_jupiter_earths": "Environ {jupiter_wide}. Jupiter est la plus grosse planète – toutes les autres planètes pourraient tenir dedans.",
+ "hint_jupiter_earths": "Jupiter est grosse, mais bien plus petite que le soleil.",
+ "q_walk_moon": "Si on pouvait marcher jusqu'à la Lune sans s'arrêter, combien de temps faudrait-il : {first}, {second} ou {third} ?",
+ "opt_nine_days": "neuf jours",
+ "opt_nine_years": "neuf ans",
+ "opt_nine_hundred_years": "neuf cents ans",
+ "step_why_walk_moon": "Environ {walk_years} ans, jour et nuit. La Lune est à 384 000 kilomètres.",
+ "hint_walk_moon": "C'est très loin – mais pas aussi loin que le soleil.",
+ "q_light_sun": "Combien de temps met la lumière du soleil pour arriver jusqu'à nous : {first}, {second} ou {third} ?",
+ "opt_eight_seconds": "huit secondes",
+ "opt_eight_minutes": "huit minutes",
+ "opt_eight_hours": "huit heures",
+ "step_why_light_sun": "{sun_minutes} minutes et {sun_seconds} secondes. Quand tu vois le soleil, tu le vois tel qu'il était il y a 8 minutes.",
+ "hint_light_sun": "La lumière est ce qu'il y a de plus rapide, et le soleil est à 150 millions de kilomètres.",
+ "q_light_moon": "Combien de temps met la lumière de la Lune pour arriver jusqu'à nous : {first}, {second} ou {third} ?",
+ "opt_one_second": "environ une seconde",
+ "opt_one_minute": "une minute",
+ "opt_one_hour": "une heure",
+ "step_why_light_moon": "Un peu plus d'une seconde. En une seconde, la lumière pourrait faire sept fois le tour de la Terre.",
+ "hint_light_moon": "La Lune est bien plus proche que le soleil.",
+ "q_moon_distance": "À quelle distance est la Lune : {first}, {second} ou {third} ?",
+ "opt_km_384": "384 kilomètres",
+ "opt_km_384_thousand": "384 mille kilomètres",
+ "opt_km_384_million": "384 millions de kilomètres",
+ "step_why_moon_distance": "Environ 384 mille kilomètres. Trente Terres pourraient tenir en rang entre nous et la Lune.",
+ "hint_moon_distance": "Les astronautes ont mis trois jours pour y aller.",
+ "q_sun_distance": "À quelle distance est le soleil : {first}, {second} ou {third} ?",
+ "opt_km_150_thousand": "150 mille kilomètres",
+ "opt_km_150_million": "150 millions de kilomètres",
+ "opt_km_150_billion": "150 milliards de kilomètres",
+ "step_why_sun_distance": "Environ 150 millions de kilomètres. Un avion mettrait environ 20 ans pour y aller.",
+ "hint_sun_distance": "Il est environ 400 fois plus loin que la Lune.",
+ "q_mars_age": "Une année sur Mars dure presque deux des nôtres. Si tu as {age} ans sur Terre, quel âge as-tu sur Mars : {first}, {second} ou {third} ?",
+ "step_why_mars_age": "Environ {answer}. Mars met 687 jours pour faire le tour du soleil, alors on y a moins d'anniversaires.",
+ "hint_mars_age": "Une année martienne est plus longue, donc on en a moins.",
+ "close_how_big_1": "L'espace est immense – et nous n'en sommes qu'un tout petit morceau.",
+ "topic_which_planet": "quelle planète",
+ "talk_which_planet_1": "Je pense à une planète. Je te donne un indice, et tu devines laquelle c'est.",
+ "q_planet_red": "Cette planète a l'air rouge, parce que son sol est plein de rouille. C'est {first}, {second} ou {third} ?",
+ "step_why_planet_red": "C'est Mars – la planète rouge.",
+ "hint_planet_red": "Des robots y roulent.",
+ "q_planet_rings": "Cette planète a de grands anneaux brillants faits de glace. C'est {first}, {second} ou {third} ?",
+ "step_why_planet_rings": "C'est Saturne. Les autres géantes ont aussi des anneaux, mais ceux de Saturne sont de loin les plus grands et les plus brillants.",
+ "hint_planet_rings": "C'est la deuxième plus grosse planète.",
+ "q_planet_biggest": "C'est la plus grosse planète de toutes. C'est {first}, {second} ou {third} ?",
+ "step_why_planet_biggest": "C'est Jupiter – toutes les autres planètes pourraient tenir dedans.",
+ "hint_planet_biggest": "C'est une géante gazeuse, la cinquième depuis le soleil.",
+ "q_planet_home": "Cette planète a de l'eau, de l'air – et toi ! C'est {first}, {second} ou {third} ?",
+ "step_why_planet_home": "C'est la Terre, bien sûr.",
+ "hint_planet_home": "Regarde sous tes pieds.",
+ "q_planet_closest": "Cette planète est la plus proche du soleil. C'est {first}, {second} ou {third} ?",
+ "step_why_planet_closest": "C'est Mercure – la plus petite planète et la plus rapide autour du soleil.",
+ "hint_planet_closest": "C'est la première de la liste.",
+ "q_planet_hottest": "C'est la planète la plus chaude – assez chaude pour faire fondre du plomb. C'est {first}, {second} ou {third} ?",
+ "step_why_planet_hottest": "C'est Vénus. Ses nuages épais gardent la chaleur, alors elle est même plus chaude que Mercure.",
+ "hint_planet_hottest": "C'est la planète la plus brillante de notre ciel.",
+ "q_planet_on_its_side": "Cette planète est couchée sur le côté quand elle tourne autour du soleil. C'est {first}, {second} ou {third} ?",
+ "step_why_planet_on_its_side": "C'est Uranus – sans doute que quelque chose de gros l'a heurtée il y a très longtemps.",
+ "hint_planet_on_its_side": "C'est une géante de glace, la septième depuis le soleil.",
+ "q_planet_farthest": "Cette planète est la plus loin du soleil. C'est {first}, {second} ou {third} ?",
+ "step_why_planet_farthest": "C'est Neptune. Elle met 165 ans pour faire un tour du soleil.",
+ "hint_planet_farthest": "C'est la dernière de la liste.",
+ "q_planet_backwards": "Cette planète tourne dans l'autre sens, alors le soleil s'y lève à l'ouest. C'est {first}, {second} ou {third} ?",
+ "step_why_planet_backwards": "C'est Vénus – et elle tourne si lentement qu'un jour y dure plus longtemps qu'une année.",
+ "hint_planet_backwards": "C'est notre voisine, plus près du soleil.",
+ "q_planet_volcano": "Cette planète a le plus grand volcan du système solaire, presque trois fois plus haut que l'Everest. C'est {first}, {second} ou {third} ?",
+ "step_why_planet_volcano": "C'est Mars. Le volcan s'appelle Olympus Mons.",
+ "hint_planet_volcano": "C'est la planète rouge.",
+ "q_planet_red_spot": "Cette planète a une tempête plus grande que toute la Terre – une énorme tache rouge. C'est {first}, {second} ou {third} ?",
+ "step_why_planet_red_spot": "C'est Jupiter. La Grande Tache rouge souffle depuis des centaines d'années.",
+ "hint_planet_red_spot": "C'est la plus grosse planète.",
+ "q_planet_short_year": "Sur cette planète, une année ne dure que 88 jours. C'est {first}, {second} ou {third} ?",
+ "step_why_planet_short_year": "C'est Mercure – elle est la plus proche du soleil, alors son tour est le plus court.",
+ "hint_planet_short_year": "Pense à celle qui est la plus proche du soleil.",
+ "q_planet_windy": "Cette planète a les vents les plus forts du système solaire. C'est {first}, {second} ou {third} ?",
+ "step_why_planet_windy": "C'est Neptune – le vent y souffle à plus de 2 000 kilomètres à l'heure.",
+ "hint_planet_windy": "C'est la planète la plus lointaine.",
+ "q_planet_would_float": "Cette planète est si légère pour sa taille qu'elle flotterait dans une baignoire géante. C'est {first}, {second} ou {third} ?",
+ "step_why_planet_would_float": "C'est Saturne – elle est plus légère que l'eau pour sa taille.",
+ "hint_planet_would_float": "Elle a de grands anneaux.",
+ "close_which_planet_1": "Bien deviné ! Demande-moi « est-ce que je peux voir Jupiter ce soir ? », et tu pourras peut-être en voir une pour de vrai."
+})
+F.update({
+ "topic_day_night.voc": [
+  "le jour et la nuit",
+  "jour et nuit"
+ ],
+ "topic_moon_phases.voc": [
+  "les phases de la lune",
+  "phases de la lune"
+ ],
+ "topic_planets_order.voc": [
+  "les planètes",
+  "planètes"
+ ],
+ "topic_stars_suns.voc": [
+  "les étoiles",
+  "étoiles"
+ ],
+ "topic_solar_system.voc": [
+  "le système solaire",
+  "système solaire",
+  "comètes"
+ ],
+ "topic_seasons.voc": [
+  "les saisons",
+  "saisons"
+ ],
+ "topic_eclipses.voc": [
+  "les éclipses",
+  "éclipses",
+  "éclipse"
+ ],
+ "topic_shooting_stars.voc": [
+  "les étoiles filantes",
+  "étoiles filantes"
+ ],
+ "topic_constellations.voc": [
+  "les constellations",
+  "constellations"
+ ],
+ "topic_spaceflight.voc": [
+  "les voyages dans l'espace",
+  "fusées",
+  "astronautes"
+ ],
+ "topic_how_big.voc": [
+  "grand comment et loin comment",
+  "grand comment",
+  "loin comment"
+ ],
+ "topic_which_planet.voc": [
+  "quelle planète",
+  "devine la planète"
+ ],
+ "opt_earth_spins.voc": [
+  "la terre tourne",
+  "la terre"
+ ],
+ "opt_sun_moves.voc": [
+  "le soleil fait le tour",
+  "le soleil"
+ ],
+ "opt_one_day.voc": [
+  "un jour",
+  "jour"
+ ],
+ "opt_one_year.voc": [
+  "un an",
+  "une année",
+  "an"
+ ],
+ "opt_from_sun.voc": [
+  "du soleil",
+  "soleil"
+ ],
+ "opt_own_light.voc": [
+  "sa propre lumière",
+  "propre lumière"
+ ],
+ "opt_about_month.voc": [
+  "environ un mois",
+  "un mois",
+  "mois"
+ ],
+ "opt_one_week.voc": [
+  "une semaine",
+  "semaine"
+ ],
+ "opt_far_sun.voc": [
+  "un soleil lointain",
+  "un soleil"
+ ],
+ "opt_small_lamp.voc": [
+  "une petite lampe",
+  "lampe"
+ ],
+ "opt_stays.voc": [
+  "elle reste immobile",
+  "immobile"
+ ],
+ "opt_moves.voc": [
+  "elle se déplace",
+  "se déplace",
+  "bouge"
+ ],
+ "opt_gas.voc": [
+  "gaz",
+  "de gaz"
+ ],
+ "opt_rock.voc": [
+  "roche",
+  "de roche"
+ ],
+ "opt_ice_dust.voc": [
+  "glace et poussière",
+  "glace",
+  "poussière"
+ ],
+ "opt_fire.voc": [
+  "feu",
+  "de feu"
+ ],
+ "opt_tilt.voc": [
+  "penche",
+  "penchée"
+ ],
+ "opt_closer.voc": [
+  "plus près du soleil",
+  "plus près"
+ ],
+ "opt_true.voc": [
+  "oui",
+  "vrai"
+ ],
+ "opt_false.voc": [
+  "non",
+  "faux"
+ ],
+ "opt_full_moon.voc": [
+  "pleine lune"
+ ],
+ "opt_new_moon.voc": [
+  "nouvelle lune"
+ ],
+ "opt_eclipse_glasses.voc": [
+  "lunettes d'éclipse",
+  "vraies lunettes d'éclipse"
+ ],
+ "opt_sunglasses.voc": [
+  "lunettes de soleil"
+ ],
+ "opt_dust.voc": [
+  "un grain de poussière",
+  "poussière"
+ ],
+ "opt_real_stars.voc": [
+  "une vraie étoile",
+  "vraie étoile"
+ ],
+ "opt_about_100_km.voc": [
+  "100 kilomètres",
+  "cent kilomètres"
+ ],
+ "opt_in_the_garden.voc": [
+  "dans le jardin",
+  "jardin"
+ ],
+ "opt_far_apart.voc": [
+  "très éloignées",
+  "éloignées",
+  "loin"
+ ],
+ "opt_close.voc": [
+  "proches",
+  "près"
+ ],
+ "opt_pointer_stars.voc": [
+  "la grande casserole",
+  "étoiles de devant"
+ ],
+ "opt_brightest_star.voc": [
+  "l'étoile la plus brillante",
+  "la plus brillante"
+ ],
+ "opt_robots.voc": [
+  "des robots",
+  "robots",
+  "rovers"
+ ],
+ "opt_astronauts.voc": [
+  "des astronautes",
+  "astronautes",
+  "humains"
+ ],
+ "opt_ninety_minutes.voc": [
+  "une heure et demie",
+  "quatre-vingt-dix minutes",
+  "90 minutes"
+ ],
+ "opt_a_thousand.voc": [
+  "mille",
+  "1000"
+ ],
+ "opt_a_million.voc": [
+  "un million",
+  "million"
+ ],
+ "opt_a_billion.voc": [
+  "un milliard",
+  "milliard"
+ ],
+ "opt_two.voc": [
+  "deux",
+  "2"
+ ],
+ "opt_eleven.voc": [
+  "onze",
+  "11"
+ ],
+ "opt_a_hundred.voc": [
+  "cent",
+  "100"
+ ],
+ "opt_nine_days.voc": [
+  "neuf jours",
+  "jours"
+ ],
+ "opt_nine_years.voc": [
+  "neuf ans"
+ ],
+ "opt_nine_hundred_years.voc": [
+  "neuf cents ans",
+  "900 ans"
+ ],
+ "opt_eight_seconds.voc": [
+  "huit secondes",
+  "secondes"
+ ],
+ "opt_eight_minutes.voc": [
+  "huit minutes",
+  "minutes"
+ ],
+ "opt_eight_hours.voc": [
+  "huit heures",
+  "heures"
+ ],
+ "opt_one_second.voc": [
+  "une seconde",
+  "seconde"
+ ],
+ "opt_one_minute.voc": [
+  "une minute",
+  "minute"
+ ],
+ "opt_one_hour.voc": [
+  "une heure",
+  "heure"
+ ],
+ "opt_km_384.voc": [
+  "384 kilomètres",
+  "seulement 384"
+ ],
+ "opt_km_384_thousand.voc": [
+  "384 mille",
+  "mille"
+ ],
+ "opt_km_384_million.voc": [
+  "384 millions",
+  "millions"
+ ],
+ "opt_km_150_thousand.voc": [
+  "150 mille",
+  "mille"
+ ],
+ "opt_km_150_million.voc": [
+  "150 millions",
+  "millions"
+ ],
+ "opt_km_150_billion.voc": [
+  "150 milliards",
+  "milliards"
+ ],
+ "lesson.intent": [
+  "apprends-moi l'espace",
+  "apprends-moi l'astronomie",
+  "lance le professeur de l'espace",
+  "apprends-moi {topic}",
+  "parlons de {topic}",
+  "je veux apprendre {topic}",
+  "jouons à {topic}"
+ ],
+ "progress.intent": [
+  "qu'avons-nous vu avec le professeur de l'espace",
+  "qu'est-ce que j'ai appris sur l'espace"
+ ]
+})
+
+PANEL["space.intro"] = "Le ciel là où tu es. Demande « qu'est-ce que je peux voir dans le ciel ce soir ? », « à quelle heure le soleil se couche ? », « quand est la pleine lune ? », « est-ce que je peux voir Jupiter ce soir ? », « quand y a-t-il des étoiles filantes ? » ou « quand est la prochaine éclipse ? ». Tout est calculé sur cet appareil pour son lieu et l'heure actuelle – rien n'est pris sur internet. Dis « montre-moi la carte du ciel » pour voir le ciel au-dessus de toi, et « apprends-moi l'espace » pour des leçons et de petites devinettes sur le jour et la nuit, la Lune, les planètes, les étoiles et la taille de tout ça."

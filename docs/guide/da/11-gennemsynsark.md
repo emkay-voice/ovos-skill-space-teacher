@@ -7,7 +7,6 @@ Alle tekster på dansk og engelsk, én linje hver. Skriv dit navn, din rolle (as
 | Nøgle | Tekst | Gennemset af | Dato |
 |---|---|---|---|
 | `subject` | Rumlæreren |  |  |
-| `lessons_later` | Mine lektioner om rummet er ikke klar endnu. Men du kan allerede spørge mig, hvad der er på himlen i aften, hvornår solen går ned, hvornår det er fuldmåne, eller hvornår der er stjerneskud. |  |  |
 | `title_no_place` | Hvor er du? |  |  |
 | `no_place` | Jeg ved ikke, hvor du er, så jeg kan ikke regne din himmel ud – himlen ser forskellig ud fra hvert sted på Jorden. Sæt din by i kontrolpanelet under Placering, så kan jeg fortælle dig det. |  |  |
 | `clock_said` | {hour} {mm}{ampm} |  |  |
@@ -204,13 +203,249 @@ Alle tekster på dansk og engelsk, én linje hver. Skriv dit navn, din rolle (as
 | `con_Cen` | Kentauren |  |  |
 | `con_Oph` | Slangebæreren |  |  |
 | `con_Cet` | Hvalen |  |  |
+| `progress_none` | Vi har ikke været igennem noget om rummet endnu, {name}. |  |  |
+| `progress_talked` | {name} og jeg har været igennem {topics}. |  |  |
+| `topic_unknown` | Det emne kender jeg ikke endnu. Jeg kan lære dig om {topics}. |  |  |
+| `questions_intro` | Nu et par små spørgsmål. |  |  |
+| `chose_right` | Ja, det er rigtigt! |  |  |
+| `chose_other` | Ikke helt – sådan er det. |  |  |
+| `topic_day_night` | dag og nat |  |  |
+| `talk_day_night_1` | Hver morgen ser det ud, som om Solen står op, og hver aften, som om den går ned. |  |  |
+| `talk_day_night_2` | Men Solen flytter sig ikke rundt om os. Det er Jorden, der drejer rundt – som en stor, langsom snurretop. |  |  |
+| `talk_day_night_3` | Når din side af Jorden drejer hen mod Solen, er det dag. Når den drejer væk, er det nat. |  |  |
+| `q_who_moves` | Kører Solen rundt om Jorden hver dag, eller drejer Jorden rundt? Er det {first} eller {second}? |  |  |
+| `opt_earth_spins` | Jorden drejer |  |  |
+| `opt_sun_moves` | Solen kører rundt |  |  |
+| `step_why_who_moves` | Jorden drejer. Vi kan ikke mærke det, fordi vi drejer med – ligesom man ikke mærker, at et tog kører, når det kører roligt. |  |  |
+| `q_one_turn` | Hvor lang tid tager det Jorden at dreje én gang rundt: {first} eller {second}? |  |  |
+| `opt_one_day` | én dag |  |  |
+| `opt_one_year` | ét år |  |  |
+| `step_why_one_turn` | Én omgang tager en dag – 24 timer. Det er det, en dag er. Et år er den tid, det tager Jorden at komme hele vejen rundt om Solen. |  |  |
+| `hint_day_night` | Tænk på, hvad der sker fra den ene morgen til den næste. |  |  |
+| `close_day_night_1` | Så Solen står stille, og det er os, der drejer – hele tiden, også mens du sover. |  |  |
+| `topic_moon_phases` | månens faser |  |  |
+| `talk_moon_phases_1` | Månen lyser ikke selv. Den er en stor, grå kugle af sten, som Solen skinner på. |  |  |
+| `talk_moon_phases_2` | Månen kører rundt om Jorden. På vejen ser vi mere eller mindre af den side, Solen lyser op. |  |  |
+| `talk_moon_phases_3` | Derfor vokser Månen fra et tyndt segl til fuldmåne og bliver så mindre igen. |  |  |
+| `q_moon_light` | Hvor kommer måneskinnet fra: {first} eller {second}? |  |  |
+| `opt_from_sun` | fra Solen |  |  |
+| `opt_own_light` | Månens eget lys |  |  |
+| `step_why_moon_light` | Det er sollys. Månen virker som et stort spejl – et gråt og støvet et – der sender lidt af Solens lys ned til os. |  |  |
+| `q_full_to_full` | Hvor lang tid er der fra én fuldmåne til den næste: {first} eller {second}? |  |  |
+| `opt_about_month` | omkring en måned |  |  |
+| `opt_one_week` | en uge |  |  |
+| `step_why_full_to_full` | Omkring en måned – 29 en halv dag. Ordet måned kommer faktisk af måne. |  |  |
+| `hint_moon_phases` | Ordet måned har noget med Månen at gøre. |  |  |
+| `close_moon_phases_1` | Spørg mig i aften, hvordan Månen ser ud, så fortæller jeg dig, hvilken fase den er i. |  |  |
+| `topic_planets_order` | planeterne |  |  |
+| `talk_planets_order_1` | Otte planeter kører rundt om Solen. Her er de, fra den, der er tættest på Solen: |  |  |
+| `talk_planets_order_2` | Merkur, Venus, Jorden, Mars – og så de store: Jupiter, Saturn, Uranus og Neptun. |  |  |
+| `talk_planets_order_3` | De fire første er små og af sten. De fire sidste er kæmper af gas og is. |  |  |
+| `q_closest_planet` | Hvilken planet er tættest på Solen: {first} eller {second}? |  |  |
+| `step_why_closest_planet` | Merkur er tættest på. Den kommer rundt om Solen på kun 88 dage. Neptun er længst ude og er 165 år om det. |  |  |
+| `q_our_planet` | Hvilken planet bor vi på: {first} eller {second}? |  |  |
+| `step_why_our_planet` | Vi bor på Jorden, den tredje planet fra Solen – ikke for varm og ikke for kold, med vand og luft. |  |  |
+| `hint_planets_order` | Merkur, Venus, Jorden, Mars … |  |  |
+| `close_planets_order_1` | Kan du selv sige dem? Merkur, Venus, Jorden, Mars, Jupiter, Saturn, Uranus, Neptun. |  |  |
+| `topic_stars_suns` | stjernerne |  |  |
+| `talk_stars_suns_1` | Stjernerne er sole – ligesom vores Sol, bare så langt væk, at de ligner små prikker. |  |  |
+| `talk_stars_suns_2` | Nogle er meget større end Solen, andre mindre. Lyset fra dem har rejst i mange år for at nå dine øjne. |  |  |
+| `talk_stars_suns_3` | Mod nord er der en stjerne, der står samme sted hele natten: Nordstjernen. Karlsvognen peger på den. |  |  |
+| `q_what_star` | Hvad er en stjerne: {first} eller {second}? |  |  |
+| `opt_far_sun` | en sol langt væk |  |  |
+| `opt_small_lamp` | en lille lampe på himlen |  |  |
+| `step_why_what_star` | En stjerne er en sol langt væk. Den nærmeste stjerne efter Solen er så langt væk, at dens lys er fire år om at komme hertil. |  |  |
+| `q_north_star` | Flytter Nordstjernen sig hen over himlen i løbet af natten: {first} eller {second}? |  |  |
+| `opt_stays` | den står stille |  |  |
+| `opt_moves` | den flytter sig |  |  |
+| `step_why_north_star` | Den står stille. Den står lige over Jordens nordpol, så hele himlen ser ud til at dreje rundt om den. |  |  |
+| `hint_stars_suns` | Vores Sol er en af dem. |  |  |
+| `close_stars_suns_1` | En klar aften kan du lede efter Karlsvognen – og så følge de to forreste stjerner op til Nordstjernen. |  |  |
+| `topic_solar_system` | solsystemet |  |  |
+| `talk_solar_system_1` | Solsystemet er Solen og alt det, der kører rundt om den: otte planeter, deres måner og en masse mindre ting. |  |  |
+| `talk_solar_system_2` | De fire inderste planeter er af sten. Jupiter, Saturn, Uranus og Neptun er kæmper af gas og is, og alle fire har ringe. |  |  |
+| `talk_solar_system_3` | Mellem Mars og Jupiter er der en masse sten, der hedder asteroider. Og langt ude er der kometer: kugler af is og støv. |  |  |
+| `talk_solar_system_4` | Når en komet kommer tæt på Solen, bliver isen varm, og kometen får en lang, lysende hale. |  |  |
+| `q_jupiter_made` | Hvad er Jupiter mest lavet af: {first} eller {second}? |  |  |
+| `opt_gas` | gas |  |  |
+| `opt_rock` | sten |  |  |
+| `step_why_jupiter_made` | Mest gas – brint og helium, ligesom Solen. Man kan ikke stå på Jupiter: der er ikke noget at stå på. |  |  |
+| `q_comet_tail` | Hvad er en komets hale: {first} eller {second}? |  |  |
+| `opt_ice_dust` | is og støv |  |  |
+| `opt_fire` | ild |  |  |
+| `step_why_comet_tail` | Det er is og støv, som Solen varmer, så det strømmer ud. Halen peger altid væk fra Solen. |  |  |
+| `hint_solar_system` | Tænk på kæmpeplaneterne og kulden langt ude. |  |  |
+| `close_solar_system_1` | Prøv "hvilken planet?" – så giver jeg dig et spor, og du gætter planeten. |  |  |
+| `topic_seasons` | årstiderne |  |  |
+| `talk_seasons_1` | Jorden hælder lidt – den står skævt, som en snurretop, der læner sig til den ene side. |  |  |
+| `talk_seasons_2` | Om sommeren hælder vores halvdel af Jorden ind mod Solen. Solen kommer højt op, dagene er lange, og det bliver varmt. |  |  |
+| `talk_seasons_3` | Om vinteren hælder vores halvdel væk. Solen står lavt, og dagene er korte og kolde. |  |  |
+| `q_why_summer` | Hvorfor er det sommer: {first} eller {second}? |  |  |
+| `opt_tilt` | Jorden hælder ind mod Solen |  |  |
+| `opt_closer` | Jorden er tættere på Solen |  |  |
+| `step_why_why_summer` | Fordi Jorden hælder. Faktisk er Jorden en lille smule tættere på Solen i januar end i juli. |  |  |
+| `q_south_summer` | Er det sommer i Australien, når det er vinter i Danmark: {first} eller {second}? |  |  |
+| `opt_true` | ja |  |  |
+| `opt_false` | nej |  |  |
+| `step_why_south_summer` | Ja! Når vores halvdel hælder væk fra Solen, hælder den sydlige halvdel ind mod den. I Australien er julen om sommeren. |  |  |
+| `hint_seasons` | Tænk på, hvordan Jorden hælder. |  |  |
+| `close_seasons_1` | Årets korteste dag er omkring den 21. december, og den længste omkring den 21. juni. |  |  |
+| `topic_eclipses` | formørkelser |  |  |
+| `talk_eclipses_1` | Nogle gange står Solen, Jorden og Månen præcis på en linje. Så er der formørkelse. |  |  |
+| `talk_eclipses_2` | Ved en måneformørkelse falder Jordens skygge på Månen, og den kan blive mørkerød. |  |  |
+| `talk_eclipses_3` | Ved en solformørkelse glider Månen ind foran Solen og dækker den – lidt eller helt. |  |  |
+| `q_lunar_when` | Hvornår kan der være måneformørkelse: ved {first} eller ved {second}? |  |  |
+| `opt_full_moon` | fuldmåne |  |  |
+| `opt_new_moon` | nymåne |  |  |
+| `step_why_lunar_when` | Ved fuldmåne – så står Jorden mellem Solen og Månen, så dens skygge kan nå Månen. En solformørkelse kommer ved nymåne. |  |  |
+| `q_solar_look` | Hvordan kan man kigge på en solformørkelse: med {first} eller med {second}? |  |  |
+| `opt_eclipse_glasses` | rigtige solformørkelsesbriller |  |  |
+| `opt_sunglasses` | solbriller |  |  |
+| `step_why_solar_look` | Kun med rigtige solformørkelsesbriller eller et hulkamera. Solbriller beskytter ikke øjnene – kig aldrig direkte på Solen. |  |  |
+| `hint_eclipses` | Hvor skal Jorden stå, for at dens skygge kan nå Månen? |  |  |
+| `close_eclipses_1` | Spørg mig "hvornår er den næste formørkelse?", så fortæller jeg dig om den næste, man kan se herfra. |  |  |
+| `topic_shooting_stars` | stjerneskud |  |  |
+| `talk_shooting_stars_1` | Et stjerneskud er ikke en stjerne. Det er et bitte lille støvkorn fra rummet, tit ikke større end et sandkorn. |  |  |
+| `talk_shooting_stars_2` | Det rammer luften så hurtigt, at det gløder og brænder op, højt over os. |  |  |
+| `talk_shooting_stars_3` | Når Jorden kører gennem en komets spor af støv, kommer der mange på én gang: en meteorsværm. |  |  |
+| `q_are_stars` | Er et stjerneskud en stjerne: {first} eller {second}? |  |  |
+| `opt_dust` | nej, et støvkorn |  |  |
+| `opt_real_stars` | ja, en rigtig stjerne |  |  |
+| `step_why_are_stars` | Det er et støvkorn. En rigtig stjerne er en sol, langt større end Jorden – den kan ikke falde ned. |  |  |
+| `q_how_high` | Hvor højt oppe brænder et stjerneskud op: {first} eller {second}? |  |  |
+| `opt_about_100_km` | omkring 100 kilometer oppe |  |  |
+| `opt_in_the_garden` | nede i haven |  |  |
+| `step_why_how_high` | Omkring 100 kilometer oppe – meget højere, end flyvemaskiner flyver. De når næsten aldrig ned til jorden. |  |  |
+| `hint_shooting_stars` | Tænk på, hvor lille det er. |  |  |
+| `close_shooting_stars_1` | Spørg mig "hvornår er der stjerneskud?", så fortæller jeg dig om den næste store sværm. |  |  |
+| `topic_constellations` | stjernebilleder |  |  |
+| `talk_constellations_1` | For længe siden så folk billeder i stjernerne: en bjørn, en jæger, en svane. Dem kalder vi stjernebilleder. |  |  |
+| `talk_constellations_2` | I dag er der 88, og de dækker hele himlen som brikkerne i et puslespil. |  |  |
+| `talk_constellations_3` | De syv klare stjerner i Store Bjørn kalder vi Karlsvognen. |  |  |
+| `talk_constellations_4` | Stjernerne i et stjernebillede ser kun ud til at være tæt på hinanden. De fleste er meget langt fra hinanden. |  |  |
+| `q_close_together` | Er stjernerne i et stjernebillede tæt på hinanden: {first} eller {second}? |  |  |
+| `opt_far_apart` | nej, langt fra hinanden |  |  |
+| `opt_close` | ja, tæt på hinanden |  |  |
+| `step_why_close_together` | De er langt fra hinanden. De ser bare ud til at være tæt på, fordi vi ser dem i samme retning. |  |  |
+| `q_find_north` | Hvordan finder man Nordstjernen: med {first} eller med {second}? |  |  |
+| `opt_pointer_stars` | Karlsvognens to forreste stjerner |  |  |
+| `opt_brightest_star` | den klareste stjerne på himlen |  |  |
+| `step_why_find_north` | Følg Karlsvognens to forreste stjerner opad. Nordstjernen er ikke den klareste stjerne – men den er den, der står stille. |  |  |
+| `hint_constellations` | Karlsvognen kan hjælpe dig. |  |  |
+| `close_constellations_1` | Sig "vis mig stjernekortet", så viser jeg dig stjernebillederne over dig i aften. |  |  |
+| `topic_spaceflight` | rumfart |  |  |
+| `talk_spaceflight_1` | For at komme ud i rummet skal en raket køre meget hurtigt – omkring 28.000 kilometer i timen. |  |  |
+| `talk_spaceflight_2` | Den Internationale Rumstation flyver rundt om Jorden omkring 400 kilometer oppe, med astronauter om bord. |  |  |
+| `talk_spaceflight_3` | Ingen har været på Mars endnu. Men robotter på hjul, der hedder rovere, kører rundt deroppe og sender billeder til os. |  |  |
+| `q_mars_drivers` | Hvem kører rundt på Mars: {first} eller {second}? |  |  |
+| `opt_robots` | robotter |  |  |
+| `opt_astronauts` | astronauter |  |  |
+| `step_why_mars_drivers` | Robotter. Mennesker har gået på Månen, men aldrig på Mars – turen derhen ville tage over et halvt år. |  |  |
+| `q_iss_round` | Hvor lang tid er rumstationen om at komme rundt om Jorden: {first} eller {second}? |  |  |
+| `opt_ninety_minutes` | omkring halvanden time |  |  |
+| `step_why_iss_round` | Omkring halvanden time. Astronauterne ser Solen stå op og gå ned 16 gange om dagen. |  |  |
+| `hint_spaceflight` | Rumstationen kører meget, meget hurtigt. |  |  |
+| `close_spaceflight_1` | Måske flyver en fra din klasse en dag til Mars. |  |  |
+| `topic_how_big` | hvor stort og hvor langt |  |  |
+| `talk_how_big_1` | Rummet er så stort, at det er svært at forestille sig. Lad os prøve med nogle gæt. |  |  |
+| `talk_how_big_2` | Jeg spørger, og du vælger et af tre svar. |  |  |
+| `q_earths_in_sun` | Hvor mange Jorder kunne der være inde i Solen: {first}, {second} eller {third}? |  |  |
+| `opt_a_thousand` | tusind |  |  |
+| `opt_a_million` | en million |  |  |
+| `opt_a_billion` | en milliard |  |  |
+| `step_why_earths_in_sun` | Omkring en million – faktisk 1,3 millioner. Solen er {sun_wide} gange så bred som Jorden. |  |  |
+| `hint_earths_in_sun` | Solen er over hundrede gange så bred som Jorden. |  |  |
+| `q_jupiter_earths` | Hvor mange Jorder kunne man lægge på række tværs over Jupiter: {first}, {second} eller {third}? |  |  |
+| `opt_two` | to |  |  |
+| `opt_eleven` | elleve |  |  |
+| `opt_a_hundred` | hundrede |  |  |
+| `step_why_jupiter_earths` | Omkring {jupiter_wide}. Jupiter er den største planet – alle de andre planeter kunne være inde i den. |  |  |
+| `hint_jupiter_earths` | Jupiter er stor, men meget mindre end Solen. |  |  |
+| `q_walk_moon` | Hvis man kunne gå til Månen uden at stoppe, hvor lang tid ville det så tage: {first}, {second} eller {third}? |  |  |
+| `opt_nine_days` | ni dage |  |  |
+| `opt_nine_years` | ni år |  |  |
+| `opt_nine_hundred_years` | ni hundrede år |  |  |
+| `step_why_walk_moon` | Omkring {walk_years} år, dag og nat. Månen er 384.000 kilometer væk. |  |  |
+| `hint_walk_moon` | Det er meget langt – men ikke så langt som til Solen. |  |  |
+| `q_light_sun` | Hvor lang tid er Solens lys om at nå os: {first}, {second} eller {third}? |  |  |
+| `opt_eight_seconds` | otte sekunder |  |  |
+| `opt_eight_minutes` | otte minutter |  |  |
+| `opt_eight_hours` | otte timer |  |  |
+| `step_why_light_sun` | {sun_minutes} minutter og {sun_seconds} sekunder. Så når du ser Solen, ser du den, som den så ud for 8 minutter siden. |  |  |
+| `hint_light_sun` | Lys er det hurtigste, der findes, og Solen er 150 millioner kilometer væk. |  |  |
+| `q_light_moon` | Hvor lang tid er lyset fra Månen om at nå os: {first}, {second} eller {third}? |  |  |
+| `opt_one_second` | omkring et sekund |  |  |
+| `opt_one_minute` | et minut |  |  |
+| `opt_one_hour` | en time |  |  |
+| `step_why_light_moon` | Lidt over et sekund. Lyset kunne nå syv gange rundt om Jorden på det sekund. |  |  |
+| `hint_light_moon` | Månen er meget tættere på end Solen. |  |  |
+| `q_moon_distance` | Hvor langt væk er Månen: {first}, {second} eller {third}? |  |  |
+| `opt_km_384` | 384 kilometer |  |  |
+| `opt_km_384_thousand` | 384 tusind kilometer |  |  |
+| `opt_km_384_million` | 384 millioner kilometer |  |  |
+| `step_why_moon_distance` | Omkring 384 tusind kilometer. Der kunne ligge tredive Jorder på række mellem os og Månen. |  |  |
+| `hint_moon_distance` | Astronauterne var tre dage om at flyve derop. |  |  |
+| `q_sun_distance` | Hvor langt væk er Solen: {first}, {second} eller {third}? |  |  |
+| `opt_km_150_thousand` | 150 tusind kilometer |  |  |
+| `opt_km_150_million` | 150 millioner kilometer |  |  |
+| `opt_km_150_billion` | 150 milliarder kilometer |  |  |
+| `step_why_sun_distance` | Omkring 150 millioner kilometer. En flyvemaskine ville være omkring 20 år om at flyve derhen. |  |  |
+| `hint_sun_distance` | Den er omkring 400 gange så langt væk som Månen. |  |  |
+| `q_mars_age` | Et år på Mars varer næsten to af vores. Hvis du er {age} år på Jorden, hvor gammel er du så på Mars: {first}, {second} eller {third}? |  |  |
+| `step_why_mars_age` | Omkring {answer}. Mars er 687 dage om at komme rundt om Solen, så man har færre fødselsdage der. |  |  |
+| `hint_mars_age` | Et Mars-år er længere, så man har færre af dem. |  |  |
+| `close_how_big_1` | Rummet er stort – og vi er kun en lille del af det. |  |  |
+| `topic_which_planet` | hvilken planet |  |  |
+| `talk_which_planet_1` | Jeg tænker på en planet. Jeg giver dig et spor, og så gætter du, hvilken det er. |  |  |
+| `q_planet_red` | Denne planet ser rød ud, fordi dens jord er fuld af rust. Er det {first}, {second} eller {third}? |  |  |
+| `step_why_planet_red` | Det er Mars – den røde planet. |  |  |
+| `hint_planet_red` | Der kører robotter rundt på den. |  |  |
+| `q_planet_rings` | Denne planet har store, lyse ringe af is. Er det {first}, {second} eller {third}? |  |  |
+| `step_why_planet_rings` | Det er Saturn. De andre kæmper har også ringe, men Saturns er langt de største og klareste. |  |  |
+| `hint_planet_rings` | Det er den næststørste planet. |  |  |
+| `q_planet_biggest` | Det er den største planet af dem alle. Er det {first}, {second} eller {third}? |  |  |
+| `step_why_planet_biggest` | Det er Jupiter – alle de andre planeter kunne være inde i den. |  |  |
+| `hint_planet_biggest` | Det er en gaskæmpe, den femte fra Solen. |  |  |
+| `q_planet_home` | Denne planet har vand, luft – og dig! Er det {first}, {second} eller {third}? |  |  |
+| `step_why_planet_home` | Det er selvfølgelig Jorden. |  |  |
+| `hint_planet_home` | Kig ned. |  |  |
+| `q_planet_closest` | Denne planet er tættest på Solen. Er det {first}, {second} eller {third}? |  |  |
+| `step_why_planet_closest` | Det er Merkur – den mindste planet og den hurtigste rundt om Solen. |  |  |
+| `hint_planet_closest` | Det er den første i rækken. |  |  |
+| `q_planet_hottest` | Det er den varmeste planet – varm nok til at smelte bly. Er det {first}, {second} eller {third}? |  |  |
+| `step_why_planet_hottest` | Det er Venus. Dens tykke skyer holder på varmen, så den er endda varmere end Merkur. |  |  |
+| `hint_planet_hottest` | Det er den klareste planet på vores himmel. |  |  |
+| `q_planet_on_its_side` | Denne planet ligger ned på siden, mens den kører rundt om Solen. Er det {first}, {second} eller {third}? |  |  |
+| `step_why_planet_on_its_side` | Det er Uranus – nok fordi noget stort ramte den for længe siden. |  |  |
+| `hint_planet_on_its_side` | Det er en iskæmpe, den syvende fra Solen. |  |  |
+| `q_planet_farthest` | Denne planet er længst væk fra Solen. Er det {first}, {second} eller {third}? |  |  |
+| `step_why_planet_farthest` | Det er Neptun. Den er 165 år om at komme én gang rundt om Solen. |  |  |
+| `hint_planet_farthest` | Det er den sidste i rækken. |  |  |
+| `q_planet_backwards` | Denne planet drejer den anden vej rundt, så Solen står op i vest der. Er det {first}, {second} eller {third}? |  |  |
+| `step_why_planet_backwards` | Det er Venus – og den drejer så langsomt, at et døgn der er længere end dens år. |  |  |
+| `hint_planet_backwards` | Det er vores nabo, tættere på Solen. |  |  |
+| `q_planet_volcano` | Denne planet har solsystemets største vulkan, næsten tre gange så høj som Mount Everest. Er det {first}, {second} eller {third}? |  |  |
+| `step_why_planet_volcano` | Det er Mars. Vulkanen hedder Olympus Mons. |  |  |
+| `hint_planet_volcano` | Det er den røde planet. |  |  |
+| `q_planet_red_spot` | Denne planet har en storm, der er større end hele Jorden – en kæmpe rød plet. Er det {first}, {second} eller {third}? |  |  |
+| `step_why_planet_red_spot` | Det er Jupiter. Den store røde plet har raset i hundredvis af år. |  |  |
+| `hint_planet_red_spot` | Det er den største planet. |  |  |
+| `q_planet_short_year` | På denne planet varer et år kun 88 dage. Er det {first}, {second} eller {third}? |  |  |
+| `step_why_planet_short_year` | Det er Merkur – den er tættest på Solen, så dens tur rundt er den korteste. |  |  |
+| `hint_planet_short_year` | Tænk på den, der er tættest på Solen. |  |  |
+| `q_planet_windy` | Denne planet har solsystemets stærkeste vinde. Er det {first}, {second} eller {third}? |  |  |
+| `step_why_planet_windy` | Det er Neptun – vinden blæser med over 2.000 kilometer i timen der. |  |  |
+| `hint_planet_windy` | Det er planeten længst ude. |  |  |
+| `q_planet_would_float` | Denne planet er så let i forhold til sin størrelse, at den ville flyde i et kæmpe badekar. Er det {first}, {second} eller {third}? |  |  |
+| `step_why_planet_would_float` | Det er Saturn – den er lettere end vand i forhold til sin størrelse. |  |  |
+| `hint_planet_would_float` | Den har store ringe. |  |  |
+| `close_which_planet_1` | Godt gættet! Spørg mig "kan jeg se Jupiter i aften?", så kan du måske se en af dem i virkeligheden. |  |  |
 
 ## en-US
 
 | Nøgle | Tekst | Gennemset af | Dato |
 |---|---|---|---|
 | `subject` | Space Teacher |  |  |
-| `lessons_later` | My lessons about space aren't ready yet. But you can already ask me what's in the sky tonight, when the sun sets, when it's full moon, or when there are shooting stars. |  |  |
 | `title_no_place` | Where are you? |  |  |
 | `no_place` | I don't know where you are, so I can't work out your sky – the sky looks different from every place on Earth. Set your town in the control panel under Location, and then I can tell you. |  |  |
 | `clock_said` | {hour}:{mm} {ampm} |  |  |
@@ -407,3 +642,240 @@ Alle tekster på dansk og engelsk, én linje hver. Skriv dit navn, din rolle (as
 | `con_Cen` | Centaurus |  |  |
 | `con_Oph` | Ophiuchus |  |  |
 | `con_Cet` | Cetus |  |  |
+| `progress_none` | We haven't gone through anything about space yet, {name}. |  |  |
+| `progress_talked` | {name} and I have gone through {topics}. |  |  |
+| `topic_unknown` | I don't know that topic yet. I can teach {topics}. |  |  |
+| `questions_intro` | Now a few small questions. |  |  |
+| `chose_right` | Yes, that's right! |  |  |
+| `chose_other` | Not quite – here's how it is. |  |  |
+| `topic_day_night` | day and night |  |  |
+| `talk_day_night_1` | Every morning it looks as if the Sun comes up, and every evening as if it goes down. |  |  |
+| `talk_day_night_2` | But the Sun doesn't move round us. It's the Earth that spins, like a big, slow spinning top. |  |  |
+| `talk_day_night_3` | When your side of the Earth turns towards the Sun, it's day. When it turns away, it's night. |  |  |
+| `q_who_moves` | Does the Sun go round the Earth every day, or does the Earth spin? Is it {first} or {second}? |  |  |
+| `opt_earth_spins` | the Earth spins |  |  |
+| `opt_sun_moves` | the Sun goes round |  |  |
+| `step_why_who_moves` | The Earth spins. We can't feel it, because we spin along with it – just like you don't feel a train moving when it runs smoothly. |  |  |
+| `q_one_turn` | How long does it take the Earth to spin round once: {first} or {second}? |  |  |
+| `opt_one_day` | one day |  |  |
+| `opt_one_year` | one year |  |  |
+| `step_why_one_turn` | One turn takes one day – 24 hours. That's what a day is. A year is how long the Earth takes to go all the way round the Sun. |  |  |
+| `hint_day_night` | Think of what happens between one morning and the next. |  |  |
+| `close_day_night_1` | So the Sun stands still, and we're the ones spinning – all the time, also while you sleep. |  |  |
+| `topic_moon_phases` | the Moon's phases |  |  |
+| `talk_moon_phases_1` | The Moon doesn't shine by itself. It's a big, grey ball of rock that the Sun shines on. |  |  |
+| `talk_moon_phases_2` | The Moon goes round the Earth. On the way, we see more or less of the side the Sun lights up. |  |  |
+| `talk_moon_phases_3` | That's why the Moon grows from a thin crescent to a full moon, and then shrinks again. |  |  |
+| `q_moon_light` | Where does the moonlight come from: {first} or {second}? |  |  |
+| `opt_from_sun` | from the Sun |  |  |
+| `opt_own_light` | the Moon's own light |  |  |
+| `step_why_moon_light` | It's sunlight. The Moon works like a big mirror – a grey and dusty one – that sends a little of the Sun's light down to us. |  |  |
+| `q_full_to_full` | How long is it from one full moon to the next: {first} or {second}? |  |  |
+| `opt_about_month` | about a month |  |  |
+| `opt_one_week` | one week |  |  |
+| `step_why_full_to_full` | About a month – 29 and a half days. That's where the word month comes from: it's the Moon's time. |  |  |
+| `hint_moon_phases` | The word month has something to do with the Moon. |  |  |
+| `close_moon_phases_1` | Ask me tonight what the Moon looks like, and I'll tell you which phase it's in. |  |  |
+| `topic_planets_order` | the planets |  |  |
+| `talk_planets_order_1` | Eight planets go round the Sun. Here they are, from the one closest to the Sun: |  |  |
+| `talk_planets_order_2` | Mercury, Venus, the Earth, Mars – and then the big ones: Jupiter, Saturn, Uranus and Neptune. |  |  |
+| `talk_planets_order_3` | The first four are small and made of rock. The last four are giants made of gas and ice. |  |  |
+| `q_closest_planet` | Which planet is closest to the Sun: {first} or {second}? |  |  |
+| `step_why_closest_planet` | Mercury is closest. It goes round the Sun in only 88 days. Neptune is farthest out and takes 165 years. |  |  |
+| `q_our_planet` | Which planet do we live on: {first} or {second}? |  |  |
+| `step_why_our_planet` | We live on the Earth, the third planet from the Sun – not too hot and not too cold, with water and air. |  |  |
+| `hint_planets_order` | Mercury, Venus, the Earth, Mars … |  |  |
+| `close_planets_order_1` | Can you say them yourself? Mercury, Venus, the Earth, Mars, Jupiter, Saturn, Uranus, Neptune. |  |  |
+| `topic_stars_suns` | the stars |  |  |
+| `talk_stars_suns_1` | The stars are suns – just like our Sun, only so far away that they look like small dots. |  |  |
+| `talk_stars_suns_2` | Some are much bigger than the Sun, some smaller. The light from them has travelled for many years to reach your eyes. |  |  |
+| `talk_stars_suns_3` | In the north there's a star that stays in the same place all night: the North Star. The Big Dipper points at it. |  |  |
+| `q_what_star` | What is a star: {first} or {second}? |  |  |
+| `opt_far_sun` | a sun far away |  |  |
+| `opt_small_lamp` | a small lamp in the sky |  |  |
+| `step_why_what_star` | A star is a sun far away. The nearest star after the Sun is so far away that its light takes four years to get here. |  |  |
+| `q_north_star` | Does the North Star move across the sky during the night: {first} or {second}? |  |  |
+| `opt_stays` | it stays still |  |  |
+| `opt_moves` | it moves |  |  |
+| `step_why_north_star` | It stays still. It's right above the Earth's North Pole, so the whole sky seems to turn round it. |  |  |
+| `hint_stars_suns` | Our Sun is one of them. |  |  |
+| `close_stars_suns_1` | On a clear evening, look for the Big Dipper – then follow its two front stars up to the North Star. |  |  |
+| `topic_solar_system` | the solar system |  |  |
+| `talk_solar_system_1` | The solar system is the Sun and everything that goes round it: eight planets, their moons, and lots of smaller things. |  |  |
+| `talk_solar_system_2` | The four inner planets are rock. Jupiter, Saturn, Uranus and Neptune are giants of gas and ice, and all four have rings. |  |  |
+| `talk_solar_system_3` | Between Mars and Jupiter there are lots of rocks called asteroids. And far out there are comets: balls of ice and dust. |  |  |
+| `talk_solar_system_4` | When a comet comes close to the Sun, the ice heats up, and it gets a long, glowing tail. |  |  |
+| `q_jupiter_made` | What is Jupiter mostly made of: {first} or {second}? |  |  |
+| `opt_gas` | gas |  |  |
+| `opt_rock` | rock |  |  |
+| `step_why_jupiter_made` | Mostly gas – hydrogen and helium, like the Sun. You couldn't stand on Jupiter: there's nothing to stand on. |  |  |
+| `q_comet_tail` | What is a comet's tail: {first} or {second}? |  |  |
+| `opt_ice_dust` | ice and dust |  |  |
+| `opt_fire` | fire |  |  |
+| `step_why_comet_tail` | It's ice and dust that the Sun heats until it streams out. The tail always points away from the Sun. |  |  |
+| `hint_solar_system` | Think of the giant planets and the cold far out. |  |  |
+| `close_solar_system_1` | Try "which planet?" – I'll give you a clue, and you guess the planet. |  |  |
+| `topic_seasons` | the seasons |  |  |
+| `talk_seasons_1` | The Earth leans a little – it's tilted, like a spinning top that leans to one side. |  |  |
+| `talk_seasons_2` | In summer our half of the Earth leans towards the Sun. The Sun climbs high, the days are long, and it gets warm. |  |  |
+| `talk_seasons_3` | In winter our half leans away. The Sun stays low, and the days are short and cold. |  |  |
+| `q_why_summer` | Why is it summer: {first} or {second}? |  |  |
+| `opt_tilt` | the Earth leans towards the Sun |  |  |
+| `opt_closer` | the Earth is closer to the Sun |  |  |
+| `step_why_why_summer` | Because of the tilt. The Earth is actually a little closer to the Sun in January than in July. |  |  |
+| `q_south_summer` | Is it summer in Australia when it's winter in Denmark: {first} or {second}? |  |  |
+| `opt_true` | yes |  |  |
+| `opt_false` | no |  |  |
+| `step_why_south_summer` | Yes! When our half leans away from the Sun, the southern half leans towards it. In Australia, Christmas is in summer. |  |  |
+| `hint_seasons` | Think of how the Earth leans. |  |  |
+| `close_seasons_1` | The shortest day of the year is around the 21st of December, and the longest around the 21st of June. |  |  |
+| `topic_eclipses` | eclipses |  |  |
+| `talk_eclipses_1` | Sometimes the Sun, the Earth and the Moon stand exactly in a line. Then there's an eclipse. |  |  |
+| `talk_eclipses_2` | In an eclipse of the Moon, the Earth's shadow falls on the Moon, and it can turn dark red. |  |  |
+| `talk_eclipses_3` | In an eclipse of the Sun, the Moon slides in front of the Sun and covers it, a little or all of it. |  |  |
+| `q_lunar_when` | When can there be an eclipse of the Moon: at {first} or at {second}? |  |  |
+| `opt_full_moon` | full moon |  |  |
+| `opt_new_moon` | new moon |  |  |
+| `step_why_lunar_when` | At full moon – then the Earth is between the Sun and the Moon, so its shadow can reach the Moon. An eclipse of the Sun comes at new moon. |  |  |
+| `q_solar_look` | How can you look at an eclipse of the Sun: with {first} or with {second}? |  |  |
+| `opt_eclipse_glasses` | real eclipse glasses |  |  |
+| `opt_sunglasses` | sunglasses |  |  |
+| `step_why_solar_look` | Only with real eclipse glasses, or a pinhole viewer. Sunglasses don't protect your eyes – never look straight at the Sun. |  |  |
+| `hint_eclipses` | Where must the Earth be for its shadow to reach the Moon? |  |  |
+| `close_eclipses_1` | Ask me "when is the next eclipse?", and I'll tell you the next one you can see from here. |  |  |
+| `topic_shooting_stars` | shooting stars |  |  |
+| `talk_shooting_stars_1` | A shooting star isn't a star. It's a tiny grain of dust from space, often no bigger than a grain of sand. |  |  |
+| `talk_shooting_stars_2` | It hits the air so fast that it glows and burns up, high above us. |  |  |
+| `talk_shooting_stars_3` | When the Earth passes through a comet's trail of dust, there are lots at once: a meteor shower. |  |  |
+| `q_are_stars` | Is a shooting star a star: {first} or {second}? |  |  |
+| `opt_dust` | no, a grain of dust |  |  |
+| `opt_real_stars` | yes, a real star |  |  |
+| `step_why_are_stars` | It's a grain of dust. A real star is a sun, far bigger than the Earth – it can't fall down. |  |  |
+| `q_how_high` | How high up does a shooting star burn up: {first} or {second}? |  |  |
+| `opt_about_100_km` | about 100 kilometres up |  |  |
+| `opt_in_the_garden` | down in the garden |  |  |
+| `step_why_how_high` | About 100 kilometres up – much higher than aeroplanes fly. They almost never reach the ground. |  |  |
+| `hint_shooting_stars` | Think of how small it is. |  |  |
+| `close_shooting_stars_1` | Ask me "when are there shooting stars?", and I'll tell you the next big shower. |  |  |
+| `topic_constellations` | constellations |  |  |
+| `talk_constellations_1` | Long ago, people saw pictures in the stars: a bear, a hunter, a swan. We call them constellations. |  |  |
+| `talk_constellations_2` | Today there are 88 of them, and they cover the whole sky like the pieces of a puzzle. |  |  |
+| `talk_constellations_3` | In Danish, the seven bright stars of the Great Bear are called Karlsvognen – in English, the Big Dipper. |  |  |
+| `talk_constellations_4` | The stars in a constellation only look close together. Most of them are very far apart. |  |  |
+| `q_close_together` | Are the stars in a constellation close together: {first} or {second}? |  |  |
+| `opt_far_apart` | no, far apart |  |  |
+| `opt_close` | yes, close together |  |  |
+| `step_why_close_together` | They're far apart. They only seem close because we see them in the same direction. |  |  |
+| `q_find_north` | How do you find the North Star: with {first} or with {second}? |  |  |
+| `opt_pointer_stars` | the Big Dipper's two front stars |  |  |
+| `opt_brightest_star` | the brightest star in the sky |  |  |
+| `step_why_find_north` | Follow the Big Dipper's two front stars upwards. The North Star isn't the brightest star – but it's the one that stays still. |  |  |
+| `hint_constellations` | The Big Dipper can help you. |  |  |
+| `close_constellations_1` | Say "show me the star map", and I'll show you the constellations over you tonight. |  |  |
+| `topic_spaceflight` | spaceflight |  |  |
+| `talk_spaceflight_1` | To get into space, a rocket has to go very fast – about 28,000 kilometres an hour. |  |  |
+| `talk_spaceflight_2` | The International Space Station flies round the Earth about 400 kilometres up, with astronauts on board. |  |  |
+| `talk_spaceflight_3` | Nobody has been to Mars yet. But robots on wheels, called rovers, drive around there and send us pictures. |  |  |
+| `q_mars_drivers` | Who drives around on Mars: {first} or {second}? |  |  |
+| `opt_robots` | robots |  |  |
+| `opt_astronauts` | astronauts |  |  |
+| `step_why_mars_drivers` | Robots. People have walked on the Moon, but never on Mars – the trip would take more than half a year. |  |  |
+| `q_iss_round` | How long does the space station take to go round the Earth: {first} or {second}? |  |  |
+| `opt_ninety_minutes` | about an hour and a half |  |  |
+| `step_why_iss_round` | About an hour and a half. The astronauts see the Sun rise and set 16 times a day. |  |  |
+| `hint_spaceflight` | The space station goes very, very fast. |  |  |
+| `close_spaceflight_1` | Maybe one day someone from your class will fly to Mars. |  |  |
+| `topic_how_big` | how big and how far |  |  |
+| `talk_how_big_1` | Space is so big that it's hard to imagine. Let's try with some guesses. |  |  |
+| `talk_how_big_2` | I'll ask, and you choose one of three answers. |  |  |
+| `q_earths_in_sun` | How many Earths could fit inside the Sun: {first}, {second} or {third}? |  |  |
+| `opt_a_thousand` | a thousand |  |  |
+| `opt_a_million` | a million |  |  |
+| `opt_a_billion` | a billion |  |  |
+| `step_why_earths_in_sun` | About a million – 1.3 million, in fact. The Sun is {sun_wide} times as wide as the Earth. |  |  |
+| `hint_earths_in_sun` | The Sun is more than a hundred times as wide as the Earth. |  |  |
+| `q_jupiter_earths` | How many Earths could you lay side by side across Jupiter: {first}, {second} or {third}? |  |  |
+| `opt_two` | two |  |  |
+| `opt_eleven` | eleven |  |  |
+| `opt_a_hundred` | a hundred |  |  |
+| `step_why_jupiter_earths` | About {jupiter_wide}. Jupiter is the biggest planet – all the other planets could fit inside it. |  |  |
+| `hint_jupiter_earths` | Jupiter is big, but much smaller than the Sun. |  |  |
+| `q_walk_moon` | If you could walk to the Moon without stopping, how long would it take: {first}, {second} or {third}? |  |  |
+| `opt_nine_days` | nine days |  |  |
+| `opt_nine_years` | nine years |  |  |
+| `opt_nine_hundred_years` | nine hundred years |  |  |
+| `step_why_walk_moon` | About {walk_years} years, day and night. The Moon is 384,000 kilometres away. |  |  |
+| `hint_walk_moon` | It's very far – but not as far as the Sun. |  |  |
+| `q_light_sun` | How long does the Sun's light take to reach us: {first}, {second} or {third}? |  |  |
+| `opt_eight_seconds` | eight seconds |  |  |
+| `opt_eight_minutes` | eight minutes |  |  |
+| `opt_eight_hours` | eight hours |  |  |
+| `step_why_light_sun` | {sun_minutes} minutes and {sun_seconds} seconds. So when you see the Sun, you see it as it was 8 minutes ago. |  |  |
+| `hint_light_sun` | Light is the fastest thing there is, and the Sun is 150 million kilometres away. |  |  |
+| `q_light_moon` | How long does light take from the Moon to us: {first}, {second} or {third}? |  |  |
+| `opt_one_second` | about one second |  |  |
+| `opt_one_minute` | one minute |  |  |
+| `opt_one_hour` | one hour |  |  |
+| `step_why_light_moon` | A little more than one second. Light could go round the Earth seven times in that second. |  |  |
+| `hint_light_moon` | The Moon is much closer than the Sun. |  |  |
+| `q_moon_distance` | How far away is the Moon: {first}, {second} or {third}? |  |  |
+| `opt_km_384` | 384 kilometres |  |  |
+| `opt_km_384_thousand` | 384 thousand kilometres |  |  |
+| `opt_km_384_million` | 384 million kilometres |  |  |
+| `step_why_moon_distance` | About 384 thousand kilometres. Thirty Earths could fit in a row between us and the Moon. |  |  |
+| `hint_moon_distance` | Astronauts took three days to fly there. |  |  |
+| `q_sun_distance` | How far away is the Sun: {first}, {second} or {third}? |  |  |
+| `opt_km_150_thousand` | 150 thousand kilometres |  |  |
+| `opt_km_150_million` | 150 million kilometres |  |  |
+| `opt_km_150_billion` | 150 billion kilometres |  |  |
+| `step_why_sun_distance` | About 150 million kilometres. A plane would take about 20 years to fly there. |  |  |
+| `hint_sun_distance` | It's about 400 times as far as the Moon. |  |  |
+| `q_mars_age` | A year on Mars lasts almost two of ours. If you are {age} years old on Earth, how old are you on Mars: {first}, {second} or {third}? |  |  |
+| `step_why_mars_age` | About {answer}. Mars takes 687 days to go round the Sun, so you have fewer birthdays there. |  |  |
+| `hint_mars_age` | A Mars year is longer, so you have fewer of them. |  |  |
+| `close_how_big_1` | Space is big – and we're only a small part of it. |  |  |
+| `topic_which_planet` | which planet |  |  |
+| `talk_which_planet_1` | I'm thinking of a planet. I'll give you a clue, and you guess which one it is. |  |  |
+| `q_planet_red` | This planet looks red, because its ground is full of rust. Is it {first}, {second} or {third}? |  |  |
+| `step_why_planet_red` | It's Mars – the red planet. |  |  |
+| `hint_planet_red` | Robots drive around on it. |  |  |
+| `q_planet_rings` | This planet has big, bright rings of ice. Is it {first}, {second} or {third}? |  |  |
+| `step_why_planet_rings` | It's Saturn. The other giants have rings too, but Saturn's are by far the biggest and brightest. |  |  |
+| `hint_planet_rings` | It's the second biggest planet. |  |  |
+| `q_planet_biggest` | This is the biggest planet of all. Is it {first}, {second} or {third}? |  |  |
+| `step_why_planet_biggest` | It's Jupiter – all the other planets could fit inside it. |  |  |
+| `hint_planet_biggest` | It's a giant of gas, the fifth from the Sun. |  |  |
+| `q_planet_home` | This planet has water, air – and you! Is it {first}, {second} or {third}? |  |  |
+| `step_why_planet_home` | It's the Earth, of course. |  |  |
+| `hint_planet_home` | Look down. |  |  |
+| `q_planet_closest` | This planet is closest to the Sun. Is it {first}, {second} or {third}? |  |  |
+| `step_why_planet_closest` | It's Mercury – the smallest planet, and the fastest round the Sun. |  |  |
+| `hint_planet_closest` | It's the first in the row. |  |  |
+| `q_planet_hottest` | This is the hottest planet – hot enough to melt lead. Is it {first}, {second} or {third}? |  |  |
+| `step_why_planet_hottest` | It's Venus. Its thick clouds trap the heat, so it's even hotter than Mercury. |  |  |
+| `hint_planet_hottest` | It's the brightest planet in our sky. |  |  |
+| `q_planet_on_its_side` | This planet lies on its side as it goes round the Sun. Is it {first}, {second} or {third}? |  |  |
+| `step_why_planet_on_its_side` | It's Uranus – probably something big hit it long ago. |  |  |
+| `hint_planet_on_its_side` | It's an ice giant, the seventh from the Sun. |  |  |
+| `q_planet_farthest` | This planet is farthest from the Sun. Is it {first}, {second} or {third}? |  |  |
+| `step_why_planet_farthest` | It's Neptune. It takes 165 years to go round the Sun once. |  |  |
+| `hint_planet_farthest` | It's the last in the row. |  |  |
+| `q_planet_backwards` | This planet spins the other way round, so the Sun rises in the west there. Is it {first}, {second} or {third}? |  |  |
+| `step_why_planet_backwards` | It's Venus – and it spins so slowly that one day there is longer than its year. |  |  |
+| `hint_planet_backwards` | It's our neighbour, closer to the Sun. |  |  |
+| `q_planet_volcano` | This planet has the biggest volcano in the solar system, almost three times as high as Mount Everest. Is it {first}, {second} or {third}? |  |  |
+| `step_why_planet_volcano` | It's Mars. The volcano is called Olympus Mons. |  |  |
+| `hint_planet_volcano` | It's the red planet. |  |  |
+| `q_planet_red_spot` | This planet has a storm bigger than the whole Earth – a giant red spot. Is it {first}, {second} or {third}? |  |  |
+| `step_why_planet_red_spot` | It's Jupiter. The Great Red Spot has been raging for hundreds of years. |  |  |
+| `hint_planet_red_spot` | It's the biggest planet. |  |  |
+| `q_planet_short_year` | On this planet a year lasts only 88 days. Is it {first}, {second} or {third}? |  |  |
+| `step_why_planet_short_year` | It's Mercury – closest to the Sun, so its trip round is the shortest. |  |  |
+| `hint_planet_short_year` | Think of the one closest to the Sun. |  |  |
+| `q_planet_windy` | This planet has the strongest winds in the solar system. Is it {first}, {second} or {third}? |  |  |
+| `step_why_planet_windy` | It's Neptune – the winds there blow at more than 2,000 kilometres an hour. |  |  |
+| `hint_planet_windy` | It's the planet farthest out. |  |  |
+| `q_planet_would_float` | This planet is so light for its size that it would float in a giant bathtub. Is it {first}, {second} or {third}? |  |  |
+| `step_why_planet_would_float` | It's Saturn – it's lighter than water for its size. |  |  |
+| `hint_planet_would_float` | It has big rings. |  |  |
+| `close_which_planet_1` | Well guessed! Ask me "can I see Jupiter tonight?", and maybe you can see one of them for real. |  |  |

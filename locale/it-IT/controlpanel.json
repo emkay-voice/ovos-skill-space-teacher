@@ -24,7 +24,7 @@
  "teacher.calm": "Modalità calma",
  "teacher.calm.hint": "Modalità calma sì o no per questo profilo",
  "space.title": "Insegnante dello spazio",
- "space.intro": "Il cielo dove sei. Chiedi «cosa posso vedere in cielo stasera?», «a che ora tramonta il sole?», «quando c'è la luna piena?», «posso vedere Giove stasera?», «quando ci sono le stelle cadenti?» o «quando è la prossima eclissi?». Tutto viene calcolato su questo dispositivo per il suo luogo e l'ora attuale – niente viene preso da internet. Più avanti arriveranno lezioni sui pianeti, le stelle e l'universo, e una mappa del cielo.",
+ "space.intro": "Il cielo dove sei. Chiedi «cosa posso vedere in cielo stasera?», «a che ora tramonta il sole?», «quando c'è la luna piena?», «posso vedere Giove stasera?», «quando ci sono le stelle cadenti?» o «quando è la prossima eclissi?». Tutto viene calcolato su questo dispositivo per il suo luogo e l'ora attuale – niente viene preso da internet. Di' «mostrami la mappa del cielo» per vedere il cielo sopra di te, e «insegnami lo spazio» per lezioni e piccoli indovinelli sul giorno e la notte, la Luna, i pianeti, le stelle e quanto è grande tutto.",
  "space.not_reviewed": "I testi non sono ancora stati letti da un astronomo o da un insegnante di scienze, e 12 delle 14 lingue sono tradotte automaticamente. È una versione alfa: leggi la guida e dicci se qualcosa non va. Lo store di Emkay la segna come non rivista.",
  "space.place": "Il luogo è la posizione di questo dispositivo (Posizione nelle impostazioni). Senza posizione – o con quella predefinita di OpenVoiceOS, Lawrence in Kansas, che nessuno ha scelto – l'insegnante dice che non sa dove sei, invece di rispondere per il cielo sbagliato. Non viene conservato nulla su dove abiti o guardi."
 }

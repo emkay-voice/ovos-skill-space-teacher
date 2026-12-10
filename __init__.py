@@ -1,36 +1,43 @@
 """Space Teacher: the sky where you are – the Sun, the Moon, the planets,
-shooting stars and eclipses – and, later, lessons about the universe.
+shooting stars and eclipses – the star map, and lessons about space.
 
-Milestone 1 (claude/space-teacher-plan.md) is the everyday part: "what can I
-see in the sky tonight?", "when does the sun set?", "when is it full moon?",
-"can I see Jupiter tonight?", "when are there shooting stars?", "when is the
-next eclipse?". Everything is worked out on the device for the place and the
-time (sky.py, with Astronomy Engine) – no network, so it works in Emkay
-Light and offline.
+The everyday part: "what can I see in the sky tonight?", "when does the sun
+set?", "when is it full moon?", "can I see Jupiter tonight?", "when are there
+shooting stars?", "when is the next eclipse?". Everything is worked out on the
+device for the place and the time (sky.py, with Astronomy Engine) – no
+network, so it works in Emkay Light and offline. "Show me the star map" draws
+the sky over you (starmap.py, board.py).
+
+The lessons are talks with small questions, by level (engines/): level 1 for
+the youngest, level 2 for the older children, plus the games "How big? How
+far?" and "Which planet?".
 
 The place is ``location`` in mycroft.conf. When there is none, or it is
 OpenVoiceOS' default (Lawrence, Kansas – nobody chose it), the teacher says
 so and how to set it, instead of answering for the wrong sky.
 
 Built on ovos-teacher-core: the learners, the listening, the screen, the
-safety layer and answering in OVOS' common query. The lessons (levels 1–4)
-come in later milestones; until then "teach me about space" says what can
-be asked already.
+safety layer and answering in OVOS' common query.
 """
 import datetime as dt
+import random
 import re
 import time
 from os.path import dirname, join
 from typing import List, Optional, Tuple
 
+from ovos_teacher_core import report
 from ovos_teacher_core.care import is_ovos_default
+from ovos_teacher_core.engine import CHOICE
+from ovos_teacher_core.lesson import Talk
 from ovos_teacher_core.progress import TopicsProgress
-from ovos_teacher_core.skill import TeacherSkill
+from ovos_teacher_core.skill import TeacherSkill, default_parse
 from ovos_teacher_core.speech import Renderer, Said
 from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
 
 from . import board, sky, starmap
+from .engines import ASK, ORDER, TOPICS, all_engines, level_for
 
 #: the questions, most particular first: the first whose phrases are in the
 #: sentence answers it ("when is the next full moon" is about the full moon,
@@ -92,10 +99,7 @@ class SpaceTeacherSkill(TeacherSkill):
         return join(dirname(__file__), "locale")
 
     def make_engines(self):
-        return []                   # the lessons come in milestone 3
-
-    def announced_engines(self):
-        return []
+        return all_engines()
 
     def make_progress(self, path, owner):
         # only "topic gone through" – nothing about where the learner lives or looks
@@ -149,7 +153,7 @@ class SpaceTeacherSkill(TeacherSkill):
     FIELD_WORDS = {"planet": "name_", "dir": "dir_", "best_dir": "dir_", "height": "height_",
                    "shower": "shower_", "at_start": "", "con": "con_"}
 
-    def say_value(self, value, field, lang):
+    def _sky_value(self, value, field, lang):
         if isinstance(value, str):
             prefix = self.FIELD_WORDS.get(field.lower())
             if prefix is not None and self._words(lang).has(prefix + value):
@@ -621,25 +625,127 @@ class SpaceTeacherSkill(TeacherSkill):
             self.show_board(data["board"])
         super().handle_question_action(message)
 
-    # ---- lessons: later milestones --------------------------------------------------------------
-    def _later(self, message=None):
-        self._say("lessons_later")
+    # ---- the lessons: talks (milestone 3) -----------------------------------------------
+    def say_value(self, value, field, lang):
+        """Choices are said by their own words (opt_<choice>), planets by their
+        names; the rest as the sky answers say them."""
+        if field in ("first", "second", "third", "answer") and isinstance(value, str):
+            words = self._words(lang)
+            for key in ("opt_" + value, "name_" + value):
+                if words.has(key):
+                    return words.line(key)
+        return self._sky_value(value, field, lang)
 
-    handle_lesson = handle_explain = handle_quick = handle_quiz = handle_demo = _later
+    def parse_answer(self, utterance, problem, lang):
+        """One of the choices, by its own words or a planet's name – the
+        longest phrase wins; a number for "how old on Mars"."""
+        if problem is None or problem.kind != CHOICE:
+            return default_parse(utterance, problem, lang)
+        said = _norm(utterance)
+        found = sorted(((max(self._found(said, "opt_" + str(c), lang), self._found(said, "name_" + str(c), lang)), c)
+                        for c in problem.choices), key=lambda x: -x[0])
+        if found[0][0] and found[0][0] != found[1][0]:
+            return found[0][1]
+        number = default_parse(utterance, None, lang)
+        return number if number in problem.choices else None
 
-    def handle_progress(self, message):
-        self._say("lessons_later")
+    def _covered(self, learner: dict) -> dict:
+        return (learner or {}).get("teachers", {}).get(self.teacher_id, {})
 
+    def covered(self, learner: dict, topic: str):
+        """The one thing kept: that ``topic`` was gone through, and when."""
+        self.progress.covered(learner, self.teacher_id, topic)
+        self.progress.save()
+
+    def choose(self, learner: dict):
+        """No topic asked for: the first of the learner's level not gone through
+        yet, else the first of the level."""
+        mine = ORDER[level_for(learner.get("grade"))]
+        done = self._covered(learner)
+        left = [t for t in mine if t not in done]
+        return (left or mine)[0], None, "lesson"
+
+    def talk_questions(self, eid: str, learner: dict):
+        """An engine's questions for one talk: ASK of them, from the learner's level."""
+        if eid not in ASK:
+            return None
+        e = self.engines[eid]
+        lvl = e.levels[min(level_for(learner.get("grade")), len(e.levels)) - 1]
+        rng = random.Random()
+        items = rng.sample(lvl.params["questions"], min(ASK[eid], len(lvl.params["questions"])))
+        return [e.problem(i, rng) for i in items]
+
+    def start_talk(self, learner: dict, eid: str):
+        self.run(Talk(self._teacher(), learner, eid, covered=self.covered,
+                      questions=self.talk_questions(eid, learner)))
+
+    def _talk(self, message):
+        learner = self._learner()
+        if not learner:
+            return
+        utterance = message.data.get("utterance", "")
+        topic = message.data.get("topic") or ""
+        eid = self.engine_for(topic, learner) if topic else None
+        eid = eid or self.engine_for(utterance, learner)
+        if topic and not eid:
+            self._say("topic_unknown", {"topics": self._topics()})
+            return
+        self.start_talk(learner, eid or self.choose(learner)[0])
+
+    def handle_lesson(self, message):
+        self._talk(message)
+
+    def handle_explain(self, message):
+        self._talk(message)
+
+    def handle_quick(self, message):
+        self._talk(message)
+
+    def handle_quiz(self, message):
+        self._talk(message)
+
+    # ---- what a grown-up sees: only the topics gone through ------------------------------
     def section(self, learner) -> dict:
         r = self._teacher().renderer
+        done = self._covered(learner)
+        topics = [{"title": r.line(f"topic_{t}"), "step": 1, "steps": 1, "full": True,
+                   "last_seen": done[t].get("covered_at")} for t in TOPICS if t in done]
         return {"teacher": self.teacher_id, "title": r.line("subject"), "made": int(time.time()),
-                "grade": learner.get("grade"), "topics": []}
+                "grade": learner.get("grade"), "topics": topics}
+
+    def handle_progress(self, message):
+        learner = self._learner(ask=False)
+        if not learner:
+            self._say("progress_nobody")
+            return
+        r = self._teacher().renderer
+        done = [r.line(f"topic_{t}") for t in TOPICS if t in self._covered(learner)]
+        if not done:
+            self._say("progress_none", {"name": learner["name"]})
+            return
+        self._say("progress_talked", {"name": learner["name"], "topics": r.join(done)})
 
     def handle_panel_learners(self, message):
         r = self._teacher().renderer
-        rows = [{"name": ln["name"], "grade": r.line(f'grade_{ln["grade"]}'), "topics": "", "totals": ""}
-                for ln in (self.progress.learner(n) for n in self.progress.names()) if ln]
+        rows = []
+        for name in self.progress.names():
+            ln = self.progress.learner(name)
+            done = [r.line(f"topic_{t}") for t in TOPICS if t in self._covered(ln)]
+            rows.append({"name": ln["name"], "grade": r.line(f'grade_{ln["grade"]}'), "topics": ", ".join(done),
+                         "totals": ""})
         self.bus.emit(message.response({"items": rows}))
+
+    def handle_panel_report(self, message):
+        # one PDF: the same section the staff room shows – the topics gone through
+        import base64
+        r = self._teacher().renderer
+        name = (message.data or {}).get("name")
+        names = [name] if name else self.progress.names()
+        learners = [ln for ln in (self.progress.learner(n) for n in names) if ln]
+        data = report.staffroom_pdf([{**ln, "sections": {self.teacher_id: self.section(ln)}}
+                                     for ln in learners], r)
+        file = "-".join(x for x in (r.line("subject"), learners[0]["name"] if name and learners else "") if x)
+        self.bus.emit(message.response({"pdf": base64.b64encode(data).decode("ascii"), "file": file or "report"}))
 
 
 __all__ = ["SpaceTeacherSkill"]

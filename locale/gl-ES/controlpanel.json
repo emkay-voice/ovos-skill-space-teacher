@@ -24,7 +24,7 @@
  "teacher.calm": "Modo tranquilo",
  "teacher.calm.hint": "Modo tranquilo si ou non para este perfil",
  "space.title": "Profesor do espazo",
- "space.intro": "O ceo onde estás. Pregunta «que podo ver no ceo esta noite?», «a que hora se pon o sol?», «cando hai lúa chea?», «podo ver Xúpiter esta noite?», «cando hai estrelas fugaces?» ou «cando é a próxima eclipse?». Todo se calcula neste dispositivo para o seu lugar e a hora de agora – non se descarga nada de internet. Máis adiante chegarán leccións sobre os planetas, as estrelas e o universo, e un mapa do ceo.",
+ "space.intro": "O ceo onde estás. Pregunta «que podo ver no ceo esta noite?», «a que hora se pon o sol?», «cando hai lúa chea?», «podo ver Xúpiter esta noite?», «cando hai estrelas fugaces?» ou «cando é a próxima eclipse?». Todo se calcula neste dispositivo para o seu lugar e a hora de agora – non se descarga nada de internet. Di «ensíname o mapa do ceo» para ver o ceo que tes enriba, e «ensíname sobre o espazo» para leccións e pequenas adiviñas sobre o día e a noite, a Lúa, os planetas, as estrelas e o grande que é todo.",
  "space.not_reviewed": "Os textos aínda non os leu ningún astrónomo nin ningún profesor de ciencias, e 12 dos 14 idiomas son tradución automática. É unha versión alfa: le a guía e avísanos se algo está mal. A tenda de Emkay márcaa como non revisada.",
  "space.place": "O lugar é a localización deste dispositivo (Localización nos axustes). Sen localización – ou coa predeterminada de OpenVoiceOS, Lawrence en Kansas, que ninguén escolleu – o profesor di que non sabe onde estás, en vez de responder para o ceo equivocado. Non se garda nada sobre onde vives ou miras."
 }

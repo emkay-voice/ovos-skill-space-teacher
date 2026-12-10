@@ -113,6 +113,13 @@ def skill(tmp_path, monkeypatch):
     s.speak = lambda text, *a, **k: s.said.append(text)
     s.show_board = lambda b: s.boards.append(b)
     s.answers = []
+
+    def get_response(dialog=None, *a, **k):
+        s.said.append(dialog)
+        return s.answers.pop(0) if s.answers else None
+    s.get_response = get_response
+    s.wait_for_answer = lambda: s.answers.pop(0) if s.answers else None
+    s.gui = None
     s.ask_yesno = lambda prompt, *a, **k: (s.said.append(prompt), s.answers.pop(0) if s.answers else "no")[1]
     yield s
     s.shutdown()
@@ -232,9 +239,50 @@ def test_intents(skill):
     assert skill.said and "Månen" in skill.said[0]
 
 
-def test_lessons_are_coming(skill):
-    skill.handle_lesson(Message("x", {"utterance": "lær mig om rummet"}))
-    assert skill.said == [skill._teacher().renderer.line("lessons_later")]
+# ---- the lessons (milestone 3) ------------------------------------------------------------
+
+def _talk(skill, topic, answers):
+    skill.answers = list(answers)
+    skill.handle_lesson(Message("x", {"utterance": f"lær mig om {topic}", "topic": topic}))
+    return " ".join(t for t in skill.said if t)
+
+
+def test_the_engines_and_their_texts():
+    from ovos_teacher_core.testing import check_dialogs, check_engine
+    from ovos_skill_space_teacher.engines import all_engines
+    for e in all_engines():
+        assert check_engine(e, seeds=30) == [], e.id
+    assert check_dialogs(all_engines(), LOCALE, LANGS) == []
+
+
+def test_a_talk_keeps_only_that_it_was_gone_through(skill, tmp_path):
+    text = _talk(skill, "månens faser", ["jeg hedder Sofie", "jeg er seks år", "den første", "ved ikke"])
+    assert "Månen lyser ikke selv" in text and "29 en halv dag" in text
+    data = json.loads((tmp_path / "learners.json").read_text(encoding="utf-8"))
+    mine = data["learners"]["sofie"]["teachers"]["space"]
+    assert list(mine) == ["moon_phases"] and list(mine["moon_phases"]) == ["covered_at"]
+
+
+def test_which_planet_hears_the_planets(skill):
+    text = _talk(skill, "hvilken planet", ["jeg hedder Ida", "jeg er syv år", "den første", "den anden", "den tredje",
+                                                   "den første"])
+    assert text.count("Det er ") >= 4 and "Tak fordi du talte med mig, Ida" in text
+
+
+def test_how_big_with_numbers_and_mars_age(skill):
+    from ovos_skill_space_teacher.engines import HowBig
+    import random
+    p = HowBig().problem("mars_age", random.Random(3))
+    assert p.answer == round(p.data["age"] / 1.88) and p.answer in p.choices
+    assert skill.parse_answer(f"omkring {p.answer}", p, "da-DK") == p.answer
+    text = _talk(skill, "hvor stort", ["jeg hedder Ida", "jeg er syv år", "en million", "elleve", "ni år"])
+    assert "Solen er 109 gange så bred som Jorden" in text or "elleve" in text
+
+
+def test_the_first_lesson_is_day_and_night_for_the_youngest(skill):
+    learner = {"name": "Bo", "grade": "p4"}
+    assert skill.choose(learner)[0] == "day_night"
+    assert skill.choose({"name": "Liv", "grade": "g5"})[0] == "solar_system"
 
 
 # ---- the texts ------------------------------------------------------------------------
@@ -271,7 +319,12 @@ def test_the_golden_utterances_are_understood(skill, lang):
         rows = [json.loads(line) for line in f if line.strip()]
     assert rows
     for row in rows:
-        assert skill.what(row["utterance"]), (lang, row["utterance"])
+        if row["intent_label"] in ("lesson.intent", "progress.intent"):
+            # lessons are intents, not questions about the sky: the sentence is in the intent file
+            with open(join(ROOT, "locale", lang, row["intent_label"]), encoding="utf-8") as f:
+                assert row["utterance"] in [line.strip().lower() for line in f], (lang, row["utterance"])
+        else:
+            assert skill.what(row["utterance"]), (lang, row["utterance"])
 
 
 # ---- the star map (milestone 2) --------------------------------------------------------
