@@ -623,6 +623,15 @@ Every text in Danish and English, one line each. Write your name, your role (ast
 | `picture_by` | Billede: {credit} |  |  |
 | `calm_start` | Her er himlen over dig lige nu. Den drejer langsomt, ligesom den rigtige. Sig stop, når du vil have den væk. |  |  |
 | `calm_no_screen` | Stjernehimlen skal bruge en skærm, og den her enhed har ikke nogen. |  |  |
+| `title_iss` | Rumstationen |  |  |
+| `iss_off` | Jeg kan finde Den Internationale Rumstation, men så skal jeg hente dens bane fra internettet én gang om dagen, og det er slået fra. En voksen kan slå det til i kontrolpanelet under Rumlæreren. |  |  |
+| `iss_no_orbit` | Jeg kunne ikke hente rumstationens bane lige nu – måske er der ikke noget internet. Prøv igen senere. |  |  |
+| `iss_none` | Du kan ikke se rumstationen herfra de næste {days} dage: den flyver over, mens det er lyst, eller mens den er i Jordens skygge. Spørg mig igen om et par dage. |  |  |
+| `iss_pass` | Du kan se Den Internationale Rumstation klokken {time} {day}. |  |  |
+| `iss_path` | Den dukker op mod {from_dir}, flyver {height} hen over himlen og forsvinder mod {to_dir}. Det tager omkring {length}. |  |  |
+| `iss_look` | Den ligner en klar stjerne, der bevæger sig roligt hen over himlen – den blinker ikke. Der bor astronauter om bord. |  |  |
+| `iss_more` | Den flyver over {n} gange mere de næste {days} dage. |  |  |
+| `iss_one_more` | Den flyver over én gang mere de næste {days} dage. |  |  |
 
 ## en-US
 
@@ -1245,3 +1254,12 @@ Every text in Danish and English, one line each. Write your name, your role (ast
 | `picture_by` | Picture: {credit} |  |  |
 | `calm_start` | Here is the sky over you right now. It turns slowly, just like the real one. Say stop when you want it gone. |  |  |
 | `calm_no_screen` | The starry sky needs a screen, and this device hasn't got one. |  |  |
+| `title_iss` | The space station |  |  |
+| `iss_off` | I can find the International Space Station, but I need to fetch its orbit from the internet once a day, and that is turned off. A grown-up can turn it on in the control panel, under the Space Teacher. |  |  |
+| `iss_no_orbit` | I couldn't fetch the space station's orbit just now – there may be no internet. Try again later. |  |  |
+| `iss_none` | You can't see the space station from here in the next {days} days: it passes over in daylight or in the Earth's shadow. Ask me again in a few days. |  |  |
+| `iss_pass` | You can see the International Space Station at {time} {day}. |  |  |
+| `iss_path` | It comes up in the {from_dir}, flies {height} across the sky and disappears in the {to_dir}. It takes about {length}. |  |  |
+| `iss_look` | It looks like a bright star moving steadily across the sky – it doesn't blink. Astronauts live on board. |  |  |
+| `iss_more` | It passes over {n} more times in the next {days} days. |  |  |
+| `iss_one_more` | It passes over once more in the next {days} days. |  |  |

@@ -7,6 +7,9 @@
 {"utterance": "zer aurki dezaket zeruan gaur gauean", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "goazen kanpora zeruan zerbait aurkitzera", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "lagundu zeruan zerbait aurkitzen", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "noiz ikus dezaket espazio-estazioa", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
+{"utterance": "noiz pasatzen da espazio-estazioa", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
+{"utterance": "ikus dezaket espazio-estazioa gaur gauean", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
 {"utterance": "irakatsi espazioari buruz", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "irakatsi astronomia", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "hasi espazioko irakaslea", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}

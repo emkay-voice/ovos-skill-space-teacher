@@ -7,6 +7,9 @@
 {"utterance": "wat kan ik vanavond aan de hemel vinden", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "laten we naar buiten gaan en iets aan de hemel zoeken", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "help me iets aan de hemel te vinden", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "wanneer kan ik het ruimtestation zien", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
+{"utterance": "wanneer komt het ruimtestation over", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
+{"utterance": "kan ik vanavond het ruimtestation zien", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
 {"utterance": "leer me over de ruimte", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "leer me sterrenkunde", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "start de ruimteleraar", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}

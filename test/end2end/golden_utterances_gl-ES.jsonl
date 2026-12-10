@@ -7,6 +7,9 @@
 {"utterance": "que podo atopar no ceo esta noite", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "imos saír a buscar algo no ceo", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "axúdame a atopar algo no ceo", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "cando podo ver a estación espacial", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
+{"utterance": "cando pasa a estación espacial", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
+{"utterance": "podo ver a estación espacial esta noite", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
 {"utterance": "ensíname sobre o espazo", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "ensíname astronomía", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "comeza o profesor do espazo", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}

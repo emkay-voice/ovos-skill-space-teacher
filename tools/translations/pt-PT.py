@@ -1200,3 +1200,19 @@ TJ.update({
  "calm_no_screen": "O céu estrelado precisa de um ecrã, e este aparelho não tem."
 })
 F.update({"calm.intent": ["mostra-me o céu estrelado", "mostra o céu noturno", "céu estrelado", "põe as estrelas no ecrã"]})
+
+
+# Milestone 5: the space station – machine translated from English, not reviewed
+TJ.update({
+ "title_iss": "A estação espacial",
+ "iss_off": "Consigo encontrar a Estação Espacial Internacional, mas para isso tenho de ir buscar a sua órbita à internet uma vez por dia, e isso está desligado. Um adulto pode ligá-lo no painel de controlo, no professor do espaço.",
+ "iss_no_orbit": "Não consegui ir buscar a órbita da estação espacial agora – talvez não haja internet. Tenta mais tarde.",
+ "iss_none": "Nos próximos {days} dias não se vê a estação espacial daqui: passa de dia ou na sombra da Terra. Volta a perguntar-me daqui a uns dias.",
+ "iss_pass": "Podes ver a Estação Espacial Internacional às {time} {day}.",
+ "iss_path": "Aparece {from_dir}, atravessa o céu {height} e desaparece {to_dir}. Demora cerca de {length}.",
+ "iss_look": "Parece uma estrela brilhante a mover-se calmamente pelo céu – não pisca. Vivem astronautas a bordo.",
+ "iss_more": "Passa mais {n} vezes nos próximos {days} dias."
+})
+F.update({"q_iss.voc": ["estação espacial", "a estação espacial", "a iss", "iss", "quando posso ver a estação espacial", "quando passa a estação espacial", "consigo ver a estação espacial esta noite", "onde está a estação espacial"], "iss.intent": ["quando posso ver a estação espacial", "quando passa a estação espacial", "consigo ver a estação espacial esta noite", "onde está a estação espacial"]})
+PANEL.update({"space.iss": "A Estação Espacial Internacional", "space.iss.hint": "Encontrar as passagens da estação espacial. Vai buscar a órbita da estação ao CelesTrak (celestrak.org) uma vez por dia – não é enviado nada sobre este aparelho nem o local – e o pedido aparece no registo de rede. Desligado de início."})
+TJ["iss_one_more"] = "Passa mais uma vez nos próximos {days} dias."

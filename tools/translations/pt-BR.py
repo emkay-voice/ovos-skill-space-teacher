@@ -467,3 +467,19 @@ TJ.update({
  "calm_no_screen": "O céu estrelado precisa de uma tela, e este aparelho não tem."
 })
 F.update({"calm.intent": ["me mostra o céu estrelado", "mostra o céu noturno", "céu estrelado", "coloca as estrelas na tela"]})
+
+
+# Milestone 5: the space station – machine translated from English, not reviewed
+TJ.update({
+ "title_iss": "A estação espacial",
+ "iss_off": "Eu consigo encontrar a Estação Espacial Internacional, mas para isso preciso baixar a órbita dela da internet uma vez por dia, e isso está desligado. Um adulto pode ligar no painel de controle, no professor do espaço.",
+ "iss_no_orbit": "Não consegui baixar a órbita da estação espacial agora – talvez não tenha internet. Tente mais tarde.",
+ "iss_none": "Nos próximos {days} dias não dá para ver a estação espacial daqui: ela passa de dia ou na sombra da Terra. Me pergunte de novo daqui a uns dias.",
+ "iss_pass": "Você pode ver a Estação Espacial Internacional às {time} {day}.",
+ "iss_path": "Ela aparece {from_dir}, atravessa o céu {height} e some {to_dir}. Leva cerca de {length}.",
+ "iss_look": "Ela parece uma estrela brilhante se movendo devagar pelo céu – não pisca. Moram astronautas a bordo.",
+ "iss_more": "Ela passa mais {n} vezes nos próximos {days} dias."
+})
+F.update({"q_iss.voc": ["estação espacial", "a estação espacial", "a iss", "iss", "quando eu posso ver a estação espacial", "quando passa a estação espacial", "dá para ver a estação espacial hoje à noite", "onde está a estação espacial"], "iss.intent": ["quando eu posso ver a estação espacial", "quando passa a estação espacial", "dá para ver a estação espacial hoje à noite", "onde está a estação espacial"]})
+PANEL.update({"space.iss": "A Estação Espacial Internacional", "space.iss.hint": "Encontrar as passagens da estação espacial. Baixa a órbita da estação do CelesTrak (celestrak.org) uma vez por dia – nada sobre este aparelho ou o local é enviado – e o pedido aparece no registro de rede. Desligado no início."})
+TJ["iss_one_more"] = "Ela passa mais uma vez nos próximos {days} dias."

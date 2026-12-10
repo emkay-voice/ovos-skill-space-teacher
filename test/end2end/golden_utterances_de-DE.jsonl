@@ -7,6 +7,9 @@
 {"utterance": "was kann ich heute abend am himmel finden", "lang": "de-DE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "lass uns rausgehen und etwas am himmel finden", "lang": "de-DE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "hilf mir etwas am himmel zu finden", "lang": "de-DE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "wann kann ich die raumstation sehen", "lang": "de-DE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
+{"utterance": "wann fliegt die iss vorbei", "lang": "de-DE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
+{"utterance": "kann ich heute abend die raumstation sehen", "lang": "de-DE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
 {"utterance": "bring mir den weltraum bei", "lang": "de-DE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "bring mir astronomie bei", "lang": "de-DE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "starte den weltraumlehrer", "lang": "de-DE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}

@@ -616,5 +616,14 @@
  "picture_earth_mars": "Hier sind die Erde und der Mars nebeneinander, im selben Maßstab. Der Mars ist etwa halb so breit.",
  "picture_by": "Bild: {credit}",
  "calm_start": "Hier ist der Himmel über dir, genau jetzt. Er dreht sich langsam, wie der echte. Sag Stopp, wenn er weg soll.",
- "calm_no_screen": "Der Sternenhimmel braucht einen Bildschirm, und dieses Gerät hat keinen."
+ "calm_no_screen": "Der Sternenhimmel braucht einen Bildschirm, und dieses Gerät hat keinen.",
+ "title_iss": "Die Raumstation",
+ "iss_off": "Ich kann die Internationale Raumstation finden, aber dafür muss ich einmal am Tag ihre Bahn aus dem Internet holen, und das ist ausgeschaltet. Ein Erwachsener kann es im Kontrollzentrum beim Weltraumlehrer einschalten.",
+ "iss_no_orbit": "Ich konnte die Bahn der Raumstation gerade nicht holen – vielleicht gibt es kein Internet. Versuch es später noch einmal.",
+ "iss_none": "Von hier aus kannst du die Raumstation in den nächsten {days} Tagen nicht sehen: Sie fliegt bei Tageslicht oder im Erdschatten vorbei. Frag mich in ein paar Tagen wieder.",
+ "iss_pass": "Du kannst die Internationale Raumstation {day} um {time} sehen.",
+ "iss_path": "Sie taucht im {from_dir} auf, fliegt {height} über den Himmel und verschwindet im {to_dir}. Das dauert etwa {length}.",
+ "iss_look": "Sie sieht aus wie ein heller Stern, der ruhig über den Himmel zieht – sie blinkt nicht. An Bord wohnen Astronauten.",
+ "iss_more": "In den nächsten {days} Tagen fliegt sie noch {n}-mal vorbei.",
+ "iss_one_more": "In den nächsten {days} Tagen fliegt sie noch einmal vorbei."
 }

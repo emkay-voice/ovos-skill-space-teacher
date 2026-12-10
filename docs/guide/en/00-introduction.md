@@ -9,7 +9,7 @@ ovos-teacher-core and works on any OpenVoiceOS. It isn't meant to set lots
 of school exercises. It tells you about the sky – above all *your* sky,
 tonight, where you live.
 
-## What it can do now (milestones 1–4)
+## What it can do now (all five milestones)
 
 - **"What can I see in the sky tonight?"** – when it gets dark, the Moon's
   phase and whether it is up, which planets you can see with your own eyes
@@ -86,9 +86,15 @@ the Moon and the planets – and turns it with the real sky until you say stop.
 when it's dark – the Moon, the brightest planet, an easy constellation – says
 where to look, asks "did you find it?" and gives a hint if not.
 
-## What comes next
+## The International Space Station
 
-5. The International Space Station (optional, needs the network).
+"When can I see the space station?" says when it next flies over where you
+can see it – high enough, lit by the Sun, while your sky is dark – where it
+comes up and disappears, and how high it goes. It is the only part that
+needs the network, so it is off until a grown-up turns it on in the control
+panel. Then the station's orbit is fetched from CelesTrak at most once a day;
+nothing about the device or the place is sent, and the request shows in the
+network log.
 
 ## What it isn't
 

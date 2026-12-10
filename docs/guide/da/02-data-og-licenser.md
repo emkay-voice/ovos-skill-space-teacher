@@ -11,7 +11,7 @@ Rumlæreren er Apache-2.0. Alt, den bruger, skal kunne stå sammen med det.
 | Galakser, tåger og stjernehobe (senere) | OpenNGC | CC BY-SA 4.0 | **Kun** i en separat datapakke med sin egen licens og kredit |
 | Stjernebillede-linjer (milepæl 2) ✅ | Tegnet selv mellem stjernerne ud fra deres Bayer-navne – 30 kendte figurer, alle dyrekredsens 12 | – | `constellations.py`. Hvilket stjernebillede et punkt ligger i, kommer fra IAU-grænserne i Astronomy Engine |
 | Billeder (milepæl 4) ✅ | NASA og NASA/JPL-Caltech: Jorden fra Apollo 17, Earthrise, Pale Blue Dot, Jorden og Mars | Ikke ophavsretligt beskyttet til undervisning; krediteres | `pictures/`, gjort små med `tools/get_pictures.py`; krediteret på skærmen og i `pictures/CREDITS.md`. Ingen logoer, ingen billeder af personer, intet fra tredjeparter |
-| Den Internationale Rumstation (milepæl 5) | Baneelementer fra internettet | – | Valgfri. Kræver netværk, vises i netværksloggen og kan slås fra |
+| Den Internationale Rumstation (milepæl 5) ✅ | Banen (TLE) fra CelesTrak, regnet med SGP4 (`sgp4`, MIT) | Offentlige data | Slået fra, til den slås til i kontrolpanelet. Hentes højst én gang om dagen og gemmes på enheden; der sendes intet om enheden eller stedet; hentningen ses i netværksloggen |
 
 CC BY-SA-data må aldrig ligge i Apache-koden. En test i repoet
 (`test_no_share_alike_data_in_the_package`) sikrer, at der ikke kommer nogen

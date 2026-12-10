@@ -142,7 +142,7 @@ QUESTIONS = {
               "when is the next full moon": "q_full_moon", "which planets can I see tonight": "q_planets",
               "can I see Saturn tonight": "planet:saturn", "when are there shooting stars": "q_meteors",
               "when is the next solar eclipse": "q_eclipse_sun", "when is the next lunar eclipse": "q_eclipse_moon",
-              "what is my star sign": "q_sun_sign",
+              "what is my star sign": "q_sun_sign", "when can I see the space station": "q_iss",
               "what's the weather like tomorrow": None, "what time is it": None},
 }
 
@@ -159,7 +159,7 @@ def test_every_question_is_answered_in_every_language(skill, lang):
     skill.state["lang"] = lang
     kinds = ["q_tonight", "q_sunset", "q_sunrise", "q_daylength", "q_moon_phase", "q_moon", "q_full_moon",
              "q_new_moon", "q_planets", "planet:jupiter", "planet:mercury", "planet:uranus", "planet:earth",
-             "q_meteors", "q_eclipse", "q_eclipse_sun", "q_eclipse_moon", "q_map", "q_sun_sign"]
+             "q_meteors", "q_eclipse", "q_eclipse_sun", "q_eclipse_moon", "q_map", "q_sun_sign", "q_iss"]
     for at in (dt.datetime(2026, 12, 10, 12, tzinfo=CPH), dt.datetime(2026, 12, 10, 20, 45, tzinfo=CPH),
                dt.datetime(2026, 12, 24, 3, tzinfo=CPH), dt.datetime(2027, 6, 21, 23, tzinfo=CPH)):
         skill.clock = at
@@ -485,3 +485,54 @@ def test_the_calm_screen_needs_a_screen(skill):
     skill.has_screen = lambda: False
     skill.handle_calm(Message("x", {"utterance": "vis mig stjernehimlen"}))
     assert skill.boards == [] and any("skærm" in t for t in skill.said if t)
+
+
+# ---- the space station (milestone 5): off until turned on, the network only then ----------
+
+def _no_network(url):
+    raise AssertionError(f"fetched {url} – the space station is off")
+
+
+def test_the_space_station_is_off_and_fetches_nothing(skill, monkeypatch):
+    from ovos_skill_space_teacher import iss
+    monkeypatch.setattr(iss, "fetch", lambda *a, **k: _no_network("anything"))
+    a = skill.sky_answer("hvornår kan jeg se rumstationen")
+    assert a.kind == "q_iss" and "slået fra" in a.said and "kontrolpanelet" in a.said
+
+
+def test_the_space_station_when_it_is_on(skill, tmp_path):
+    import shutil
+    shutil.copy(join(ROOT, "tests", "iss_tle.txt"), tmp_path / "iss_tle.txt")    # fresh: kept, not fetched
+    skill.settings["iss"] = True
+    skill.iss_dir = lambda: str(tmp_path)
+    skill.iss_get = _no_network
+    skill.clock = dt.datetime(2026, 12, 10, 12, tzinfo=CPH)
+    said = skill.sky_answer("hvornår kan jeg se rumstationen").said
+    assert "i morgen" in said and "7 30" in said and "mod syd" in said and "én gang mere" in said and "blinker ikke" in said
+
+
+def test_the_space_station_without_an_orbit(skill, tmp_path):
+    skill.settings["iss"] = True
+    skill.iss_dir = lambda: str(tmp_path)
+    skill.iss_get = lambda url: (_ for _ in ()).throw(OSError("no network"))
+    assert "kunne ikke hente" in skill.sky_answer("hvornår kan jeg se rumstationen").said
+
+
+def test_the_orbit_is_fetched_at_most_once_a_day(tmp_path):
+    from ovos_skill_space_teacher import iss
+    text = open(join(ROOT, "tests", "iss_tle.txt"), encoding="ascii").read()
+    calls = []
+    get = lambda url: (calls.append(url), text)[1]       # noqa: E731
+    assert iss.fetch(str(tmp_path), get) and iss.fetch(str(tmp_path), get)
+    assert calls == [iss.URL]
+    assert iss.URL.startswith("https://celestrak.org/") and "25544" in iss.URL
+
+
+def test_the_station_is_in_the_earths_shadow_on_the_night_side():
+    from ovos_skill_space_teacher import iss
+    import astronomy as ae
+    when = dt.datetime(2026, 12, 10, 12, tzinfo=dt.timezone.utc)
+    s = ae.GeoVector(ae.Body.Sun, sky.to_time(when), True)
+    n = (s.x ** 2 + s.y ** 2 + s.z ** 2) ** 0.5
+    toward = [6800 * c / n for c in (s.x, s.y, s.z)]
+    assert iss._sunlit(toward, when) and not iss._sunlit([-c for c in toward], when)

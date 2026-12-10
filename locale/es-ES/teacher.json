@@ -616,5 +616,14 @@
  "picture_earth_mars": "Aquí están la Tierra y Marte uno al lado del otro, a la misma escala. Marte es más o menos la mitad de ancho.",
  "picture_by": "Imagen: {credit}",
  "calm_start": "Este es el cielo que tienes encima ahora mismo. Gira despacio, igual que el de verdad. Di para cuando quieras quitarlo.",
- "calm_no_screen": "El cielo estrellado necesita una pantalla, y este aparato no tiene."
+ "calm_no_screen": "El cielo estrellado necesita una pantalla, y este aparato no tiene.",
+ "title_iss": "La estación espacial",
+ "iss_off": "Puedo encontrar la Estación Espacial Internacional, pero para eso tengo que descargar su órbita de internet una vez al día, y eso está desactivado. Un adulto puede activarlo en el panel de control, en el profesor del espacio.",
+ "iss_no_orbit": "No he podido descargar la órbita de la estación espacial ahora mismo – puede que no haya internet. Prueba más tarde.",
+ "iss_none": "En los próximos {days} días no se puede ver la estación espacial desde aquí: pasa de día o en la sombra de la Tierra. Vuelve a preguntarme dentro de unos días.",
+ "iss_pass": "Puedes ver la Estación Espacial Internacional a las {time} {day}.",
+ "iss_path": "Aparece {from_dir}, cruza el cielo {height} y desaparece {to_dir}. Tarda unos {length}.",
+ "iss_look": "Parece una estrella brillante que se mueve tranquila por el cielo – no parpadea. A bordo viven astronautas.",
+ "iss_more": "Pasa {n} veces más en los próximos {days} días.",
+ "iss_one_more": "Pasa una vez más en los próximos {days} días."
 }

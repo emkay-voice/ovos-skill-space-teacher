@@ -1181,3 +1181,19 @@ TJ.update({
  "calm_no_screen": "El cel estrellat necessita una pantalla, i aquest aparell no en té."
 })
 F.update({"calm.intent": ["ensenya'm el cel estrellat", "ensenya el cel de nit", "cel estrellat", "posa les estrelles a la pantalla"]})
+
+
+# Milestone 5: the space station – machine translated from English, not reviewed
+TJ.update({
+ "title_iss": "L'estació espacial",
+ "iss_off": "Puc trobar l'Estació Espacial Internacional, però per això he de descarregar la seva òrbita d'internet un cop al dia, i això està desactivat. Un adult ho pot activar al tauler de control, al professor de l'espai.",
+ "iss_no_orbit": "Ara mateix no he pogut descarregar l'òrbita de l'estació espacial – potser no hi ha internet. Torna-ho a provar més tard.",
+ "iss_none": "Els propers {days} dies no es pot veure l'estació espacial des d'aquí: passa de dia o a l'ombra de la Terra. Torna-m'ho a preguntar d'aquí a uns dies.",
+ "iss_pass": "Pots veure l'Estació Espacial Internacional a les {time} {day}.",
+ "iss_path": "Apareix {from_dir}, travessa el cel {height} i desapareix {to_dir}. Triga uns {length}.",
+ "iss_look": "Sembla una estrella brillant que es mou tranquil·la pel cel – no fa pampallugues. A bord hi viuen astronautes.",
+ "iss_more": "Passa {n} vegades més els propers {days} dies."
+})
+F.update({"q_iss.voc": ["estació espacial", "l'estació espacial", "la iss", "iss", "quan puc veure l'estació espacial", "quan passa l'estació espacial", "puc veure l'estació espacial aquesta nit", "on és l'estació espacial"], "iss.intent": ["quan puc veure l'estació espacial", "quan passa l'estació espacial", "puc veure l'estació espacial aquesta nit", "on és l'estació espacial"]})
+PANEL.update({"space.iss": "L'Estació Espacial Internacional", "space.iss.hint": "Buscar els passos de l'estació espacial. Descarrega l'òrbita de l'estació de CelesTrak (celestrak.org) un cop al dia – no s'envia res sobre aquest aparell ni el lloc – i la petició apareix al registre de xarxa. Desactivat d'entrada."})
+TJ["iss_one_more"] = "Passa una vegada més els propers {days} dies."

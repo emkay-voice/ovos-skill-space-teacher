@@ -616,5 +616,14 @@
  "picture_earth_mars": "Voici la Terre et Mars côte à côte, à la même échelle. Mars est à peu près deux fois moins large.",
  "picture_by": "Image : {credit}",
  "calm_start": "Voici le ciel au-dessus de toi en ce moment. Il tourne lentement, comme le vrai. Dis stop quand tu veux qu'il disparaisse.",
- "calm_no_screen": "Le ciel étoilé a besoin d'un écran, et cet appareil n'en a pas."
+ "calm_no_screen": "Le ciel étoilé a besoin d'un écran, et cet appareil n'en a pas.",
+ "title_iss": "La station spatiale",
+ "iss_off": "Je peux trouver la Station spatiale internationale, mais pour ça je dois récupérer son orbite sur Internet une fois par jour, et c'est désactivé. Un adulte peut l'activer dans le panneau de contrôle, chez le professeur de l'espace.",
+ "iss_no_orbit": "Je n'ai pas pu récupérer l'orbite de la station spatiale pour l'instant – il n'y a peut-être pas d'Internet. Réessaie plus tard.",
+ "iss_none": "Tu ne peux pas voir la station spatiale d'ici dans les {days} prochains jours : elle passe en plein jour ou dans l'ombre de la Terre. Redemande-moi dans quelques jours.",
+ "iss_pass": "Tu peux voir la Station spatiale internationale à {time} {day}.",
+ "iss_path": "Elle apparaît {from_dir}, passe {height} dans le ciel et disparaît {to_dir}. Ça dure environ {length}.",
+ "iss_look": "On dirait une étoile brillante qui avance tranquillement dans le ciel – elle ne clignote pas. Des astronautes vivent à bord.",
+ "iss_more": "Elle passe encore {n} fois dans les {days} prochains jours.",
+ "iss_one_more": "Elle passe encore une fois dans les {days} prochains jours."
 }

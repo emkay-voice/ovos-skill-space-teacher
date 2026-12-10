@@ -36,14 +36,15 @@ from ovos_teacher_core.speech import Renderer, Said
 from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
 
-from . import board, sky, starmap
+from . import board, iss, sky, starmap
 from .engines import ASK, ORDER, TOPICS, all_engines, level_for, level_of
 
 #: the questions, most particular first: the first whose phrases are in the
 #: sentence answers it ("when is the next full moon" is about the full moon,
 #: not the Moon in general)
-ASKS = ("q_sun_sign", "q_eclipse_sun", "q_eclipse_moon", "q_eclipse", "q_meteors", "q_full_moon", "q_new_moon",
-        "q_moon_phase", "q_moon", "q_sunrise", "q_sunset", "q_daylength", "q_map", "q_planets", "q_tonight")
+ASKS = ("q_sun_sign", "q_iss", "q_eclipse_sun", "q_eclipse_moon", "q_eclipse", "q_meteors", "q_full_moon",
+        "q_new_moon", "q_moon_phase", "q_moon", "q_sunrise", "q_sunset", "q_daylength", "q_map", "q_planets",
+        "q_tonight")
 FAINT = ("uranus", "neptune")
 #: how sure the teacher is that a question is its own – high: the sky here is
 #: worked out, Wikipedia can't know it
@@ -57,6 +58,8 @@ PICTURE_CREDITS = {"blue_marble": "NASA", "earthrise": "NASA", "pale_blue_dot": 
                    "earth_mars": "NASA/JPL"}
 #: the calm starry screen: a new picture every 5 minutes, for 3 hours at most
 CALM_EVERY, CALM_TICKS = 300, 36
+#: how many days ahead the space station's passes are looked for
+ISS_DAYS = 3
 
 
 def _norm(text: str) -> str:
@@ -91,7 +94,8 @@ class SpaceTeacherSkill(TeacherSkill):
 
     @classproperty
     def runtime_requirements(self):
-        # everything is worked out on the device: no network needed at any time
+        # everything is worked out on the device; only the space station, when it is
+        # turned on, fetches its orbit once a day – without it, it says so
         return RuntimeRequirements(
             internet_before_load=False, network_before_load=False,
             requires_internet=False, requires_network=False,
@@ -115,7 +119,7 @@ class SpaceTeacherSkill(TeacherSkill):
     def initialize(self):
         super().initialize()
         self.clock = None           # a fixed "now" for tests, the guide and demos
-        for name in ("tonight", "sun", "moon", "planets", "meteors", "eclipse", "map", "sign"):
+        for name in ("tonight", "sun", "moon", "planets", "meteors", "eclipse", "map", "sign", "iss"):
             self.register_intent_file(f"{name}.intent", self.handle_sky)
         self.register_intent_file("find.intent", self.handle_find)
         self.register_intent_file("calm.intent", self.handle_calm)
@@ -159,7 +163,8 @@ class SpaceTeacherSkill(TeacherSkill):
         return self._renderers[lang]
 
     #: fields whose value is an id said with a word from the texts
-    FIELD_WORDS = {"planet": "name_", "dir": "dir_", "best_dir": "dir_", "height": "height_",
+    FIELD_WORDS = {"planet": "name_", "dir": "dir_", "best_dir": "dir_", "from_dir": "dir_", "to_dir": "dir_",
+                   "height": "height_",
                    "shower": "shower_", "at_start": "", "con": "con_"}
 
     def _sky_value(self, value, field, lang):
@@ -298,6 +303,8 @@ class SpaceTeacherSkill(TeacherSkill):
             return self.map_answer(place, now, r)
         if kind == "q_sun_sign":
             return self.sign_answer(place, now, r)
+        if kind == "q_iss":
+            return self.iss_answer(place, now, r)
         if kind == "q_tonight":
             return self.tonight(place, now, r)
         if kind == "q_planets":
@@ -629,6 +636,39 @@ class SpaceTeacherSkill(TeacherSkill):
         when = dt.datetime(peak.year, peak.month, peak.day, 1, tzinfo=place.tz)
         return sky.ShowerNight(s, peak, active, sky.moon_now(when).lit)
 
+    # the International Space Station – off until turned on: it needs the network
+    def iss_answer(self, place, now, r) -> Answer:
+        today = now.date()
+        a = Answer(r.pair("title_iss")[1], place.name)
+        if not self.settings.get("iss", False):
+            return a.add(self.line(r, "iss_off", {}, today))
+        tle = iss.fetch(self.iss_dir(), get=getattr(self, "iss_get", None))
+        if not tle:
+            return a.add(self.line(r, "iss_no_orbit", {}, today))
+        found = iss.passes(tle, place, now, days=ISS_DAYS)
+        if not found:
+            return a.add(self.line(r, "iss_none", {"days": ISS_DAYS}, today))
+        p = found[0]
+        data = {"day": p.start.date(), "time": p.start, "from_dir": sky.direction(p.start_az),
+                "to_dir": sky.direction(p.end_az), "height": sky.height(p.max_alt),
+                "length": dt.timedelta(minutes=max(1, round((p.end - p.start).total_seconds() / 60)))}
+        a.add(self.line(r, "iss_pass", data, today))
+        a.add(self.line(r, "iss_path", data, today))
+        a.add(self.line(r, "iss_look", data, today))
+        if len(found) == 2:
+            a.add(self.line(r, "iss_one_more", {"days": ISS_DAYS}, today))
+        elif len(found) > 2:
+            a.add(self.line(r, "iss_more", {"n": len(found) - 1, "days": ISS_DAYS}, today))
+        return a
+
+    def iss_dir(self) -> str:
+        """Where the orbit is kept: the skill's own folder on the device."""
+        try:
+            return self.file_system.path
+        except Exception:  # noqa: BLE001 – no file system (tests): a temporary folder
+            import tempfile
+            return tempfile.gettempdir()
+
     # eclipses
     def eclipse_answer(self, kind, place, now, r) -> Answer:
         today = now.date()
@@ -672,7 +712,7 @@ class SpaceTeacherSkill(TeacherSkill):
         if not kind:
             # the intent knew it was about the sky, the phrases didn't: tonight's sky
             kind = {"sun": "q_sunset", "moon": "q_moon", "planets": "q_planets", "meteors": "q_meteors",
-                    "eclipse": "q_eclipse", "map": "q_map", "sign": "q_sun_sign"}.get(
+                    "eclipse": "q_eclipse", "map": "q_map", "sign": "q_sun_sign", "iss": "q_iss"}.get(
                 message.msg_type.split(":")[-1].split(".")[0], "q_tonight")
         a = self.sky_answer(utterance, kind)
         self.say_answer(a)

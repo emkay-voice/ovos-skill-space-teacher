@@ -18,8 +18,18 @@ works on any [OpenVoiceOS](https://openvoiceos.org).
 It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core),
 the shared library behind Emkay's teachers. The everyday answers, the star
 map, the lessons for all four levels, star signs, "Myth or fact?" and "go out
-and find it" are here, with NASA pictures and the starry sky as a calm screen. The
-space station comes later (see [What comes next](#what-comes-next)).
+and find it" are here, with NASA pictures, the starry sky as a calm screen and –
+if you turn it on – the International Space Station. All five milestones of the
+plan are done (see [Milestones](#milestones)).
+
+| "What can I see in the sky tonight?" | "Show me the star map" |
+|---|---|
+| ![The sky tonight in Kvistgård](https://raw.githubusercontent.com/emkay-voice/ovos-skill-space-teacher/main/docs/screens/tonight.png) | ![The star map over Kvistgård](https://raw.githubusercontent.com/emkay-voice/ovos-skill-space-teacher/main/docs/screens/map.png) |
+| **A lesson starts with a NASA picture** | **"Show me the starry sky" – the calm screen** |
+| ![Earthrise before the lesson on spaceflight](https://raw.githubusercontent.com/emkay-voice/ovos-skill-space-teacher/main/docs/screens/picture.png) | ![The starry sky over Kvistgård, no words](https://raw.githubusercontent.com/emkay-voice/ovos-skill-space-teacher/main/docs/screens/calm.png) |
+
+The screens are made by the teacher itself, for Kvistgård on 10 December 2026
+in the evening. Earthrise: NASA.
 
 [![Build](https://github.com/emkay-voice/ovos-skill-space-teacher/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-space-teacher/actions/workflows/publish.yml)
 
@@ -84,6 +94,20 @@ explained kindly but clearly: an old tradition many enjoy, not science. This
 one needs no place – the Sun is in the same spot among the stars seen from
 everywhere.
 
+## The International Space Station
+
+"When can I see the space station?" tells you the next time it flies over
+where you can see it – high enough, lit by the Sun, while your sky is dark –
+where it comes up, how high it goes, where it disappears, and that it looks
+like a bright star moving steadily without blinking.
+
+It is the only part that needs the network, so it is **off** until it is
+turned on in the control panel. Then it fetches the station's orbit from
+[CelesTrak](https://celestrak.org) at most once a day and keeps it on the
+device; nothing about the device or the place is sent, and the request shows
+in Emkay's network log like any other. Without the network it says so. The
+passes are worked out on the device with SGP4 ([sgp4](https://pypi.org/project/sgp4/), MIT).
+
 ## The starry sky as a calm screen
 
 "Show me the starry sky" fills the screen with the sky over you right now –
@@ -134,9 +158,9 @@ never in this repository; a test checks it. Four NASA and NASA/JPL pictures
 (the Earth from Apollo 17, Earthrise, the Pale Blue Dot, the Earth and Mars)
 are in [pictures/](pictures/CREDITS.md), made small by `tools/get_pictures.py`
 and credited on the screen; no logos, no pictures of people, nothing by a
-third party. The International Space Station
-(milestone 5) is optional: it needs the network, shows in the network log and
-can be turned off. Star signs are explained astronomically, and astrology
+third party. The International Space Station is
+optional and off to begin with: its orbit (public data from CelesTrak) is
+fetched only when it is turned on, and the request shows in the network log. Star signs are explained astronomically, and astrology
 kindly but clearly as a tradition, not science. Details in
 [the guide](docs/guide/en/02-data-and-licences.md).
 
@@ -162,19 +186,20 @@ Kvistgård, Tromsø and a device with no location, the screens, and a review
 sheet with one line per text. Most of it is made by `tools/make_guide.py`
 (`--pdf` needs `pip install markdown weasyprint`).
 
-## What comes next
+## Milestones
 
 1. ~~"What's in the sky tonight?" and the everyday answers~~ – done
 2. ~~The star map with the bright stars and the constellations~~ – done
 3. ~~Levels 1 and 2 with "How big? How far?" and "Which planet?"~~ – done
 4. ~~Levels 3 and 4, star signs, "Myth or fact?", "go out and find it", NASA pictures,
-   the starry sky as a calm screen~~ – this release
-5. The International Space Station (optional, network)
+   the starry sky as a calm screen~~ – done
+5. ~~The International Space Station (optional, network)~~ – this release
 
 ## Settings
 
 In the control panel: whether it answers questions asked of the whole
-assistant, and whether it writes on the screen.
+assistant, whether it writes on the screen, and whether it may look for the
+space station (off to begin with).
 
 ## Languages
 

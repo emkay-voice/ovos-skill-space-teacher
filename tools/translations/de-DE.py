@@ -1183,3 +1183,19 @@ TJ.update({
  "calm_no_screen": "Der Sternenhimmel braucht einen Bildschirm, und dieses Gerät hat keinen."
 })
 F.update({"calm.intent": ["zeig mir den sternenhimmel", "zeig den nachthimmel", "sternenhimmel", "stell die sterne auf den bildschirm"]})
+
+
+# Milestone 5: the space station – machine translated from English, not reviewed
+TJ.update({
+ "title_iss": "Die Raumstation",
+ "iss_off": "Ich kann die Internationale Raumstation finden, aber dafür muss ich einmal am Tag ihre Bahn aus dem Internet holen, und das ist ausgeschaltet. Ein Erwachsener kann es im Kontrollzentrum beim Weltraumlehrer einschalten.",
+ "iss_no_orbit": "Ich konnte die Bahn der Raumstation gerade nicht holen – vielleicht gibt es kein Internet. Versuch es später noch einmal.",
+ "iss_none": "Von hier aus kannst du die Raumstation in den nächsten {days} Tagen nicht sehen: Sie fliegt bei Tageslicht oder im Erdschatten vorbei. Frag mich in ein paar Tagen wieder.",
+ "iss_pass": "Du kannst die Internationale Raumstation {day} um {time} sehen.",
+ "iss_path": "Sie taucht im {from_dir} auf, fliegt {height} über den Himmel und verschwindet im {to_dir}. Das dauert etwa {length}.",
+ "iss_look": "Sie sieht aus wie ein heller Stern, der ruhig über den Himmel zieht – sie blinkt nicht. An Bord wohnen Astronauten.",
+ "iss_more": "In den nächsten {days} Tagen fliegt sie noch {n}-mal vorbei."
+})
+F.update({"q_iss.voc": ["raumstation", "die iss", "iss", "internationale raumstation", "wann kann ich die raumstation sehen", "wann fliegt die iss vorbei", "kann ich heute abend die raumstation sehen", "wo ist die raumstation"], "iss.intent": ["wann kann ich die raumstation sehen", "wann fliegt die iss vorbei", "kann ich heute abend die raumstation sehen", "wo ist die raumstation"]})
+PANEL.update({"space.iss": "Die Internationale Raumstation", "space.iss.hint": "Die Überflüge der Raumstation finden. Holt einmal am Tag die Bahn der Station von CelesTrak (celestrak.org) – nichts über dieses Gerät oder den Ort wird gesendet – und die Anfrage steht im Netzwerkprotokoll. Anfangs ausgeschaltet."})
+TJ["iss_one_more"] = "In den nächsten {days} Tagen fliegt sie noch einmal vorbei."

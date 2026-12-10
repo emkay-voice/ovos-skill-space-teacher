@@ -1175,3 +1175,19 @@ TJ.update({
  "calm_no_screen": "Stjärnhimlen behöver en skärm, och den här enheten har ingen."
 })
 F.update({"calm.intent": ["visa mig stjärnhimlen", "visa natthimlen", "stjärnhimmel", "sätt stjärnorna på skärmen"]})
+
+
+# Milestone 5: the space station – machine translated from English, not reviewed
+TJ.update({
+ "title_iss": "Rymdstationen",
+ "iss_off": "Jag kan hitta Internationella rymdstationen, men då måste jag hämta dess bana från internet en gång om dagen, och det är avstängt. En vuxen kan slå på det i kontrollpanelen under Rymdläraren.",
+ "iss_no_orbit": "Jag kunde inte hämta rymdstationens bana just nu – kanske finns det inget internet. Försök igen senare.",
+ "iss_none": "Du kan inte se rymdstationen härifrån de närmaste {days} dagarna: den flyger över när det är ljust eller medan den är i jordens skugga. Fråga mig igen om några dagar.",
+ "iss_pass": "Du kan se Internationella rymdstationen klockan {time} {day}.",
+ "iss_path": "Den dyker upp i {from_dir}, flyger {height} över himlen och försvinner i {to_dir}. Det tar ungefär {length}.",
+ "iss_look": "Den ser ut som en ljus stjärna som rör sig lugnt över himlen – den blinkar inte. Det bor astronauter ombord.",
+ "iss_more": "Den flyger över {n} gånger till de närmaste {days} dagarna."
+})
+F.update({"q_iss.voc": ["rymdstationen", "rymdstation", "iss", "när kan jag se rymdstationen", "när flyger rymdstationen över", "kan jag se rymdstationen i kväll", "var är rymdstationen"], "iss.intent": ["när kan jag se rymdstationen", "när flyger rymdstationen över", "kan jag se rymdstationen i kväll", "var är rymdstationen"]})
+PANEL.update({"space.iss": "Internationella rymdstationen", "space.iss.hint": "Hitta rymdstationens passager. Hämtar stationens bana från CelesTrak (celestrak.org) en gång om dagen – inget om enheten eller platsen skickas – och hämtningen syns i nätverksloggen. Avstängt från början."})
+TJ["iss_one_more"] = "Den flyger över en gång till de närmaste {days} dagarna."

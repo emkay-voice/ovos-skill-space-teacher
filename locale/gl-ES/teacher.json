@@ -616,5 +616,14 @@
  "picture_earth_mars": "Aquí están a Terra e Marte un ao lado do outro, á mesma escala. Marte é máis ou menos a metade de ancho.",
  "picture_by": "Imaxe: {credit}",
  "calm_start": "Este é o ceo que tes enriba agora mesmo. Xira amodo, igual có de verdade. Di para cando queiras quitalo.",
- "calm_no_screen": "O ceo estrelado precisa dunha pantalla, e este aparello non ten."
+ "calm_no_screen": "O ceo estrelado precisa dunha pantalla, e este aparello non ten.",
+ "title_iss": "A estación espacial",
+ "iss_off": "Podo atopar a Estación Espacial Internacional, pero para iso teño que descargar a súa órbita de internet unha vez ao día, e iso está desactivado. Un adulto pode activalo no panel de control, no profesor do espazo.",
+ "iss_no_orbit": "Agora mesmo non puiden descargar a órbita da estación espacial – quizais non haxa internet. Proba máis tarde.",
+ "iss_none": "Nos próximos {days} días non se pode ver a estación espacial desde aquí: pasa de día ou na sombra da Terra. Volve preguntarme dentro duns días.",
+ "iss_pass": "Podes ver a Estación Espacial Internacional ás {time} {day}.",
+ "iss_path": "Aparece {from_dir}, cruza o ceo {height} e desaparece {to_dir}. Tarda uns {length}.",
+ "iss_look": "Parece unha estrela brillante que se move tranquila polo ceo – non escintila. A bordo viven astronautas.",
+ "iss_more": "Pasa {n} veces máis nos próximos {days} días.",
+ "iss_one_more": "Pasa unha vez máis nos próximos {days} días."
 }

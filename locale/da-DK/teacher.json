@@ -615,5 +615,14 @@
  "picture_earth_mars": "Her er Jorden og Mars ved siden af hinanden, tegnet i samme målestok. Mars er cirka halvt så bred.",
  "picture_by": "Billede: {credit}",
  "calm_start": "Her er himlen over dig lige nu. Den drejer langsomt, ligesom den rigtige. Sig stop, når du vil have den væk.",
- "calm_no_screen": "Stjernehimlen skal bruge en skærm, og den her enhed har ikke nogen."
+ "calm_no_screen": "Stjernehimlen skal bruge en skærm, og den her enhed har ikke nogen.",
+ "title_iss": "Rumstationen",
+ "iss_off": "Jeg kan finde Den Internationale Rumstation, men så skal jeg hente dens bane fra internettet én gang om dagen, og det er slået fra. En voksen kan slå det til i kontrolpanelet under Rumlæreren.",
+ "iss_no_orbit": "Jeg kunne ikke hente rumstationens bane lige nu – måske er der ikke noget internet. Prøv igen senere.",
+ "iss_none": "Du kan ikke se rumstationen herfra de næste {days} dage: den flyver over, mens det er lyst, eller mens den er i Jordens skygge. Spørg mig igen om et par dage.",
+ "iss_pass": "Du kan se Den Internationale Rumstation klokken {time} {day}.",
+ "iss_path": "Den dukker op mod {from_dir}, flyver {height} hen over himlen og forsvinder mod {to_dir}. Det tager omkring {length}.",
+ "iss_look": "Den ligner en klar stjerne, der bevæger sig roligt hen over himlen – den blinker ikke. Der bor astronauter om bord.",
+ "iss_more": "Den flyver over {n} gange mere de næste {days} dage.",
+ "iss_one_more": "Den flyver over én gang mere de næste {days} dage."
 }

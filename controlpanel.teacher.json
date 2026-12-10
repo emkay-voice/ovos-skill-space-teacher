@@ -31,6 +31,21 @@
   },
   {
    "type": "teacher-core"
+  },
+  {
+   "type": "form",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "iss",
+     "label": "space.iss",
+     "hint": "space.iss.hint",
+     "type": "checkbox",
+     "default": false
+    }
+   ]
   }
  ]
 }

@@ -616,5 +616,14 @@
  "picture_earth_mars": "Aquí tens la Terra i Mart l'una al costat de l'altre, a la mateixa escala. Mart és més o menys la meitat d'ample.",
  "picture_by": "Imatge: {credit}",
  "calm_start": "Aquest és el cel que tens a sobre ara mateix. Gira a poc a poc, igual que el de debò. Digues para quan vulguis treure'l.",
- "calm_no_screen": "El cel estrellat necessita una pantalla, i aquest aparell no en té."
+ "calm_no_screen": "El cel estrellat necessita una pantalla, i aquest aparell no en té.",
+ "title_iss": "L'estació espacial",
+ "iss_off": "Puc trobar l'Estació Espacial Internacional, però per això he de descarregar la seva òrbita d'internet un cop al dia, i això està desactivat. Un adult ho pot activar al tauler de control, al professor de l'espai.",
+ "iss_no_orbit": "Ara mateix no he pogut descarregar l'òrbita de l'estació espacial – potser no hi ha internet. Torna-ho a provar més tard.",
+ "iss_none": "Els propers {days} dies no es pot veure l'estació espacial des d'aquí: passa de dia o a l'ombra de la Terra. Torna-m'ho a preguntar d'aquí a uns dies.",
+ "iss_pass": "Pots veure l'Estació Espacial Internacional a les {time} {day}.",
+ "iss_path": "Apareix {from_dir}, travessa el cel {height} i desapareix {to_dir}. Triga uns {length}.",
+ "iss_look": "Sembla una estrella brillant que es mou tranquil·la pel cel – no fa pampallugues. A bord hi viuen astronautes.",
+ "iss_more": "Passa {n} vegades més els propers {days} dies.",
+ "iss_one_more": "Passa una vegada més els propers {days} dies."
 }

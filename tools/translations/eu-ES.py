@@ -1168,3 +1168,19 @@ TJ.update({
  "calm_no_screen": "Izarrez betetako zeruak pantaila bat behar du, eta gailu honek ez du."
 })
 F.update({"calm.intent": ["erakutsi izarrez betetako zerua", "erakutsi gaueko zerua", "izarrez betetako zerua", "jarri izarrak pantailan"]})
+
+
+# Milestone 5: the space station – machine translated from English, not reviewed
+TJ.update({
+ "title_iss": "Espazio-estazioa",
+ "iss_off": "Nazioarteko Espazio Estazioa aurki dezaket, baina horretarako bere orbita internetetik jaitsi behar dut egunean behin, eta hori desaktibatuta dago. Heldu batek aktiba dezake kontrol-panelean, espazioko irakaslearen atalean.",
+ "iss_no_orbit": "Ezin izan dut espazio-estazioaren orbita jaitsi oraintxe – agian ez dago internetik. Saiatu geroago.",
+ "iss_none": "Hurrengo {days} egunetan ezin da espazio-estazioa hemendik ikusi: egunez edo Lurraren itzalean pasatzen da. Galdetu berriro egun batzuk barru.",
+ "iss_pass": "Nazioarteko Espazio Estazioa {time}etan ikus dezakezu {day}.",
+ "iss_path": "{from_dir} agertzen da, zerua {height} zeharkatzen du eta {to_dir} desagertzen da. {length} inguru irauten du.",
+ "iss_look": "Zeruan lasai mugitzen den izar distiratsu baten antza du – ez du keinurik egiten. Astronautak bizi dira barruan.",
+ "iss_more": "Beste {n} aldiz pasatzen da hurrengo {days} egunetan."
+})
+F.update({"q_iss.voc": ["espazio-estazioa", "espazio estazioa", "iss", "noiz ikus dezaket espazio-estazioa", "noiz pasatzen da espazio-estazioa", "ikus dezaket espazio-estazioa gaur gauean", "non dago espazio-estazioa"], "iss.intent": ["noiz ikus dezaket espazio-estazioa", "noiz pasatzen da espazio-estazioa", "ikus dezaket espazio-estazioa gaur gauean", "non dago espazio-estazioa"]})
+PANEL.update({"space.iss": "Nazioarteko Espazio Estazioa", "space.iss.hint": "Aurkitu espazio-estazioaren igarotzeak. Estazioaren orbita CelesTrak-etik (celestrak.org) jaisten du egunean behin – ez da ezer bidaltzen gailu honi edo lekuari buruz – eta eskaera sare-erregistroan agertzen da. Hasieran desaktibatuta."})
+TJ["iss_one_more"] = "Beste behin pasatzen da hurrengo {days} egunetan."

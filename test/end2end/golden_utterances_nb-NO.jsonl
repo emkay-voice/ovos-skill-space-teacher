@@ -7,6 +7,9 @@
 {"utterance": "hva kan jeg finne på himmelen i kveld", "lang": "nb-NO", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "la oss gå ut og finne noe på himmelen", "lang": "nb-NO", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "hjelp meg å finne noe på himmelen", "lang": "nb-NO", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "når kan jeg se romstasjonen", "lang": "nb-NO", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
+{"utterance": "når flyr romstasjonen over", "lang": "nb-NO", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
+{"utterance": "kan jeg se romstasjonen i kveld", "lang": "nb-NO", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
 {"utterance": "lær meg om verdensrommet", "lang": "nb-NO", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "lær meg astronomi", "lang": "nb-NO", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "start romlæreren", "lang": "nb-NO", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}

@@ -1180,3 +1180,19 @@ TJ.update({
  "calm_no_screen": "O ceo estrelado precisa dunha pantalla, e este aparello non ten."
 })
 F.update({"calm.intent": ["ensíname o ceo estrelado", "ensina o ceo de noite", "ceo estrelado", "pon as estrelas na pantalla"]})
+
+
+# Milestone 5: the space station – machine translated from English, not reviewed
+TJ.update({
+ "title_iss": "A estación espacial",
+ "iss_off": "Podo atopar a Estación Espacial Internacional, pero para iso teño que descargar a súa órbita de internet unha vez ao día, e iso está desactivado. Un adulto pode activalo no panel de control, no profesor do espazo.",
+ "iss_no_orbit": "Agora mesmo non puiden descargar a órbita da estación espacial – quizais non haxa internet. Proba máis tarde.",
+ "iss_none": "Nos próximos {days} días non se pode ver a estación espacial desde aquí: pasa de día ou na sombra da Terra. Volve preguntarme dentro duns días.",
+ "iss_pass": "Podes ver a Estación Espacial Internacional ás {time} {day}.",
+ "iss_path": "Aparece {from_dir}, cruza o ceo {height} e desaparece {to_dir}. Tarda uns {length}.",
+ "iss_look": "Parece unha estrela brillante que se move tranquila polo ceo – non escintila. A bordo viven astronautas.",
+ "iss_more": "Pasa {n} veces máis nos próximos {days} días."
+})
+F.update({"q_iss.voc": ["estación espacial", "a estación espacial", "a iss", "iss", "cando podo ver a estación espacial", "cando pasa a estación espacial", "podo ver a estación espacial esta noite", "onde está a estación espacial"], "iss.intent": ["cando podo ver a estación espacial", "cando pasa a estación espacial", "podo ver a estación espacial esta noite", "onde está a estación espacial"]})
+PANEL.update({"space.iss": "A Estación Espacial Internacional", "space.iss.hint": "Buscar os pasos da estación espacial. Descarga a órbita da estación de CelesTrak (celestrak.org) unha vez ao día – non se envía nada sobre este aparello nin o lugar – e a petición aparece no rexistro de rede. Desactivado de inicio."})
+TJ["iss_one_more"] = "Pasa unha vez máis nos próximos {days} días."

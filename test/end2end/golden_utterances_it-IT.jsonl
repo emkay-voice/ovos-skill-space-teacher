@@ -7,6 +7,9 @@
 {"utterance": "cosa posso trovare nel cielo stasera", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "usciamo a cercare qualcosa nel cielo", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "aiutami a trovare qualcosa nel cielo", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "quando posso vedere la stazione spaziale", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
+{"utterance": "quando passa la stazione spaziale", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
+{"utterance": "posso vedere la stazione spaziale stasera", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "iss.intent", "machine_generated": true}
 {"utterance": "insegnami lo spazio", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "insegnami l'astronomia", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "avvia l'insegnante dello spazio", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}

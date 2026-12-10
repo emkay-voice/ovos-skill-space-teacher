@@ -1184,3 +1184,19 @@ TJ.update({
  "calm_no_screen": "De sterrenhemel heeft een scherm nodig, en dit apparaat heeft er geen."
 })
 F.update({"calm.intent": ["laat me de sterrenhemel zien", "laat de nachthemel zien", "sterrenhemel", "zet de sterren op het scherm"]})
+
+
+# Milestone 5: the space station – machine translated from English, not reviewed
+TJ.update({
+ "title_iss": "Het ruimtestation",
+ "iss_off": "Ik kan het Internationale Ruimtestation vinden, maar dan moet ik één keer per dag zijn baan van internet halen, en dat staat uit. Een volwassene kan het aanzetten in het bedieningspaneel, bij de ruimteleraar.",
+ "iss_no_orbit": "Ik kon de baan van het ruimtestation net niet ophalen – misschien is er geen internet. Probeer het later nog eens.",
+ "iss_none": "Je kunt het ruimtestation de komende {days} dagen niet zien vanaf hier: het komt over als het licht is of terwijl het in de schaduw van de aarde zit. Vraag het me over een paar dagen nog eens.",
+ "iss_pass": "Je kunt het Internationale Ruimtestation {day} om {time} zien.",
+ "iss_path": "Het verschijnt in het {from_dir}, vliegt {height} langs de hemel en verdwijnt in het {to_dir}. Dat duurt ongeveer {length}.",
+ "iss_look": "Het lijkt op een heldere ster die rustig langs de hemel schuift – hij knippert niet. Er wonen astronauten aan boord.",
+ "iss_more": "Het komt de komende {days} dagen nog {n} keer over."
+})
+F.update({"q_iss.voc": ["ruimtestation", "het ruimtestation", "iss", "wanneer kan ik het ruimtestation zien", "wanneer komt het ruimtestation over", "kan ik vanavond het ruimtestation zien", "waar is het ruimtestation"], "iss.intent": ["wanneer kan ik het ruimtestation zien", "wanneer komt het ruimtestation over", "kan ik vanavond het ruimtestation zien", "waar is het ruimtestation"]})
+PANEL.update({"space.iss": "Het Internationale Ruimtestation", "space.iss.hint": "Zoek de overkomsten van het ruimtestation. Haalt één keer per dag de baan van het station op bij CelesTrak (celestrak.org) – er wordt niets over dit apparaat of de plek verstuurd – en het verzoek staat in het netwerklogboek. Standaard uit."})
+TJ["iss_one_more"] = "Het komt de komende {days} dagen nog één keer over."

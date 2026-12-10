@@ -8,7 +8,7 @@ Rumlæreren er en af Emkays lærere. Den er bygget på ovos-teacher-core og
 virker på enhver OpenVoiceOS. Den skal ikke stille mange skoleopgaver. Den
 skal fortælle om himlen – og især om *din* himmel, i aften, dér hvor du bor.
 
-## Hvad den kan nu (milepæl 1–4)
+## Hvad den kan nu (alle fem milepæle)
 
 - **"Hvad kan jeg se på himlen i aften?"** – hvornår det bliver mørkt, månens
   fase, og om Månen er oppe, hvilke planeter man kan se med det blotte øje
@@ -86,9 +86,15 @@ planeterne – og drejer den med den rigtige himmel, til du siger stop.
 når det er mørkt – Månen, den klareste planet, et let stjernebillede – siger,
 hvor man skal kigge, spørger "fandt du den?" og giver et tip, hvis ikke.
 
-## Hvad der kommer
+## Den Internationale Rumstation
 
-5. Den Internationale Rumstation (valgfri, kræver netværk).
+"Hvornår kan jeg se rumstationen?" siger, hvornår den næste gang flyver over,
+så du kan se den – højt nok, oplyst af Solen, mens din himmel er mørk – hvor
+den dukker op og forsvinder, og hvor højt den kommer. Det er den eneste del,
+der skal bruge netværk, så den er slået fra, til en voksen slår den til i
+kontrolpanelet. Så hentes stationens bane fra CelesTrak højst én gang om
+dagen; der sendes intet om enheden eller stedet, og hentningen kan ses i
+netværksloggen.
 
 ## Hvad den ikke er
 

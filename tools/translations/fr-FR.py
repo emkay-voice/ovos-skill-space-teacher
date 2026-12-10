@@ -1195,3 +1195,19 @@ TJ.update({
  "calm_no_screen": "Le ciel étoilé a besoin d'un écran, et cet appareil n'en a pas."
 })
 F.update({"calm.intent": ["montre-moi le ciel étoilé", "montre le ciel de nuit", "ciel étoilé", "mets les étoiles à l'écran"]})
+
+
+# Milestone 5: the space station – machine translated from English, not reviewed
+TJ.update({
+ "title_iss": "La station spatiale",
+ "iss_off": "Je peux trouver la Station spatiale internationale, mais pour ça je dois récupérer son orbite sur Internet une fois par jour, et c'est désactivé. Un adulte peut l'activer dans le panneau de contrôle, chez le professeur de l'espace.",
+ "iss_no_orbit": "Je n'ai pas pu récupérer l'orbite de la station spatiale pour l'instant – il n'y a peut-être pas d'Internet. Réessaie plus tard.",
+ "iss_none": "Tu ne peux pas voir la station spatiale d'ici dans les {days} prochains jours : elle passe en plein jour ou dans l'ombre de la Terre. Redemande-moi dans quelques jours.",
+ "iss_pass": "Tu peux voir la Station spatiale internationale à {time} {day}.",
+ "iss_path": "Elle apparaît {from_dir}, passe {height} dans le ciel et disparaît {to_dir}. Ça dure environ {length}.",
+ "iss_look": "On dirait une étoile brillante qui avance tranquillement dans le ciel – elle ne clignote pas. Des astronautes vivent à bord.",
+ "iss_more": "Elle passe encore {n} fois dans les {days} prochains jours."
+})
+F.update({"q_iss.voc": ["station spatiale", "la station spatiale", "l'iss", "iss", "quand puis-je voir la station spatiale", "quand passe la station spatiale", "est-ce que je peux voir la station spatiale ce soir", "où est la station spatiale"], "iss.intent": ["quand puis-je voir la station spatiale", "quand passe la station spatiale", "est-ce que je peux voir la station spatiale ce soir", "où est la station spatiale"]})
+PANEL.update({"space.iss": "La Station spatiale internationale", "space.iss.hint": "Trouver les passages de la station spatiale. Récupère l'orbite de la station sur CelesTrak (celestrak.org) une fois par jour – rien sur cet appareil ni sur le lieu n'est envoyé – et la requête apparaît dans le journal réseau. Désactivé au départ."})
+TJ["iss_one_more"] = "Elle passe encore une fois dans les {days} prochains jours."

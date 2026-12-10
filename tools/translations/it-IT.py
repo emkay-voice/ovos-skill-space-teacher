@@ -1178,3 +1178,19 @@ TJ.update({
  "calm_no_screen": "Il cielo stellato ha bisogno di uno schermo, e questo dispositivo non ce l'ha."
 })
 F.update({"calm.intent": ["mostrami il cielo stellato", "mostra il cielo di notte", "cielo stellato", "metti le stelle sullo schermo"]})
+
+
+# Milestone 5: the space station – machine translated from English, not reviewed
+TJ.update({
+ "title_iss": "La stazione spaziale",
+ "iss_off": "Posso trovare la Stazione Spaziale Internazionale, ma per farlo devo scaricare la sua orbita da internet una volta al giorno, e questo è disattivato. Un adulto può attivarlo nel pannello di controllo, nell'insegnante dello spazio.",
+ "iss_no_orbit": "Non sono riuscito a scaricare l'orbita della stazione spaziale adesso – forse non c'è internet. Riprova più tardi.",
+ "iss_none": "Nei prossimi {days} giorni da qui non si vede la stazione spaziale: passa di giorno o nell'ombra della Terra. Richiedimelo tra qualche giorno.",
+ "iss_pass": "Puoi vedere la Stazione Spaziale Internazionale alle {time} {day}.",
+ "iss_path": "Compare {from_dir}, attraversa il cielo {height} e scompare {to_dir}. Ci mette circa {length}.",
+ "iss_look": "Sembra una stella luminosa che si muove tranquilla nel cielo – non lampeggia. A bordo vivono degli astronauti.",
+ "iss_more": "Passa altre {n} volte nei prossimi {days} giorni."
+})
+F.update({"q_iss.voc": ["stazione spaziale", "la stazione spaziale", "la iss", "iss", "quando posso vedere la stazione spaziale", "quando passa la stazione spaziale", "posso vedere la stazione spaziale stasera", "dov'è la stazione spaziale"], "iss.intent": ["quando posso vedere la stazione spaziale", "quando passa la stazione spaziale", "posso vedere la stazione spaziale stasera", "dov'è la stazione spaziale"]})
+PANEL.update({"space.iss": "La Stazione Spaziale Internazionale", "space.iss.hint": "Trova i passaggi della stazione spaziale. Scarica l'orbita della stazione da CelesTrak (celestrak.org) una volta al giorno – non viene inviato niente su questo dispositivo o sul luogo – e la richiesta compare nel registro di rete. Disattivato all'inizio."})
+TJ["iss_one_more"] = "Passa ancora una volta nei prossimi {days} giorni."

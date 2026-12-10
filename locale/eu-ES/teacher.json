@@ -616,5 +616,14 @@
  "picture_earth_mars": "Hona hemen Lurra eta Marte elkarren ondoan, eskala berean. Martek erdiko zabalera du, gutxi gorabehera.",
  "picture_by": "Irudia: {credit}",
  "calm_start": "Hau da zure gaineko zerua oraintxe bertan. Poliki biratzen da, benetakoa bezala. Esan gelditu kendu nahi duzunean.",
- "calm_no_screen": "Izarrez betetako zeruak pantaila bat behar du, eta gailu honek ez du."
+ "calm_no_screen": "Izarrez betetako zeruak pantaila bat behar du, eta gailu honek ez du.",
+ "title_iss": "Espazio-estazioa",
+ "iss_off": "Nazioarteko Espazio Estazioa aurki dezaket, baina horretarako bere orbita internetetik jaitsi behar dut egunean behin, eta hori desaktibatuta dago. Heldu batek aktiba dezake kontrol-panelean, espazioko irakaslearen atalean.",
+ "iss_no_orbit": "Ezin izan dut espazio-estazioaren orbita jaitsi oraintxe – agian ez dago internetik. Saiatu geroago.",
+ "iss_none": "Hurrengo {days} egunetan ezin da espazio-estazioa hemendik ikusi: egunez edo Lurraren itzalean pasatzen da. Galdetu berriro egun batzuk barru.",
+ "iss_pass": "Nazioarteko Espazio Estazioa {time}etan ikus dezakezu {day}.",
+ "iss_path": "{from_dir} agertzen da, zerua {height} zeharkatzen du eta {to_dir} desagertzen da. {length} inguru irauten du.",
+ "iss_look": "Zeruan lasai mugitzen den izar distiratsu baten antza du – ez du keinurik egiten. Astronautak bizi dira barruan.",
+ "iss_more": "Beste {n} aldiz pasatzen da hurrengo {days} egunetan.",
+ "iss_one_more": "Beste behin pasatzen da hurrengo {days} egunetan."
 }
