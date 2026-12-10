@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-space-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-space-teacher",
+ "package_name": "ovos-skill-space-teacher",
+ "pip_spec": "ovos-skill-space-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Ruimteleraar",
+ "description": "De hemel waar jij bent, met je stem: wat je vanavond kunt zien, zonsopkomst en zonsondergang, de stand van de maan en de volgende volle maan, de planeten, vallende sterren en verduisteringen – berekend op het apparaat voor jouw plek en tijd, zonder internet. De teksten zijn nog niet nagekeken door een sterrenkundige of een natuurkundeleraar.",
+ "examples": [
+  "Wat kan ik vanavond aan de hemel zien?",
+  "Wanneer gaat de zon onder?",
+  "Wanneer is het volle maan?",
+  "Kan ik vanavond Jupiter zien?",
+  "Wanneer zijn er vallende sterren?",
+  "Wanneer is de volgende zonsverduistering?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "astronomy",
+  "space",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-space-teacher/main/icon.png"
+}

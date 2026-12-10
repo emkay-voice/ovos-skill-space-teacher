@@ -1,0 +1,18 @@
+{"utterance": "quando è la prossima eclissi", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "quando è la prossima eclissi di sole", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "quando è la prossima eclissi di luna", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "quando ci sono le stelle cadenti", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
+{"utterance": "quando è il prossimo sciame meteorico", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
+{"utterance": "ci sono stelle cadenti stanotte", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
+{"utterance": "in che fase è la luna", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "quando c'è la luna piena", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "quando è la prossima luna piena", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "quali pianeti posso vedere stasera", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "quali pianeti ci sono in cielo", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "posso vedere giove stasera", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "a che ora tramonta il sole", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
+{"utterance": "a che ora sorge il sole", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
+{"utterance": "quando è il tramonto", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
+{"utterance": "cosa posso vedere in cielo stasera", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
+{"utterance": "cosa c'è in cielo stasera", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
+{"utterance": "parlami del cielo di stasera", "lang": "it-IT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}

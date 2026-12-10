@@ -1,0 +1,18 @@
+{"utterance": "noiz da hurrengo eklipsea", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "noiz da hurrengo eguzki eklipsea", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "noiz da hurrengo ilargi eklipsea", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "noiz daude izar iheskorrak", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
+{"utterance": "noiz da hurrengo meteoro zaparrada", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
+{"utterance": "izar iheskorrak daude gaur gauean", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
+{"utterance": "zein fasetan dago ilargia", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "noiz da ilbetea", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "noiz da hurrengo ilbetea", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "zein planeta ikus ditzaket gaur gauean", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "zein planeta daude zeruan", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "jupiter ikus dezaket gaur gauean", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "noiz sartzen da eguzkia", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
+{"utterance": "noiz ateratzen da eguzkia", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
+{"utterance": "zer ordutan sartzen da eguzkia", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
+{"utterance": "zer ikus dezaket zeruan gaur gauean", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
+{"utterance": "zer dago zeruan gaur gauean", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
+{"utterance": "hitz egin gaur gaueko zeruaz", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}

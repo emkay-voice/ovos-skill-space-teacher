@@ -1,0 +1,130 @@
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-space-teacher/main/icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Space Teacher
+
+> **Alpha, not reviewed yet** – none of the texts have been read through by an
+> astronomer, a science teacher or an astronomy educator yet, and twelve of
+> the fourteen languages are machine translated. It is out as an alpha, marked
+> as not reviewed here, on PyPI, in the control panel and in the Emkay store:
+> read [the guide](https://github.com/emkay-voice/ovos-skill-space-teacher/blob/main/docs/guide/README.md)
+> first, and tell me if something is wrong. See [Review](#review).
+
+The sky where you are, by voice. Ask what you can see in the sky tonight,
+when the sun sets, what phase the Moon is in and when it is full moon, whether
+you can see Jupiter, when there are shooting stars, or when the next eclipse
+you can see from here is. Everything is worked out **on the device**, for its
+place and the time now, with no network – so it works offline and on small
+devices (Emkay Light). Made for [Emkay](https://github.com/emkay-voice/emkay),
+works on any [OpenVoiceOS](https://openvoiceos.org).
+
+It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core),
+the shared library behind Emkay's teachers. This first release is milestone 1
+of the plan: the everyday answers. The star map, the lessons, star signs and
+the space station come later (see [What comes next](#what-comes-next)).
+
+[![Build](https://github.com/emkay-voice/ovos-skill-space-teacher/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-space-teacher/actions/workflows/publish.yml)
+
+## Examples
+
+- "What can I see in the sky tonight?" – when it gets dark, the Moon, the planets you can see with your own eyes (when, which direction, how high), and shooting stars
+- "When does the sun set?", "When does the sun rise tomorrow?", "How long is the day?"
+- "What phase is the Moon in?", "When is the next full moon?", "When is it new moon?"
+- "Which planets can I see tonight?", "Can I see Jupiter tonight?"
+- "When are there shooting stars?", "When are the Perseids?"
+- "When is the next eclipse?", "When is the next solar eclipse?"
+- "Hvad kan jeg se på himlen i aften?", "Hvornår går solen ned?", "Hvornår er det fuldmåne?"
+
+The questions are answered both as intents and in OVOS' common query, where the
+teacher answers before Wikipedia: it knows the sky here and now, which an
+encyclopedia can't. Every answer is written on the screen as it is said, with
+the Moon drawn in its phase.
+
+## The place
+
+The place is `location` in `mycroft.conf` (Location in the settings) – its
+latitude, longitude and time zone. With no location, or with OpenVoiceOS'
+default (Lawrence, Kansas, which nobody chose), the teacher says it doesn't
+know where you are and how to set it, instead of answering for the wrong sky.
+Nothing about where you live or look is kept.
+
+## How it works out the sky
+
+- The Sun, the Moon and the planets: [Astronomy Engine](https://github.com/cosinekitty/astronomy)
+  by Don Cross (MIT), pure Python – about an arcminute's accuracy, and all of
+  "tonight" in about a tenth of a second ([sky.py](sky.py)).
+- Dark enough for the planets: the Sun 6° below the horizon. A planet counts
+  as visible from 7° up (Mercury and Venus from 4°). Eight compass directions;
+  "low", "halfway up", "high up".
+- Shooting stars: the usual peaks from the International Meteor
+  Organization's calendar, said as "the night of …", with how bright the Moon
+  is that night.
+- Eclipses: only those that can be seen from the place – a partial or total
+  eclipse of the Moon with the Moon up, an eclipse of the Sun covering at
+  least 5% of it with the Sun up. Every answer about an eclipse of the Sun
+  ends with never looking straight at the Sun.
+- It can't see the clouds, and says so.
+
+## Data and licences
+
+Apache-2.0, and everything it uses fits with that. The bright stars for the
+star map (milestone 2) will come from the Yale Bright Star Catalog (NASA
+HEASARC, a US government work). HYG and OpenNGC are CC BY-SA 4.0 and will
+only ever be in a separate data package with its own licence and credit –
+never in this repository; a test checks it. Constellation lines are drawn by
+us, or their licence is checked first. NASA and JPL pictures are credited;
+logos and third-party pictures are not used. The International Space Station
+(milestone 5) is optional: it needs the network, shows in the network log and
+can be turned off. Star signs are explained astronomically, and astrology
+kindly but clearly as a tradition, not science. Details in
+[the guide](docs/guide/en/02-data-and-licences.md).
+
+## Review
+
+Every text is in [review.json](review.json), marked as not reviewed. A text
+counts as reviewed when it has a reviewer – an astronomer, a science teacher
+or an astronomy educator – and a date. Until every text in every language is
+reviewed, only alphas (`vX.Y.ZaN`) are released: the workflow's `reviewed` job
+stops anything else, and the README, PyPI, the control panel and the Emkay
+store say it isn't reviewed.
+
+`python tools/review.py --left` shows what's left, and
+`python tools/transcript.py da-DK "hvad kan jeg se på himlen i aften" --place kvistgaard --at 2026-12-10T20:45`
+prints an answer as it is said and written, for a place and a time.
+
+## A guide
+
+[docs/guide](docs/guide/README.md), in Danish and English, also as PDFs: what
+the teacher is and isn't, how it works out the sky, the data and licences,
+how to review – and every answer, worked out by the teacher itself for
+Kvistgård, Tromsø and a device with no location, the screens, and a review
+sheet with one line per text. Most of it is made by `tools/make_guide.py`
+(`--pdf` needs `pip install markdown weasyprint`).
+
+## What comes next
+
+1. ~~"What's in the sky tonight?" and the everyday answers~~ – this release
+2. The star map with the bright stars and the constellations ("shall I show it on the star map?")
+3. Levels 1 and 2 with "How big? How far?" and "Which planet?"
+4. Levels 3 and 4, star signs, NASA pictures, the starry sky as a calm screen
+5. The International Space Station (optional, network)
+
+## Settings
+
+In the control panel: whether it answers questions asked of the whole
+assistant, and whether it writes on the screen.
+
+## Languages
+
+All 14 Emkay languages: ca-ES, da-DK, de-DE, en-US, es-ES, eu-ES, fr-FR,
+gl-ES, it-IT, nb-NO, nl-NL, pt-BR, pt-PT and sv-SE. Danish and English are
+written by hand; the other twelve are machine translated
+([tools/translations](tools/translations)) and, like everything else here,
+not reviewed. Corrections go through OVOS Localize like every other skill.
+
+## Category
+**Education**
+
+## Tags
+#education #teacher #astronomy #space #sky #family
+
+## License
+
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.

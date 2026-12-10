@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-space-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-space-teacher",
+ "package_name": "ovos-skill-space-teacher",
+ "pip_spec": "ovos-skill-space-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professeur de l'espace",
+ "description": "Le ciel là où tu es, à la voix : ce que tu peux voir ce soir, le lever et le coucher du soleil, la phase de la Lune et la prochaine pleine lune, les planètes, les étoiles filantes et les éclipses – calculés sur l'appareil pour ton lieu et ton heure, sans internet. Les textes n'ont pas encore été relus par un astronome ou un professeur de sciences.",
+ "examples": [
+  "Qu'est-ce que je peux voir dans le ciel ce soir ?",
+  "À quelle heure le soleil se couche ?",
+  "Quand est la prochaine pleine lune ?",
+  "Est-ce que je peux voir Jupiter ce soir ?",
+  "Quand y a-t-il des étoiles filantes ?",
+  "Quand est la prochaine éclipse de Soleil ?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "astronomy",
+  "space",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-space-teacher/main/icon.png"
+}

@@ -1,0 +1,18 @@
+{"utterance": "quando é o próximo eclipse", "lang": "pt-BR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "quando é o próximo eclipse do sol", "lang": "pt-BR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "quando é o próximo eclipse da lua", "lang": "pt-BR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "quando tem estrelas cadentes", "lang": "pt-BR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
+{"utterance": "quando é a próxima chuva de estrelas", "lang": "pt-BR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
+{"utterance": "tem estrelas cadentes hoje à noite", "lang": "pt-BR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
+{"utterance": "em que fase está a lua", "lang": "pt-BR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "quando é lua cheia", "lang": "pt-BR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "quando é a próxima lua cheia", "lang": "pt-BR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "que planetas eu posso ver hoje à noite", "lang": "pt-BR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "que planetas tem no céu", "lang": "pt-BR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "dá para ver júpiter hoje à noite", "lang": "pt-BR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "que horas o sol se põe", "lang": "pt-BR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
+{"utterance": "que horas o sol nasce", "lang": "pt-BR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
+{"utterance": "quando é o pôr do sol", "lang": "pt-BR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
+{"utterance": "o que eu posso ver no céu hoje à noite", "lang": "pt-BR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
+{"utterance": "o que tem no céu hoje à noite", "lang": "pt-BR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
+{"utterance": "me fala do céu de hoje à noite", "lang": "pt-BR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}

@@ -1,0 +1,18 @@
+{"utterance": "cando é a próxima eclipse", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "cando é a próxima eclipse de sol", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "cando é a próxima eclipse de lúa", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "cando hai estrelas fugaces", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
+{"utterance": "cando é a próxima chuvia de estrelas", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
+{"utterance": "hai estrelas fugaces esta noite", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
+{"utterance": "en que fase está a lúa", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "cando hai lúa chea", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "cando é a próxima lúa chea", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "que planetas podo ver esta noite", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "que planetas hai no ceo", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "podo ver xúpiter esta noite", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "a que hora se pon o sol", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
+{"utterance": "a que hora nace o sol", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
+{"utterance": "cando é o solpor", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
+{"utterance": "que podo ver no ceo esta noite", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
+{"utterance": "que hai no ceo esta noite", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
+{"utterance": "fálame do ceo desta noite", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}

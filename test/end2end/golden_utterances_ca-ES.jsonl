@@ -1,0 +1,18 @@
+{"utterance": "quan és el proper eclipsi", "lang": "ca-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "quan és el proper eclipsi de sol", "lang": "ca-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "quan és el proper eclipsi de lluna", "lang": "ca-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "quan hi ha estels fugaços", "lang": "ca-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
+{"utterance": "quan és la propera pluja d'estels", "lang": "ca-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
+{"utterance": "hi ha estels fugaços aquesta nit", "lang": "ca-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
+{"utterance": "en quina fase és la lluna", "lang": "ca-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "quan hi ha lluna plena", "lang": "ca-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "quan és la propera lluna plena", "lang": "ca-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "quins planetes puc veure aquesta nit", "lang": "ca-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "quins planetes hi ha al cel", "lang": "ca-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "puc veure júpiter aquesta nit", "lang": "ca-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "a quina hora es pon el sol", "lang": "ca-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
+{"utterance": "a quina hora surt el sol", "lang": "ca-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
+{"utterance": "quan és la posta de sol", "lang": "ca-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
+{"utterance": "què puc veure al cel aquesta nit", "lang": "ca-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
+{"utterance": "què hi ha al cel aquesta nit", "lang": "ca-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
+{"utterance": "parla'm del cel d'aquesta nit", "lang": "ca-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}

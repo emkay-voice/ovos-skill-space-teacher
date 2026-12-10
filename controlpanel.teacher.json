@@ -1,0 +1,36 @@
+{
+ "controlpanel": 1,
+ "id": "space-teacher",
+ "title": "space.title",
+ "group": "learning",
+ "groups": [
+  {
+   "id": "learning",
+   "title": {
+    "key": "nav.group.learning",
+    "label": "Learning"
+   },
+   "order": 8,
+   "level": "everyday"
+  }
+ ],
+ "icon": "controlpanel.svg",
+ "bus": "ovos.teacher.space.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "space.intro"
+  },
+  {
+   "type": "text",
+   "text": "space.not_reviewed"
+  },
+  {
+   "type": "text",
+   "text": "space.place"
+  },
+  {
+   "type": "teacher-core"
+  }
+ ]
+}

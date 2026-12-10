@@ -1,0 +1,64 @@
+{
+ "controlpanel": 1,
+ "id": "space-teacher",
+ "title": "space.title",
+ "group": "learning",
+ "groups": [
+  {
+   "id": "learning",
+   "title": {
+    "key": "nav.group.learning",
+    "label": "Learning"
+   },
+   "order": 8,
+   "level": "everyday"
+  }
+ ],
+ "icon": "controlpanel.svg",
+ "bus": "ovos.teacher.space.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "space.intro"
+  },
+  {
+   "type": "text",
+   "text": "space.not_reviewed"
+  },
+  {
+   "type": "text",
+   "text": "space.place"
+  },
+  {
+   "type": "actions",
+   "actions": [
+    {
+     "label": "common.stop",
+     "send": "ovos.teacher.space.stop"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "answer_questions",
+     "label": "teacher.answer_questions",
+     "hint": "teacher.answer_questions.hint",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "show_board",
+     "label": "teacher.show_board",
+     "hint": "teacher.show_board.hint",
+     "type": "checkbox",
+     "default": true
+    }
+   ]
+  }
+ ]
+}

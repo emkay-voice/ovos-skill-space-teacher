@@ -1,0 +1,18 @@
+{"utterance": "wanneer is de volgende verduistering", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "wanneer is de volgende zonsverduistering", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "wanneer is de volgende maansverduistering", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "wanneer zijn er vallende sterren", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
+{"utterance": "wanneer is de volgende meteorenzwerm", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
+{"utterance": "zijn er vannacht vallende sterren", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "meteors.intent", "machine_generated": true}
+{"utterance": "in welke fase is de maan", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "wanneer is het volle maan", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "wanneer is de volgende volle maan", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "moon.intent", "machine_generated": true}
+{"utterance": "welke planeten kan ik vanavond zien", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "welke planeten staan aan de hemel", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "kan ik vanavond jupiter zien", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
+{"utterance": "wanneer gaat de zon onder", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
+{"utterance": "wanneer komt de zon op", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
+{"utterance": "hoe laat is de zonsondergang", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
+{"utterance": "wat kan ik vanavond aan de hemel zien", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
+{"utterance": "wat staat er vanavond aan de hemel", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
+{"utterance": "vertel me over de hemel vanavond", "lang": "nl-NL", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}

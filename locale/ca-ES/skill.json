@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-space-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-space-teacher",
+ "package_name": "ovos-skill-space-teacher",
+ "pip_spec": "ovos-skill-space-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professor de l'espai",
+ "description": "El cel on ets, amb la veu: què pots veure aquesta nit, la sortida i la posta del sol, la fase de la Lluna i la propera lluna plena, els planetes, els estels fugaços i els eclipsis – calculat al dispositiu per al teu lloc i la teva hora, sense internet. Els textos encara no els ha revisat cap astrònom ni cap professor de ciències.",
+ "examples": [
+  "Què puc veure al cel aquesta nit?",
+  "A quina hora es pon el sol?",
+  "Quan és la propera lluna plena?",
+  "Puc veure Júpiter aquesta nit?",
+  "Quan hi ha estels fugaços?",
+  "Quan és el proper eclipsi de sol?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "astronomy",
+  "space",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-space-teacher/main/icon.png"
+}

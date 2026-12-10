@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-space-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-space-teacher",
+ "package_name": "ovos-skill-space-teacher",
+ "pip_spec": "ovos-skill-space-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Rymdläraren",
+ "description": "Himlen där du är, med rösten: vad du kan se i kväll, soluppgång och solnedgång, månens fas och nästa fullmåne, planeterna, stjärnfall och förmörkelser – uträknat på enheten för din plats och tid, utan internet. Texterna är ännu inte granskade av en astronom eller en NO-lärare.",
+ "examples": [
+  "Vad kan jag se på himlen i kväll?",
+  "När går solen ner?",
+  "När är det fullmåne?",
+  "Kan jag se Jupiter i kväll?",
+  "När finns det stjärnfall?",
+  "När är nästa solförmörkelse?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "astronomy",
+  "space",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-space-teacher/main/icon.png"
+}

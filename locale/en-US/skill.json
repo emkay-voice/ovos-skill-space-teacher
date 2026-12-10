@@ -1,0 +1,29 @@
+{
+ "skill_id": "ovos-skill-space-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-space-teacher",
+ "package_name": "ovos-skill-space-teacher",
+ "pip_spec": "ovos-skill-space-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Space Teacher",
+ "description": "The sky where you are, by voice: what you can see tonight, sunrise and sunset, the Moon's phase and the next full moon, the planets, shooting stars and eclipses – worked out on the device for your place and time, with no internet. The texts are not yet reviewed by an astronomer or a science teacher.",
+ "examples": [
+  "What can I see in the sky tonight?",
+  "When does the sun set?",
+  "When is the next full moon?",
+  "What phase is the Moon in?",
+  "Can I see Jupiter tonight?",
+  "Which planets can I see tonight?",
+  "When are there shooting stars?",
+  "When is the next solar eclipse?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "astronomy",
+  "space",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-space-teacher/main/icon.png"
+}

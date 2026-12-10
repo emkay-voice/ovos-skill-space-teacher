@@ -1,0 +1,271 @@
+"""The Space Teacher: the sky worked out right, the questions heard, the
+answers said in every language – and never an answer for the wrong place."""
+import datetime as dt
+import json
+import os
+import re
+from os.path import dirname, join
+from zoneinfo import ZoneInfo
+
+import pytest
+from ovos_bus_client.message import Message
+from ovos_teacher_core.testing import check_locale
+from ovos_utils.fakebus import FakeBus
+
+from ovos_skill_space_teacher import SpaceTeacherSkill, board, sky
+
+ROOT = dirname(dirname(__file__))
+LOCALE = join(ROOT, "locale")
+LANGS = ["da-DK"] + sorted(d for d in os.listdir(LOCALE) if d != "da-DK")
+OWN = ["da-DK", "en-US"]
+CPH = ZoneInfo("Europe/Copenhagen")
+KVISTGAARD = sky.Place(56.0015, 12.4986, CPH, "Kvistgård")
+
+
+def pack(lang):
+    with open(join(LOCALE, lang, "teacher.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+# ---- the sky, checked against what almanacs say ------------------------------------
+
+def test_sun_in_kvistgaard_in_december():
+    d = sky.sun_day(KVISTGAARD, dt.date(2026, 12, 10))
+    assert (d.rise.hour, d.set.hour) == (8, 15)
+    assert 7 * 60 < d.length.total_seconds() / 60 < 7 * 60 + 15
+
+
+def test_midnight_sun_and_polar_night_far_north():
+    tromso = sky.Place(69.65, 18.96, ZoneInfo("Europe/Oslo"))
+    assert sky.sun_day(tromso, dt.date(2026, 12, 21)).kind == "down"
+    assert sky.sun_day(tromso, dt.date(2026, 6, 21)).kind == "up"
+    assert sky.night(tromso, dt.datetime(2026, 6, 21, 22, tzinfo=tromso.tz)) is None
+
+
+def test_full_moon_christmas_2026():
+    # full moon 24 December 2026, 01:28 UTC
+    full = sky.next_phase(dt.datetime(2026, 12, 10, tzinfo=CPH), 180, dt.timezone.utc)
+    assert full.date() == dt.date(2026, 12, 24) and abs(full.hour * 60 + full.minute - 88) <= 3
+
+
+def test_moon_phases():
+    assert sky.moon_now(dt.datetime(2026, 12, 24, 2, 28, tzinfo=CPH)).phase == "full"
+    m = sky.moon_now(dt.datetime(2026, 12, 10, 20, 45, tzinfo=CPH))
+    assert m.phase == "waxing_crescent" and m.waxing and m.lit < 10
+
+
+def test_planets_tonight_in_kvistgaard():
+    n = sky.night(KVISTGAARD, dt.datetime(2026, 12, 10, 20, 45, tzinfo=CPH))
+    seen = {s.planet: s for s in sky.planets(KVISTGAARD, n)}
+    assert set(seen) == {"venus", "mars", "jupiter", "saturn"}
+    assert seen["saturn"].kind == "evening" and sky.direction(seen["saturn"].first_az) == "sw"
+    assert seen["venus"].kind == "morning" and seen["venus"].mag < -4
+    assert sky.why_not("mercury", n.start) == "sun"
+
+
+def test_eclipses_seen_from_denmark():
+    now = dt.datetime(2026, 12, 10, tzinfo=CPH)
+    sun = sky.next_solar(KVISTGAARD, now)
+    assert sun.peak.date() == dt.date(2027, 8, 2) and sun.kind == "partial" and 0.15 < sun.obscuration < 0.35
+    moon = sky.next_lunar(KVISTGAARD, now)
+    assert moon.peak.date() == dt.date(2028, 1, 12) and moon.kind == "partial"
+
+
+def test_geminids_in_december():
+    sh = sky.next_shower(KVISTGAARD, dt.date(2026, 12, 10))
+    assert sh.shower.id == "geminids" and sh.peak == dt.date(2026, 12, 14) and sh.active_now
+
+
+def test_a_tonight_is_quick_enough_for_a_small_device():
+    import time
+    t = time.time()
+    n = sky.night(KVISTGAARD, dt.datetime(2026, 12, 10, 18, tzinfo=CPH))
+    sky.planets(KVISTGAARD, n)
+    sky.moon_night(KVISTGAARD, n)
+    sky.next_lunar(KVISTGAARD, n.start)
+    sky.next_solar(KVISTGAARD, n.start)
+    assert time.time() - t < 2
+
+
+# ---- the skill on a fake bus --------------------------------------------------------
+
+def loc(name="Kvistgård", lat=56.0015, lon=12.4986, tz="Europe/Copenhagen", country="DK", region="84"):
+    return {"city": {"name": name, "state": {"code": region, "country": {"code": country}}},
+            "coordinate": {"latitude": lat, "longitude": lon}, "timezone": {"code": tz}}
+
+
+OVOS_DEFAULT = {"city": {"name": "Lawrence", "state": {"code": "KS", "country": {"code": "US"}}},
+                "coordinate": {"latitude": 38.971669, "longitude": -95.23525}, "timezone": {"code": "America/Chicago"}}
+
+
+@pytest.fixture
+def skill(tmp_path, monkeypatch):
+    SpaceTeacherSkill.__del__ = lambda self: None
+    state = {"lang": "da-DK", "loc": loc()}
+    monkeypatch.setattr(SpaceTeacherSkill, "lang", property(lambda self: state["lang"]))
+    monkeypatch.setattr(SpaceTeacherSkill, "location", property(lambda self: state["loc"]))
+    s = SpaceTeacherSkill(bus=FakeBus(), skill_id="ovos-skill-space-teacher.test")
+    s.settings["learners_file"] = str(tmp_path / "learners.json")
+    s.initialize()
+    s.clock = dt.datetime(2026, 12, 10, 20, 45, tzinfo=CPH)
+    s.state, s.said, s.boards = state, [], []
+    s.say = lambda text, *a, **k: s.said.append(text)
+    s.speak = lambda text, *a, **k: s.said.append(text)
+    s.show_board = lambda b: s.boards.append(b)
+    yield s
+    s.shutdown()
+
+
+QUESTIONS = {
+    "da-DK": {"hvad kan jeg se på himlen i aften": "q_tonight", "hvornår går solen ned": "q_sunset",
+              "hvornår står solen op i morgen": "q_sunrise", "hvor lang er dagen i dag": "q_daylength",
+              "hvilken fase er månen i": "q_moon_phase", "hvornår er det fuldmåne": "q_full_moon",
+              "hvornår er der nymåne": "q_new_moon", "hvor er månen i aften": "q_moon",
+              "hvilke planeter kan jeg se i aften": "q_planets", "kan jeg se jupiter i aften": "planet:jupiter",
+              "hvor er venus": "planet:venus", "hvornår er der stjerneskud": "q_meteors",
+              "hvornår er perseiderne": "q_meteors", "hvornår er den næste formørkelse": "q_eclipse",
+              "hvornår er der solformørkelse": "q_eclipse_sun", "hvornår er den næste måneformørkelse": "q_eclipse_moon",
+              "hvordan bliver vejret i morgen": None, "hvad er klokken": None},
+    "en-US": {"what can I see in the sky tonight": "q_tonight", "when does the sun set": "q_sunset",
+              "when is sunrise tomorrow": "q_sunrise", "what phase is the moon in": "q_moon_phase",
+              "when is the next full moon": "q_full_moon", "which planets can I see tonight": "q_planets",
+              "can I see Saturn tonight": "planet:saturn", "when are there shooting stars": "q_meteors",
+              "when is the next solar eclipse": "q_eclipse_sun", "when is the next lunar eclipse": "q_eclipse_moon",
+              "what's the weather like tomorrow": None, "what time is it": None},
+}
+
+
+@pytest.mark.parametrize("lang", OWN)
+def test_the_questions_are_heard(skill, lang):
+    skill.state["lang"] = lang
+    for q, kind in QUESTIONS[lang].items():
+        assert skill.what(q) == kind, (lang, q)
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_every_question_is_answered_in_every_language(skill, lang):
+    skill.state["lang"] = lang
+    kinds = ["q_tonight", "q_sunset", "q_sunrise", "q_daylength", "q_moon_phase", "q_moon", "q_full_moon",
+             "q_new_moon", "q_planets", "planet:jupiter", "planet:mercury", "planet:uranus", "planet:earth",
+             "q_meteors", "q_eclipse", "q_eclipse_sun", "q_eclipse_moon"]
+    for at in (dt.datetime(2026, 12, 10, 12, tzinfo=CPH), dt.datetime(2026, 12, 10, 20, 45, tzinfo=CPH),
+               dt.datetime(2026, 12, 24, 3, tzinfo=CPH), dt.datetime(2027, 6, 21, 23, tzinfo=CPH)):
+        skill.clock = at
+        for kind in kinds:
+            a = skill.sky_answer("", kind)
+            assert a.lines, (lang, kind)
+            for said, written in a.lines:
+                assert said.strip() and written.strip(), (lang, kind)
+                assert "{" not in said and "}" not in written, (lang, kind, said)
+            assert board.svg(a.board()).startswith("<svg")
+
+
+def test_far_north_and_south(skill):
+    skill.state["loc"] = loc("Tromsø", 69.65, 18.96, "Europe/Oslo", "NO", "55")
+    skill.clock = dt.datetime(2026, 12, 21, 12, tzinfo=ZoneInfo("Europe/Oslo"))
+    assert "mørketid" in skill.sky_answer("hvornår står solen op").said
+    skill.state["loc"] = loc("Sydney", -33.87, 151.21, "Australia/Sydney", "AU", "NSW")
+    skill.clock = dt.datetime(2026, 12, 19, 21, tzinfo=ZoneInfo("Australia/Sydney"))
+    a = skill.sky_answer("hvilken fase er månen i")
+    assert a.drawing["south"] is True and "scale(-1 1)" in board.svg(a.board())
+
+
+@pytest.mark.parametrize("where", [{}, OVOS_DEFAULT, {"city": {"name": "Somewhere"}}])
+def test_never_an_answer_for_the_wrong_place(skill, where):
+    skill.state["loc"] = where
+    for lang in OWN:
+        skill.state["lang"] = lang
+        a = skill.sky_answer("", "q_tonight")
+        assert [s for s, _ in a.lines] == [skill._teacher().renderer.line("no_place")]
+
+
+def test_kvistgaard_tonight_in_danish(skill):
+    said = skill.sky_answer("hvad kan jeg se på himlen i aften").said
+    for part in ("Saturn står halvt oppe mod sydvest lige nu", "Jupiter kommer op mod øst",
+                 "Venus er først oppe sidst på natten", "geminiderne er bedst natten til mandag den fjortende december",
+                 "skyerne kan jeg ikke se"):
+        assert part in said, part
+    # in the order the planets show up
+    assert said.index("Saturn") < said.index("Jupiter") < said.index("Mars") < said.index("Venus")
+
+
+def test_times_said_and_written(skill):
+    r = skill._teacher().renderer
+    t = dt.datetime(2026, 12, 10, 15, 35, 40, tzinfo=CPH)
+    c = skill.clock_words(t, r)
+    assert (c.said, c.written) == ("15 36", "15.36")
+    c = skill.clock_words(dt.datetime(2026, 12, 10, 8, 5, tzinfo=CPH), r)
+    assert (c.said, c.written) == ("8 nul 5", "8.05")
+    skill.state["lang"] = "en-US"
+    r = skill._teacher().renderer
+    c = skill.clock_words(t, r)
+    assert (c.said, c.written) == ("3:36 PM", "3:36 PM")
+    d = skill.date_words(dt.date(2026, 12, 14), r, dt.date(2026, 12, 10))
+    assert (d.said, d.written) == ("Monday, December fourteenth", "Monday, December 14")
+
+
+def test_the_eclipse_of_the_sun_always_warns_about_looking(skill):
+    for lang in LANGS:
+        skill.state["lang"] = lang
+        lines = [s for s, _ in skill.sky_answer("", "q_eclipse_sun").lines]
+        assert lines[-1] == skill._teacher().renderer.line("eclipse_sun_safe"), lang
+
+
+def test_common_query(skill):
+    data = skill.answer_question("hvornår er det fuldmåne")
+    assert data["conf"] >= 0.9 and "24." in " ".join(data["board"]["lines"])
+    assert skill.answer_question("hvem var H.C. Andersen") is None
+    msg = Message("question:action", {"skill_id": skill.skill_id, "callback_data": {"kind": "own", **data}})
+    skill.handle_question_action(msg)
+    assert skill.boards and skill.said == [data["answer"]]
+
+
+def test_intents(skill):
+    skill.handle_sky(Message("ovos-skill-space-teacher.test:tonight.intent",
+                             {"utterance": "hvad kan jeg se på himlen i aften"}))
+    assert len(skill.said) == len(skill.boards) > 5
+    skill.said.clear()
+    skill.handle_sky(Message("ovos-skill-space-teacher.test:moon.intent", {"utterance": "månen"}))
+    assert skill.said and "Månen" in skill.said[0]
+
+
+def test_lessons_are_coming(skill):
+    skill.handle_lesson(Message("x", {"utterance": "lær mig om rummet"}))
+    assert skill.said == [skill._teacher().renderer.line("lessons_later")]
+
+
+# ---- the texts ------------------------------------------------------------------------
+
+def test_every_language_has_the_same_texts():
+    assert check_locale(LOCALE, LANGS) == []
+    keys = set(pack("da-DK"))
+    for lang in LANGS:
+        assert {k for k in pack(lang) if not k.startswith("_")} == keys, lang
+
+
+def test_every_question_word_list_in_every_language():
+    names = set(os.listdir(join(LOCALE, "da-DK")))
+    for lang in LANGS:
+        assert set(os.listdir(join(LOCALE, lang))) == names, lang
+
+
+# ---- licences: nothing share-alike in the Apache code ----------------------------------
+
+def test_no_share_alike_data_in_the_package():
+    for dirpath, _, files in os.walk(ROOT):
+        if any(p in dirpath for p in (".git", ".venv", "node_modules", "build", "dist")):
+            continue
+        for f in files:
+            low = f.lower()
+            assert not re.search(r"hyg|openngc|ngc\.csv|stellarium", low), join(dirpath, f)
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_the_golden_utterances_are_understood(skill, lang):
+    """Every sentence the routing test sends here is also read right by the teacher itself."""
+    skill.state["lang"] = lang
+    with open(join(ROOT, "test", "end2end", f"golden_utterances_{lang}.jsonl"), encoding="utf-8") as f:
+        rows = [json.loads(line) for line in f if line.strip()]
+    assert rows
+    for row in rows:
+        assert skill.what(row["utterance"]), (lang, row["utterance"])

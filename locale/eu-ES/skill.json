@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-space-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-space-teacher",
+ "package_name": "ovos-skill-space-teacher",
+ "pip_spec": "ovos-skill-space-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Espazioko irakaslea",
+ "description": "Zauden lekuko zerua, ahotsez: gaur gauean zer ikus dezakezun, eguzkiaren irteera eta sartzea, Ilargiaren fasea eta hurrengo ilargi betea, planetak, izar iheskorrak eta eklipseak – gailuan kalkulatuta zure leku eta ordurako, internetik gabe. Testuak ez ditu oraindik astronomo batek edo zientzia-irakasle batek berrikusi.",
+ "examples": [
+  "Zer ikus dezaket zeruan gaur gauean?",
+  "Noiz sartzen da eguzkia?",
+  "Noiz da hurrengo ilargi betea?",
+  "Jupiter ikus dezaket gaur gauean?",
+  "Noiz daude izar iheskorrak?",
+  "Noiz da hurrengo eguzki-eklipsea?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "astronomy",
+  "space",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-space-teacher/main/icon.png"
+}

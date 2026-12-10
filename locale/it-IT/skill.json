@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-space-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-space-teacher",
+ "package_name": "ovos-skill-space-teacher",
+ "pip_spec": "ovos-skill-space-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Insegnante dello spazio",
+ "description": "Il cielo dove sei, con la voce: cosa puoi vedere stasera, l'alba e il tramonto, la fase della Luna e la prossima luna piena, i pianeti, le stelle cadenti e le eclissi – calcolati sul dispositivo per il tuo luogo e la tua ora, senza internet. I testi non sono ancora stati rivisti da un astronomo o da un insegnante di scienze.",
+ "examples": [
+  "Cosa posso vedere in cielo stasera?",
+  "A che ora tramonta il sole?",
+  "Quando è la prossima luna piena?",
+  "Posso vedere Giove stasera?",
+  "Quando ci sono le stelle cadenti?",
+  "Quando è la prossima eclissi di Sole?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "astronomy",
+  "space",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-space-teacher/main/icon.png"
+}

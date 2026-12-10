@@ -1,0 +1,579 @@
+"""Space Teacher: the sky where you are – the Sun, the Moon, the planets,
+shooting stars and eclipses – and, later, lessons about the universe.
+
+Milestone 1 (claude/space-teacher-plan.md) is the everyday part: "what can I
+see in the sky tonight?", "when does the sun set?", "when is it full moon?",
+"can I see Jupiter tonight?", "when are there shooting stars?", "when is the
+next eclipse?". Everything is worked out on the device for the place and the
+time (sky.py, with Astronomy Engine) – no network, so it works in Emkay
+Light and offline.
+
+The place is ``location`` in mycroft.conf. When there is none, or it is
+OpenVoiceOS' default (Lawrence, Kansas – nobody chose it), the teacher says
+so and how to set it, instead of answering for the wrong sky.
+
+Built on ovos-teacher-core: the learners, the listening, the screen, the
+safety layer and answering in OVOS' common query. The lessons (levels 1–4)
+come in later milestones; until then "teach me about space" says what can
+be asked already.
+"""
+import datetime as dt
+import re
+import time
+from os.path import dirname, join
+from typing import List, Optional, Tuple
+
+from ovos_teacher_core.care import is_ovos_default
+from ovos_teacher_core.progress import TopicsProgress
+from ovos_teacher_core.skill import TeacherSkill
+from ovos_teacher_core.speech import Renderer, Said
+from ovos_utils import classproperty
+from ovos_utils.process_utils import RuntimeRequirements
+
+from . import board, sky
+
+#: the questions, most particular first: the first whose phrases are in the
+#: sentence answers it ("when is the next full moon" is about the full moon,
+#: not the Moon in general)
+ASKS = ("q_eclipse_sun", "q_eclipse_moon", "q_eclipse", "q_meteors", "q_full_moon", "q_new_moon",
+        "q_moon_phase", "q_moon", "q_sunrise", "q_sunset", "q_daylength", "q_planets", "q_tonight")
+FAINT = ("uranus", "neptune")
+#: how sure the teacher is that a question is its own – high: the sky here is
+#: worked out, Wikipedia can't know it
+CONF = 0.92
+#: the star map (milestone 2): "shall I show it on the star map?" once it exists
+STAR_MAP = False
+
+
+def _norm(text: str) -> str:
+    text = re.sub(r"[^\w\s]", " ", (text or "").lower().replace("-", " "))
+    return f" {' '.join(text.split())} "
+
+
+class Answer:
+    """What is said, line by line, and what is shown while it is."""
+
+    def __init__(self, title: str, place: str = "", drawing: Optional[dict] = None):
+        self.title, self.place, self.drawing = title, place, drawing
+        self.lines: List[Tuple[str, str]] = []          # (said, written)
+
+    def add(self, pair):
+        self.lines.append(pair)
+        return self
+
+    @property
+    def said(self) -> str:
+        return " ".join(s for s, _ in self.lines)
+
+    def board(self, upto: Optional[int] = None) -> dict:
+        written = [w for _, w in self.lines]
+        upto = len(written) if upto is None else upto
+        return {"title": self.title, "place": self.place, "lines": written[:upto + 1],
+                "current": written[min(upto, len(written) - 1)] if written else "", "drawing": self.drawing}
+
+
+class SpaceTeacherSkill(TeacherSkill):
+    teacher_id = "space"
+
+    @classproperty
+    def runtime_requirements(self):
+        # everything is worked out on the device: no network needed at any time
+        return RuntimeRequirements(
+            internet_before_load=False, network_before_load=False,
+            requires_internet=False, requires_network=False,
+            no_internet_fallback=True, no_network_fallback=True)
+
+    @property
+    def curriculum_dir(self):
+        return join(dirname(__file__), "curriculum")
+
+    @property
+    def locale_root(self):
+        return join(dirname(__file__), "locale")
+
+    def make_engines(self):
+        return []                   # the lessons come in milestone 3
+
+    def announced_engines(self):
+        return []
+
+    def make_progress(self, path, owner):
+        # only "topic gone through" – nothing about where the learner lives or looks
+        return TopicsProgress(path, owner=owner)
+
+    def initialize(self):
+        super().initialize()
+        self.clock = None           # a fixed "now" for tests, the guide and demos
+        for name in ("tonight", "sun", "moon", "planets", "meteors", "eclipse"):
+            self.register_intent_file(f"{name}.intent", self.handle_sky)
+
+    # ---- where and when ---------------------------------------------------------
+    def place(self) -> Optional[sky.Place]:
+        """The device's place from mycroft.conf – None when it has none, or
+        OpenVoiceOS' default that nobody chose."""
+        loc = self.location or {}
+        if not loc or is_ovos_default(loc):
+            return None
+        try:
+            lat = float(loc["coordinate"]["latitude"])
+            lon = float(loc["coordinate"]["longitude"])
+        except (KeyError, TypeError, ValueError):
+            return None
+        tz = None
+        try:
+            from zoneinfo import ZoneInfo
+            tz = ZoneInfo(loc["timezone"]["code"])
+        except Exception:  # noqa: BLE001 – no tz database (a small device): the offset mycroft.conf has
+            try:
+                tz = dt.timezone(dt.timedelta(milliseconds=int(loc["timezone"]["offset"])))
+            except Exception:  # noqa: BLE001
+                tz = dt.datetime.now().astimezone().tzinfo
+        name = ((loc.get("city") or {}).get("name") or "").strip()
+        return sky.Place(lat, lon, tz, name)
+
+    def now(self, place: sky.Place) -> dt.datetime:
+        if self.clock:
+            return self.clock.astimezone(place.tz)
+        return dt.datetime.now(place.tz)
+
+    # ---- how values are said and written ------------------------------------------
+    def _words(self, lang=None) -> Renderer:
+        lang = lang or self.lang
+        if not hasattr(self, "_renderers"):
+            self._renderers = {}
+        if lang not in self._renderers:
+            self._renderers[lang] = Renderer(lang, [self.locale_root], self.say_value)
+        return self._renderers[lang]
+
+    #: fields whose value is an id said with a word from the texts
+    FIELD_WORDS = {"planet": "name_", "dir": "dir_", "best_dir": "dir_", "height": "height_",
+                   "shower": "shower_", "at_start": ""}
+
+    def say_value(self, value, field, lang):
+        if isinstance(value, str):
+            prefix = self.FIELD_WORDS.get(field.lower())
+            if prefix is not None and self._words(lang).has(prefix + value):
+                return self._words(lang).line(prefix + value)
+        return None
+
+    def clock_words(self, when: dt.datetime, r: Renderer) -> Said:
+        """"15 35" said and "15.35" written in Danish, "3:35 PM" in English."""
+        when = when + dt.timedelta(seconds=30)          # to the nearest minute
+        h, m = when.hour, when.minute
+        twelve = r.has("clock_hours") and r.line("clock_hours").strip() == "12"
+        data = {"hour": ((h % 12) or 12) if twelve else h, "mm": f"{m:02d}", "m": m,
+                "ampm": r.line("clock_am" if h < 12 else "clock_pm")}
+        if m == 0 and r.has("clock_said_hour"):
+            said = r.line("clock_said_hour", data)
+        elif m < 10 and r.has("clock_said_low"):
+            said = r.line("clock_said_low", data)
+        else:
+            said = r.line("clock_said", data)
+        return Said(said, r.line("clock_written", data))
+
+    def about(self, when: dt.datetime, step: int = 5) -> dt.datetime:
+        """A time rounded to ``step`` minutes – "about 16.10", not "16.07"."""
+        minutes = round((when.hour * 60 + when.minute + when.second / 60) / step) * step
+        return when.replace(hour=0, minute=0, second=0, microsecond=0) + dt.timedelta(minutes=minutes)
+
+    def date_words(self, day: dt.date, r: Renderer, today: dt.date, relative: bool = True) -> Said:
+        """"mandag den 14. december" (said "den fjortende") – "i dag" and "i
+        morgen" when ``relative`` – with the year when it isn't this one."""
+        if relative:
+            if day == today:
+                return Said(r.line("date_today"))
+            if day == today + dt.timedelta(days=1):
+                return Said(r.line("date_tomorrow"))
+        # the days said as words ("den fjortende") where a language has them in its texts
+        ordinals = [o.strip() for o in r.line("day_ordinals").split(",")] if r.has("day_ordinals") else []
+        ordinals = ordinals if len(ordinals) == 31 and all(ordinals) else []
+        data = {"weekday": r.line(f"weekday_{day.weekday()}"), "month": r.line(f"month_{day.month}"),
+                "day": day.day, "year": day.year}
+        key = "date"
+        if day.year != today.year:
+            key += "_year"
+        written = r.line(key, data)
+        if len(ordinals) >= day.day:
+            data["day"] = ordinals[day.day - 1].strip()
+            return Said(r.line(key + "_said" if r.has(key + "_said") else key, data), written)
+        return Said(written)
+
+    def duration_words(self, length: dt.timedelta, r: Renderer) -> str:
+        minutes = int(round(length.total_seconds() / 60))
+        h, m = divmod(minutes, 60)
+        parts = []
+        if h:
+            parts.append(r.line("dur_hour" if h == 1 else "dur_hours", {"n": h}))
+        if m:
+            parts.append(r.line("dur_minute" if m == 1 else "dur_minutes", {"n": m}))
+        return r.join(parts) or r.line("dur_minutes", {"n": 0})
+
+    def _fill(self, data: dict, r: Renderer, today: dt.date) -> dict:
+        """Times, dates and lengths as words, said and written."""
+        out = {}
+        for k, v in data.items():
+            if isinstance(v, dt.datetime):
+                out[k] = self.clock_words(v, r)
+            elif isinstance(v, dt.date):
+                # "i dag", "i morgen" only where a day is asked about – a night of
+                # shooting stars is always said with its date
+                out[k] = self.date_words(v, r, today, relative=k == "day")
+            elif isinstance(v, dt.timedelta):
+                out[k] = Said(self.duration_words(v, r))
+            else:
+                out[k] = v
+        return out
+
+    def line(self, r: Renderer, key: str, data: Optional[dict] = None, today: Optional[dt.date] = None):
+        return r.pair(key, self._fill(data or {}, r, today or dt.date.today()))
+
+    # ---- the answers ---------------------------------------------------------------------
+    def _found(self, said: str, name: str, lang) -> int:
+        """How long the longest phrase of ``name``.voc in ``said`` is (0: none)."""
+        best = 0
+        for phrase in self.voc_list(name, lang) or []:
+            p = _norm(phrase)
+            if p.strip() and p in said:
+                best = max(best, len(p))
+        return best
+
+    def what(self, utterance: str, lang=None) -> Optional[str]:
+        """Which sky question ``utterance`` is – a q_ name, "planet:<id>", or None."""
+        lang = lang or self.lang
+        said = _norm(utterance)
+        named = [p for p in sky.PLANETS + FAINT + ("earth",) if self._found(said, "name_" + p, lang)]
+        for q in ASKS:
+            if not self._found(said, q, lang):
+                continue
+            if q in ("q_planets", "q_tonight") and len(named) == 1:
+                return "planet:" + named[0]
+            return q
+        if len(named) == 1 and self._found(said, "q_see", lang):
+            return "planet:" + named[0]
+        return None
+
+    def wants_tomorrow(self, utterance: str, lang=None) -> Optional[bool]:
+        said = _norm(utterance)
+        if self._found(said, "day_tomorrow", lang or self.lang):
+            return True
+        if self._found(said, "day_today", lang or self.lang):
+            return False
+        return None
+
+    def sky_answer(self, utterance: str, kind: Optional[str] = None) -> Optional[Answer]:
+        """The answer to a question about the sky here, or None if it isn't one."""
+        kind = kind or self.what(utterance)
+        if not kind:
+            return None
+        r = self._teacher().renderer
+        place = self.place()
+        if place is None:
+            a = Answer(r.pair("title_no_place")[1])
+            return a.add(r.pair("no_place"))
+        now = self.now(place)
+        if kind.startswith("planet:"):
+            return self.planet_answer(kind.split(":", 1)[1], place, now, r)
+        if kind == "q_tonight":
+            return self.tonight(place, now, r)
+        if kind == "q_planets":
+            return self.planets_answer(place, now, r)
+        if kind in ("q_sunrise", "q_sunset", "q_daylength"):
+            return self.sun_answer(kind, place, now, r, self.wants_tomorrow(utterance))
+        if kind in ("q_moon_phase", "q_moon", "q_full_moon", "q_new_moon"):
+            return self.moon_answer(kind, place, now, r)
+        if kind == "q_meteors":
+            named = [s.id for s in sky.SHOWERS if self._found(_norm(utterance), "shower_" + s.id, self.lang)]
+            return self.meteors_answer(place, now, r, named[0] if len(named) == 1 else None)
+        return self.eclipse_answer(kind, place, now, r)
+
+    # the Sun
+    def sun_answer(self, kind, place, now, r, tomorrow) -> Answer:
+        a = Answer(r.pair("title_sun")[1], place.name)
+        today = now.date()
+        day = today + dt.timedelta(days=1) if tomorrow else today
+        sd = sky.sun_day(place, day)
+        if sd.kind != "normal":
+            return a.add(self.line(r, f"sun_{sd.kind}_all", {"day": day}, today))
+        if kind == "q_daylength":
+            a.add(self.line(r, "sun_length", {"day": day, "length": sd.length}, today))
+            return a.add(self.line(r, "sun_times", {"rise": sd.rise, "set": sd.set}, today))
+        rising = kind == "q_sunrise"
+        when = sd.rise if rising else sd.set
+        if tomorrow is None and when < now:
+            # asked after today's: tomorrow's – and what today's was
+            nxt = sky.sun_day(place, today + dt.timedelta(days=1))
+            if not rising:
+                a.add(self.line(r, "sun_set_past", {"time": sd.set}, today))
+            if (nxt.rise if rising else nxt.set):
+                a.add(self.line(r, "sun_rise" if rising else "sun_set_next",
+                                {"time": nxt.rise if rising else nxt.set, "day": nxt.day}, today))
+            sd = nxt
+        else:
+            a.add(self.line(r, "sun_rise" if rising else "sun_set", {"time": when, "day": day}, today))
+        if sd.length:
+            a.add(self.line(r, "sun_length_short", {"length": sd.length}, today))
+        solstice = self.solstice_near(now)
+        if solstice:
+            a.add(self.line(r, solstice[0], {"date": solstice[1]}, today))
+        return a
+
+    def solstice_near(self, now: dt.datetime):
+        """("solstice_winter", date) within a week of the shortest or longest day."""
+        import astronomy as ae
+        s = ae.Seasons(now.year)
+        for key, t in (("solstice_winter", s.dec_solstice), ("solstice_summer", s.jun_solstice)):
+            day = sky.local(t, now.tzinfo).date()
+            if 0 <= (day - now.date()).days <= 7:
+                return key, day
+        return None
+
+    # the Moon
+    def moon_line(self, now, r):
+        m = sky.moon_now(now)
+        return self.line(r, f"moon_is_{m.phase}", {"lit": m.lit}, now.date()), m
+
+    def moon_answer(self, kind, place, now, r) -> Answer:
+        today = now.date()
+        m = sky.moon_now(now)
+        a = Answer(r.pair("title_moon")[1], place.name,
+                   {"kind": "moon", "angle": m.angle, "south": place.lat < 0,
+                    "label": r.pair("moon_label", {"lit": m.lit})[1]})
+        if kind == "q_full_moon":
+            if m.phase == "full":
+                was = sky.next_phase(now - dt.timedelta(days=2), 180, place.tz)
+                if was <= now:
+                    a.add(self.line(r, "full_was", {"day": was.date(), "time": was}, today))
+                    nxt = sky.next_phase(now + dt.timedelta(days=2), 180, place.tz)
+                    return a.add(self.full_line(r, "full_after", nxt, today))
+            return a.add(self.full_line(r, "full_next", sky.next_phase(now, 180, place.tz), today))
+        if kind == "q_new_moon":
+            return a.add(self.full_line(r, "new_next", sky.next_phase(now, 0, place.tz), today))
+        a.add(self.moon_line(now, r)[0])
+        if kind == "q_moon":
+            n = sky.night(place, now)
+            if n:
+                a.add(self.moon_tonight(place, n, r, today))
+        if m.phase != "full":
+            a.add(self.full_line(r, "full_next", sky.next_phase(now, 180, place.tz), today))
+        return a
+
+    def full_line(self, r, key, when: dt.datetime, today):
+        """Full (or new) moon: "natten til torsdag den 24. december, klokken 2.28"
+        when it is in the small hours."""
+        if when.hour < 6 and r.has(key + "_night"):
+            return self.line(r, key + "_night", {"day": when.date(), "time": when}, today)
+        return self.line(r, key, {"day": when.date(), "time": when}, today)
+
+    def moon_tonight(self, place, n: sky.Night, r, today):
+        mn = sky.moon_night(place, n)
+        at_start = "at_now" if n.started else "at_dusk"
+        if mn.up_at_dusk:
+            _, az = sky.horizon("moon", n.start, place)
+            if mn.set:
+                return self.line(r, "moon_up_until", {"dir": sky.direction(az), "set": mn.set,
+                                                      "at_start": at_start}, today)
+            return self.line(r, "moon_up_all", {"dir": sky.direction(az), "at_start": at_start}, today)
+        if mn.rise:
+            _, az = sky.horizon("moon", mn.rise + dt.timedelta(minutes=30), place)
+            return self.line(r, "moon_rises", {"rise": mn.rise, "dir": sky.direction(az)}, today)
+        return self.line(r, "moon_not_up", {}, today)
+
+    # the planets
+    def planet_line(self, s: sky.Seen, n: sky.Night, r, today):
+        midnight = sky.midnight(n.start.date() + dt.timedelta(days=1), n.start.tzinfo)
+        kind = s.kind
+        if kind == "morning" and s.first < midnight + dt.timedelta(minutes=30):
+            kind = "rises"              # up in the evening and the rest of the night
+        data = {"planet": s.planet, "dir": sky.direction(s.first_az), "best_dir": sky.direction(s.best_az),
+                "height": sky.height(s.first_alt), "first": self.about(s.first), "last": self.about(s.last),
+                "best": self.about(s.best, 30), "at_start": "at_now" if n.started else "at_dusk"}
+        if kind == "all" and abs(s.best_az - s.first_az) < 20:
+            kind = "evening_all"         # high and still all night: no "highest at"
+        return self.line(r, f"planet_{kind}", data, today)
+
+    def planets_lines(self, place, n, r, today, a: Answer):
+        seen = sky.planets(place, n)
+        if not seen:
+            a.add(self.line(r, "planets_none", {}, today))
+            return seen
+        a.add(self.line(r, "planets_intro" if len(seen) > 1 else "planets_intro_one", {}, today))
+        for s in sorted(seen, key=lambda s: s.first):          # in the order they show up
+
+            a.add(self.planet_line(s, n, r, today))
+            if r.has("note_" + s.planet):
+                a.add(self.line(r, "note_" + s.planet, {}, today))
+        return seen
+
+    def planets_answer(self, place, now, r) -> Answer:
+        a = Answer(r.pair("title_planets")[1], place.name)
+        n = sky.night(place, now)
+        if n is None:
+            return a.add(self.line(r, "tonight_not_dark", {"place": place.name}, now.date()))
+        self.planets_lines(place, n, r, now.date(), a)
+        return a.add(self.line(r, "clouds", {}, now.date()))
+
+    def planet_answer(self, planet, place, now, r) -> Answer:
+        today = now.date()
+        a = Answer(r.pair("title_planets")[1], place.name)
+        if planet == "earth":
+            return a.add(self.line(r, "planet_earth", {}, today))
+        if planet in FAINT:
+            return a.add(self.line(r, "planet_faint", {"planet": planet}, today))
+        n = sky.night(place, now)
+        seen = [s for s in sky.planets(place, n) if s.planet == planet] if n else []
+        if not seen:
+            return a.add(self.line(r, "planet_not_" + sky.why_not(planet, now), {"planet": planet}, today))
+        a.add(self.planet_line(seen[0], n, r, today))
+        if r.has("note_" + planet):
+            a.add(self.line(r, "note_" + planet, {}, today))
+        return a.add(self.line(r, "clouds", {}, today))
+
+    # tonight
+    def tonight(self, place, now, r) -> Answer:
+        today = now.date()
+        m = sky.moon_now(now)
+        a = Answer(r.pair("title_tonight")[1], place.name,
+                   {"kind": "moon", "angle": m.angle, "south": place.lat < 0,
+                    "label": r.pair("moon_label", {"lit": m.lit})[1]})
+        n = sky.night(place, now)
+        if n is None:
+            return a.add(self.line(r, "tonight_not_dark", {"place": place.name}, today))
+        if n.started:
+            a.add(self.line(r, "tonight_dark_now", {"end": self.about(n.end)}, today))
+        else:
+            key = "tonight_sun_was" if n.sunset and n.sunset <= now else "tonight_sun_sets"
+            a.add(self.line(r, key, {"set": n.sunset or n.start, "dark": self.about(n.start)}, today))
+        a.add(self.moon_line(now, r)[0])
+        a.add(self.moon_tonight(place, n, r, today))
+        self.planets_lines(place, n, r, today, a)
+        sh = sky.next_shower(place, today)
+        eve = sh.peak - dt.timedelta(days=1)
+        night_of = n.start.date() if n.start.hour >= 12 else n.start.date() - dt.timedelta(days=1)
+        if eve == night_of:
+            a.add(self.line(r, "tonight_meteors_peak", {"shower": sh.shower.id}, today))
+        elif sh.active_now and 0 < (eve - night_of).days <= 4:
+            a.add(self.line(r, "tonight_meteors_soon", {"shower": sh.shower.id,
+                                                        "night": self.night_of(r, sh.peak)}, today))
+        return a.add(self.line(r, "clouds", {}, today))
+
+    # shooting stars
+    def meteors_answer(self, place, now, r, shower_id=None) -> Answer:
+        today = now.date()
+        a = Answer(r.pair("title_meteors")[1], place.name)
+        if shower_id:
+            sh = self.shower_named(place, today, shower_id)
+        else:
+            sh = sky.next_shower(place, today)
+        s, eve = sh.shower, sh.peak - dt.timedelta(days=1)
+        night_of = today if now.hour >= 12 else today - dt.timedelta(days=1)
+        data = {"shower": s.id, "night": self.night_of(r, sh.peak), "n": s.zhr}
+        if eve == night_of:
+            a.add(self.line(r, "meteors_tonight", data, today))
+        elif sh.active_now:
+            a.add(self.line(r, "meteors_active", data, today))
+        else:
+            a.add(self.line(r, "meteors_next" if not shower_id else "meteors_named", data, today))
+        a.add(self.line(r, "meteors_rate", data, today))
+        a.add(self.line(r, "meteors_evening" if s.evening else "meteors_late", data, today))
+        if s.south:
+            a.add(self.line(r, "meteors_south", data, today))
+        a.add(self.line(r, "meteors_moon_bright" if sh.moon_lit >= 50 else "meteors_moon_dark", data, today))
+        return a.add(self.line(r, "meteors_what", data, today))
+
+    @staticmethod
+    def night_of(r, morning: dt.date) -> dt.date:
+        """The date a night is called by: the evening's in English ("the night
+        of Sunday, December 13"), the morning's in Danish ("natten til mandag
+        den 14. december") – ``night_date`` in the texts."""
+        if r.has("night_date") and r.line("night_date").strip() == "eve":
+            return morning - dt.timedelta(days=1)
+        return morning
+
+    def shower_named(self, place, today, shower_id) -> sky.ShowerNight:
+        s = next(x for x in sky.SHOWERS if x.id == shower_id)
+        peak = dt.date(today.year, *s.peak)
+        if peak < today - dt.timedelta(days=1):
+            peak = dt.date(today.year + 1, *s.peak)
+        active = sky._active(s, today) and (peak - today).days <= 12
+        when = dt.datetime(peak.year, peak.month, peak.day, 1, tzinfo=place.tz)
+        return sky.ShowerNight(s, peak, active, sky.moon_now(when).lit)
+
+    # eclipses
+    def eclipse_answer(self, kind, place, now, r) -> Answer:
+        today = now.date()
+        a = Answer(r.pair("title_eclipse")[1], place.name)
+        found = []
+        if kind in ("q_eclipse", "q_eclipse_moon"):
+            found.append(sky.next_lunar(place, now) or ("moon", None))
+        if kind in ("q_eclipse", "q_eclipse_sun"):
+            found.append(sky.next_solar(place, now) or ("sun", None))
+        real = sorted([e for e in found if isinstance(e, sky.Eclipse)], key=lambda e: e.peak)
+        for body, _ in [e for e in found if not isinstance(e, sky.Eclipse)]:
+            a.add(self.line(r, f"eclipse_{body}_none", {"years": 6 if body == "moon" else 12}, today))
+        for i, e in enumerate(real):
+            data = {"day": e.peak.date(), "time": self.about(e.peak),
+                    "pct": int(round((e.obscuration or 0) * 100 / 5) * 5)}
+            key = f"eclipse_{e.body}_{e.kind}" + ("_then" if i else "")
+            if not r.has(key):
+                key = f"eclipse_{e.body}_{e.kind}"
+            a.add(self.line(r, key, data, today))
+            a.add(self.line(r, f"eclipse_{e.body}_safe", {}, today))
+        return a
+
+    # ---- saying it -------------------------------------------------------------------------
+    def say_answer(self, a: Answer):
+        """Each sentence said with the board showing it."""
+        for i, (said, _) in enumerate(a.lines):
+            self.show_board(a.board(i))
+            self.say(said)
+
+    def handle_sky(self, message):
+        utterance = message.data.get("utterance", "")
+        kind = self.what(utterance)
+        if not kind:
+            # the intent knew it was about the sky, the phrases didn't: tonight's sky
+            kind = {"sun": "q_sunset", "moon": "q_moon", "planets": "q_planets", "meteors": "q_meteors",
+                    "eclipse": "q_eclipse"}.get(message.msg_type.split(":")[-1].split(".")[0], "q_tonight")
+        self.say_answer(self.sky_answer(utterance, kind))
+
+    def draw_board(self, b):
+        return board.svg(b)
+
+    # ---- OVOS' common query ------------------------------------------------------------------
+    def answer_question(self, utterance: str):
+        a = self.sky_answer(utterance)
+        if not a:
+            return None
+        data = {"answer": a.said, "conf": CONF, "lesson": False, "board": a.board()}
+        if STAR_MAP:
+            data.update(offer="qa_offer_map", then="map")
+        return data
+
+    def handle_question_action(self, message):
+        data = message.data.get("callback_data") or {}
+        if message.data.get("skill_id") == self.skill_id and data.get("board"):
+            self.show_board(data["board"])
+        super().handle_question_action(message)
+
+    # ---- lessons: later milestones --------------------------------------------------------------
+    def _later(self, message=None):
+        self._say("lessons_later")
+
+    handle_lesson = handle_explain = handle_quick = handle_quiz = handle_demo = _later
+
+    def handle_progress(self, message):
+        self._say("lessons_later")
+
+    def section(self, learner) -> dict:
+        r = self._teacher().renderer
+        return {"teacher": self.teacher_id, "title": r.line("subject"), "made": int(time.time()),
+                "grade": learner.get("grade"), "topics": []}
+
+    def handle_panel_learners(self, message):
+        r = self._teacher().renderer
+        rows = [{"name": ln["name"], "grade": r.line(f'grade_{ln["grade"]}'), "topics": "", "totals": ""}
+                for ln in (self.progress.learner(n) for n in self.progress.names()) if ln]
+        self.bus.emit(message.response({"items": rows}))
+
+
+__all__ = ["SpaceTeacherSkill"]

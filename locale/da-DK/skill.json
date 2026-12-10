@@ -1,0 +1,29 @@
+{
+ "skill_id": "ovos-skill-space-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-space-teacher",
+ "package_name": "ovos-skill-space-teacher",
+ "pip_spec": "ovos-skill-space-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Rumlæreren",
+ "description": "Himlen, dér hvor du er, med stemmen: hvad du kan se i aften, solopgang og solnedgang, månens fase og næste fuldmåne, planeterne, stjerneskud og formørkelser – regnet ud på enheden for dit sted og tidspunkt, uden internet. Teksterne er ikke gennemset af en astronom eller en naturfagslærer endnu.",
+ "examples": [
+  "Hvad kan jeg se på himlen i aften?",
+  "Hvornår går solen ned?",
+  "Hvornår er det fuldmåne?",
+  "Hvilken fase er månen i?",
+  "Kan jeg se Jupiter i aften?",
+  "Hvilke planeter kan jeg se i aften?",
+  "Hvornår er der stjerneskud?",
+  "Hvornår er den næste solformørkelse?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "astronomy",
+  "space",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-space-teacher/main/icon.png"
+}
