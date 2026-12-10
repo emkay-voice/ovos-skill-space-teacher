@@ -16,10 +16,10 @@ devices (Emkay Light). Made for [Emkay](https://github.com/emkay-voice/emkay),
 works on any [OpenVoiceOS](https://openvoiceos.org).
 
 It is built on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core),
-the shared library behind Emkay's teachers. Milestones 1 to 3 of the plan are
-here: the everyday answers, the star map and the lessons for levels 1 and 2.
-Levels 3 and 4, star signs and the space station come later (see
-[What comes next](#what-comes-next)).
+the shared library behind Emkay's teachers. The everyday answers, the star
+map, the lessons for all four levels, star signs, "Myth or fact?" and "go out
+and find it" are here. NASA pictures, the starry sky as a calm screen and the
+space station come later (see [What comes next](#what-comes-next)).
 
 [![Build](https://github.com/emkay-voice/ovos-skill-space-teacher/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-space-teacher/actions/workflows/publish.yml)
 
@@ -31,6 +31,8 @@ Levels 3 and 4, star signs and the space station come later (see
 - "Which planets can I see tonight?", "Can I see Jupiter tonight?"
 - "When are there shooting stars?", "When are the Perseids?"
 - "When is the next eclipse?", "When is the next solar eclipse?"
+- "What's my star sign?", "Where is the Sun among the stars?"
+- "What can I find in the sky tonight?"
 - "Show me the star map", "Which constellations can I see?" – the whole sky over you right now, or tonight when it's dark
 - "Hvad kan jeg se på himlen i aften?", "Hvornår går solen ned?", "Hvornår er det fuldmåne?"
 
@@ -55,13 +57,38 @@ remembers what you have been through ("what have I learned about space?").
 - **Level 2** (the older children): the solar system, the seasons, eclipses,
   shooting stars, the constellations, spaceflight – how old you'd be on Mars
   – and the game **"Which planet?"**: a clue, three planets, guess which.
+- **Level 3** (13 and up): the lives of the stars, galaxies and light years,
+  black holes and the Event Horizon Telescope, the Big Bang, exoplanets, and
+  star signs.
+- **Level 4** (grown-ups and the curious): finding your way in the sky with
+  your hand and binoculars, how the teacher works out the sky, light
+  pollution and dark skies.
+- **"Myth or fact?"** from level 2: "the Moon has a dark side", "you can see
+  the Great Wall from the Moon", "your star sign decides who you are" …
 
 Every number in "How big? How far?" is worked out from the sizes and
 distances, not typed in, and a test checks every lesson text in every
 language.
 
 - "Teach me about space", "Teach me about the planets", "Let's play which planet"
-- "Lær mig om rummet", "Lær mig om månens faser", "Lad os spille hvor stort og hvor langt"
+- "Teach me about black holes", "Let's play myth or fact"
+- "Lær mig om rummet", "Lær mig om månens faser", "Lad os spille hvor stort og hvor langt", "Lær mig om sorte huller"
+
+## Star signs
+
+"What's my star sign?" or "where is the Sun among the stars?" says which
+constellation the Sun really stands in today, and the calendar's sign – they
+have drifted almost a whole sign apart because the Earth's axis wobbles
+(precession), and the Sun also passes through Ophiuchus. Astrology is
+explained kindly but clearly: an old tradition many enjoy, not science. This
+one needs no place – the Sun is in the same spot among the stars seen from
+everywhere.
+
+## Go out and find it
+
+"What can I find in the sky tonight?" picks up to three things that are up
+when it's dark – the Moon, the brightest planet, an easy constellation – tells
+you where to look, asks if you found it, and gives a hint if you didn't.
 
 ## The place
 
@@ -129,8 +156,9 @@ sheet with one line per text. Most of it is made by `tools/make_guide.py`
 
 1. ~~"What's in the sky tonight?" and the everyday answers~~ – done
 2. ~~The star map with the bright stars and the constellations~~ – done
-3. ~~Levels 1 and 2 with "How big? How far?" and "Which planet?"~~ – this release
-4. Levels 3 and 4, star signs, NASA pictures, the starry sky as a calm screen
+3. ~~Levels 1 and 2 with "How big? How far?" and "Which planet?"~~ – done
+4. ~~Levels 3 and 4, star signs, "Myth or fact?", "go out and find it"~~ – this release;
+   NASA pictures and the starry sky as a calm screen next
 5. The International Space Station (optional, network)
 
 ## Settings

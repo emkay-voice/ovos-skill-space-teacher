@@ -16,6 +16,13 @@ was chosen. Only that a topic was gone through is kept.
   Sun, how long light takes from the Sun, how old you would be on Mars.
 * **"Which planet?"** (``which_planet``) – a clue, and three planets to
   choose from.
+* **Level 3 – "The universe"** (about 13+): the lives of the stars,
+  galaxies and light years, black holes, the Big Bang, exoplanets, and star
+  signs – astronomy, with astrology kindly but clearly a tradition.
+* **Level 4 – for grown-ups and the curious**: finding your way in the sky,
+  how the teacher works out the sky, light pollution.
+* **"Myth or fact?"** (``myth_fact``) – a sentence people often hear, and
+  whether it's true.
 
 The words are in locale/; an engine knows only ids.
 """
@@ -69,10 +76,50 @@ QUESTIONS = {
         "mars_drivers": ("robots", "astronauts"),
         "iss_round": ("ninety_minutes", "one_day"),
     },
+    # ---- level 3: the universe ----
+    "star_lives": {
+        "star_born": ("in_clouds", "from_planets"),
+        "sun_end": ("white_dwarf", "black_hole"),
+    },
+    "galaxies": {
+        "light_year": ("a_distance", "a_time"),
+        "milky_way_stars": ("hundreds_of_billions", "a_few_thousand"),
+    },
+    "black_holes": {
+        "bh_light": ("false", "true"),
+        "bh_picture": ("shadow", "inside"),
+    },
+    "big_bang": {
+        "universe_age": ("about_14_billion", "about_6000"),
+        "expanding": ("getting_bigger", "staying_same"),
+    },
+    "exoplanets": {
+        "exo_what": ("planet_other_star", "new_star"),
+        "exo_found": ("star_dims", "photo_easy"),
+    },
+    "star_signs": {
+        "sign_matches": ("false", "true"),
+        "astrology_science": ("false", "true"),
+    },
+    # ---- level 4: for grown-ups and the curious ----
+    "sky_coordinates": {
+        "sky_address": ("ra_dec", "street_address"),
+        "fist_degrees": ("ten_degrees", "one_degree"),
+    },
+    "how_computed": {
+        "where_from": ("calculates", "internet"),
+        "how_exact": ("arcminute", "rough"),
+    },
+    "light_pollution": {
+        "stars_city": ("fewer", "more"),
+        "dark_eyes": ("twenty_minutes", "one_second"),
+    },
 }
 
 TALKS_1 = ["day_night", "moon_phases", "planets_order", "stars_suns"]
 TALKS_2 = ["solar_system", "seasons", "eclipses", "shooting_stars", "constellations", "spaceflight"]
+TALKS_3 = ["star_lives", "galaxies", "black_holes", "big_bang", "exoplanets", "star_signs"]
+TALKS_4 = ["sky_coordinates", "how_computed", "light_pollution"]
 
 #: the real numbers "How big? How far?" is made from (NASA planetary fact sheets)
 NUMBERS = {
@@ -99,9 +146,18 @@ CLUES = {
     "short_year": "mercury", "windy": "neptune", "would_float": "saturn",
 }
 
-LEVEL = {**{t: 1 for t in TALKS_1}, **{t: 2 for t in TALKS_2}}
+#: myth_fact: statement -> "myth" or "fact"
+MYTHS = {
+    "dark_side": "myth", "great_wall": "myth", "seasons_distance": "myth", "sun_star": "fact",
+    "same_face": "fact", "space_silent": "fact",
+    "sign_personality": "myth", "black_hole_vacuum": "myth", "twinkle_air": "fact", "venus_hotter": "fact",
+    "north_star_brightest": "myth", "old_light": "fact",
+}
+
+LEVEL = {**{t: 1 for t in TALKS_1}, **{t: 2 for t in TALKS_2}, **{t: 3 for t in TALKS_3},
+         **{t: 4 for t in TALKS_4}}
 #: level -> (grade_from, grade_to) on teacher-core's grade ladder
-GRADES = {1: ("p4", "g2"), 2: ("g3", "g6")}
+GRADES = {1: ("p4", "g2"), 2: ("g3", "g6"), 3: ("g7", "g10"), 4: ("a", "a")}
 
 
 def numbers() -> dict:
@@ -117,10 +173,22 @@ def numbers() -> dict:
 
 
 def level_for(grade: str) -> int:
-    """Level 2 from grade 3, else level 1."""
+    """Level 4 for grown-ups, 3 from grade 7, 2 from grade 3, else 1."""
     from ovos_teacher_core.grades import GRADE_IDS
     i = GRADE_IDS.index(grade) if grade in GRADE_IDS else 0
-    return 2 if i >= GRADE_IDS.index(GRADES[2][0]) else 1
+    for level in (4, 3, 2):
+        if i >= GRADE_IDS.index(GRADES[level][0]):
+            return level
+    return 1
+
+
+def level_of(engine, grade: str):
+    """The engine's level for a grade: the last one whose grade it has reached
+    (the first one for the youngest)."""
+    from ovos_teacher_core.grades import GRADE_IDS
+    i = GRADE_IDS.index(grade) if grade in GRADE_IDS else 0
+    reached = [lv for lv in engine.levels if GRADE_IDS.index(lv.grade) <= i]
+    return reached[-1] if reached else engine.levels[0]
 
 
 def _three(right, others, rng):
@@ -206,15 +274,39 @@ class WhichPlanet(Engine):
                        steps=[Step("why_planet_" + clue, data)], hints=[Step("hint_planet_" + clue, data)])
 
 
-TALKS = TALKS_1 + TALKS_2
-#: level -> the order a learner goes through it – the two engines among the talks, at both levels
+class MythFact(Engine):
+    """"Myth or fact?" – a sentence people often hear, and whether it is true."""
+    id = "myth_fact"
+    voice_fit = BOTH
+    grade_from, grade_to = "g3", "a"
+    params = [Param("questions", "list", choices=list(MYTHS))]
+    levels = [Level("level_2", "g3", {"questions": ["dark_side", "great_wall", "seasons_distance", "sun_star",
+                                                    "same_face", "space_silent"]}),
+              Level("level_3", "g7", {"questions": ["sign_personality", "black_hole_vacuum", "twinkle_air",
+                                                    "venus_hotter", "north_star_brightest", "old_light"]})]
+
+    def make(self, params, rng):
+        return self.problem(rng.choice(params["questions"]), rng)
+
+    def problem(self, statement: str, rng=None) -> Problem:
+        choices = ["myth", "fact"]                       # always in that order
+        data = {"first": choices[0], "second": choices[1], "answer": MYTHS[statement]}
+        return Problem(question="myth_" + statement, answer=MYTHS[statement], kind=CHOICE, choices=choices,
+                       data=data, steps=[Step("why_myth_" + statement, data)], hints=[Step("hint_myth_fact", data)])
+
+
+TALKS = TALKS_1 + TALKS_2 + TALKS_3 + TALKS_4
+#: level -> the order a learner goes through it – the engines among the talks
 ORDER = {1: ["day_night", "moon_phases", "planets_order", "which_planet", "stars_suns", "how_big"],
-         2: ["solar_system", "which_planet", "seasons", "eclipses", "shooting_stars", "how_big", "constellations",
-             "spaceflight"]}
-TOPICS = TALKS_1 + ["which_planet"] + TALKS_2 + ["how_big"]
+         2: ["solar_system", "which_planet", "seasons", "eclipses", "myth_fact", "shooting_stars", "how_big",
+             "constellations", "spaceflight"],
+         3: ["star_lives", "galaxies", "myth_fact", "black_holes", "star_signs", "big_bang", "exoplanets"],
+         4: ["sky_coordinates", "how_computed", "star_signs", "light_pollution", "black_holes", "big_bang",
+             "myth_fact"]}
+TOPICS = TALKS_1 + ["which_planet"] + TALKS_2 + ["how_big", "myth_fact"] + TALKS_3 + TALKS_4
 #: how many questions one talk of an engine asks (it has more than that)
-ASK = {"how_big": 4, "which_planet": 4}
+ASK = {"how_big": 4, "which_planet": 4, "myth_fact": 4}
 
 
 def all_engines():
-    return [Questions(t) for t in TALKS] + [HowBig(), WhichPlanet()]
+    return [Questions(t) for t in TALKS] + [HowBig(), WhichPlanet(), MythFact()]

@@ -324,3 +324,133 @@ F.update({
 })
 
 PANEL["space.intro"] = "O céu onde você está. Pergunte “o que eu posso ver no céu hoje à noite?”, “que horas o sol se põe?”, “quando é lua cheia?”, “dá para ver Júpiter hoje à noite?”, “quando tem estrelas cadentes?” ou “quando é o próximo eclipse?”. Tudo é calculado neste aparelho para o lugar dele e a hora atual – nada é buscado na internet. Diga «me mostra o mapa do céu» para ver o céu em cima de você, e «me ensina sobre o espaço» para lições e pequenas adivinhações sobre o dia e a noite, a Lua, os planetas, as estrelas e o tamanho de tudo."
+
+
+# Milestone 4: levels 3 and 4, star signs, myth or fact, find it tonight – machine translated from English, not reviewed
+TJ.update({
+ "find_hint_moon": "Talvez ela esteja atrás de uma casa ou de uma árvore. Mude um pouquinho de lugar ou olhe de novo mais tarde.",
+ "talk_star_lives_2": "Uma estrela como o Sol brilha por cerca de dez bilhões de anos. O nosso Sol está mais ou menos na metade.",
+ "step_why_star_born": "Em nuvens de gás e poeira. A gravidade junta o gás até que no centro fica tão quente e denso que o hidrogênio se funde em hélio – e a estrela brilha.",
+ "step_why_sun_end": "Numa anã branca. O Sol é leve demais para se tornar um buraco negro – é preciso uma estrela muitas vezes mais pesada. E isso só vai acontecer daqui a cerca de cinco bilhões de anos.",
+ "talk_galaxies_3": "Lá fora, as distâncias medem-se em anos-luz: o que a luz percorre num ano – quase dez trilhões de quilômetros.",
+ "talk_galaxies_4": "A grande galáxia mais próxima, Andrômeda, fica a dois milhões e meio de anos-luz. De um lugar escuro dá para ver a olho nu como uma manchinha tênue.",
+ "close_galaxies_1": "E a Via Láctea é só uma de talvez dois trilhões de galáxias no universo que conseguimos ver.",
+ "talk_big_bang_1": "Há cerca de 13,8 bilhões de anos, todo o universo que conseguimos ver estava apertado, incrivelmente quente e denso. Desde então expande-se e arrefece.",
+ "opt_about_14_billion": "cerca de 14 bilhões de anos",
+ "step_why_universe_age": "Cerca de 13,8 bilhões de anos. A Terra tem cerca de 4,5 bilhões de anos – um terço disso.",
+ "close_big_bang_1": "Quando você olha para Andrômeda, vê luz que saiu de lá há dois milhões e meio de anos. Olhar para longe é olhar para o passado.",
+ "talk_exoplanets_2": "Eles são pequenos e fracos demais para aparecer ao lado da estrela brilhante. A maioria é encontrada porque a estrela fica um pouquinho mais fraca toda vez que um planeta passa na frente dela, ou porque a estrela balança um pouco quando o planeta a puxa.",
+ "opt_photo_easy": "é só tirar uma foto do planeta",
+ "q_sky_address": "O que os astrônomos usam como endereço de uma estrela no céu: {first} ou {second}?",
+ "talk_how_computed_2": "Ela conhece as órbitas dos planetas como longas séries de números calculadas por astrônomos – modelos como o VSOP87 – e soma onde cada planeta está no momento em que você pergunta.",
+ "talk_light_pollution_1": "Numa cidade, os postes de luz e os letreiros iluminados fazem o céu brilhar, e a maioria das estrelas desaparece.",
+ "talk_light_pollution_3": "Os olhos também precisam de tempo: levam cerca de vinte minutos no escuro até verem as estrelas fracas. Uma olhada num celular brilhante e você começa tudo de novo – a luz vermelha é mais suave para eles.",
+ "topic_myth_fact": "mito ou fato",
+ "talk_myth_fact_2": "Eu falo uma coisa, e você me diz: mito ou fato?",
+ "opt_fact": "fato",
+ "step_why_myth_sun_star": "Fato. O Sol é uma estrela perfeitamente normal – só parece muito maior porque está muito perto.",
+ "step_why_myth_same_face": "Fato. A Lua dá uma volta em torno de si mesma a cada volta que dá na Terra, por isso é sempre a mesma face que fica virada para nós.",
+ "step_why_myth_space_silent": "Fato. O som precisa de ar ou de outra coisa para viajar, e o espaço está quase vazio. Os estrondos dos filmes são acrescentados para dar emoção.",
+ "step_why_myth_twinkle_air": "Fato. O ar em cima de nós se mexe o tempo todo e curva um pouco a luz das estrelas. Vistas do espaço, as estrelas não cintilam.",
+ "q_myth_venus_hotter": "Vênus é mais quente do que Mercúrio, embora Mercúrio esteja mais perto do Sol. {first} ou {second}?",
+ "step_why_myth_venus_hotter": "Fato. O ar espesso de dióxido de carbono de Vênus guarda o calor – lá estão mais de 460 graus, de dia e de noite.",
+ "step_why_myth_north_star_brightest": "Mito. A Polar tem um brilho bastante normal. É famosa porque fica parada a norte, não porque brilhe mais – essa é Sirius.",
+ "step_why_myth_old_light": "Fato. A luz viajou durante anos, às vezes milhares de anos. Você está olhando para o passado.",
+ "sign_astrology": "Os horóscopos são baseados nos signos do zodíaco. É uma tradição antiga que muita gente conhece e curte, mas não é ciência: as estrelas não decidem quem você é nem o que vai acontecer com você.",
+ "title_find": "Encontre no céu",
+ "find_intro_now": "Vamos lá fora encontrar alguma coisa no céu agora mesmo.",
+ "find_intro_later": "Hoje à noite às {time}, quando estiver escuro, você pode ir lá fora encontrar isto.",
+ "find_eyes": "Fique num lugar escuro, longe das luzes, e dê aos seus olhos uns minutos para se acostumarem ao escuro.",
+ "find_nothing": "Hoje à noite não tem muita coisa fácil de encontrar. Tente outra noite – e me pergunte o que tem no céu.",
+ "find_moon": "Primeiro a Lua: olhe {height} {dir}.",
+ "find_figure": "E depois {con}: olhe {height} {dir}.",
+ "find_found_q": "Você encontrou?",
+ "find_hint_figure": "Procure primeiro as estrelas mais brilhantes nessa direção e depois o desenho entre elas. O mapa do céu pode ajudar – é só me pedir para mostrar.",
+ "find_done": "Esse é o céu de hoje à noite. Boa observação!",
+ "talk_star_lives_1": "As estrelas nascem em nuvens enormes de gás e poeira. Onde a nuvem é mais densa, a gravidade junta tudo até que o centro fica tão quente que a estrela começa a brilhar.",
+ "hint_star_lives": "Pense no peso do Sol comparado com as maiores estrelas.",
+ "close_star_lives_1": "O ferro do seu sangue e o cálcio dos seus ossos foram feitos em estrelas que morreram muito antes de o Sol nascer. Você é feito de poeira de estrelas.",
+ "talk_galaxies_2": "Numa noite escura, você vê a Via Láctea como uma faixa pálida atravessando o céu. Essa faixa é a luz de bilhões de estrelas, longe demais para ver uma por uma.",
+ "step_why_milky_way_stars": "Centenas de bilhões. A olho nu você vê no máximo uns milhares numa noite escura – uma parte minúscula.",
+ "hint_galaxies": "Pense em até onde a luz pode chegar num ano inteiro.",
+ "talk_black_holes_1": "Um buraco negro é um lugar onde tem tanta matéria espremida que a gravidade não deixa sair nada – nem a luz.",
+ "talk_black_holes_3": "Em 2019, o Event Horizon Telescope – radiotelescópios do mundo todo trabalhando juntos – mostrou a primeira imagem da sombra de um buraco negro: um centro escuro com um anel de gás quente e brilhante em volta.",
+ "opt_shadow": "a sombra escura dele com gás brilhante em volta",
+ "step_why_bh_picture": "A sombra com o gás brilhante em volta. Ninguém consegue ver dentro de um buraco negro – não sai luz nenhuma de lá.",
+ "hint_black_holes": "O que a palavra negro diz sobre a luz?",
+ "close_black_holes_1": "Se o Sol fosse trocado por um buraco negro com o mesmo peso, a Terra continuaria girando em volta dele do mesmo jeito – só que estaria escuro e frio.",
+ "q_expanding": "O que é verdade sobre o universo: {first} ou {second}?",
+ "opt_getting_bigger": "está ficando maior",
+ "step_why_expanding": "Está ficando maior. As galáxias se afastam umas das outras porque o espaço entre elas se estica.",
+ "hint_big_bang": "Pense nas galáxias que se afastam de nós.",
+ "opt_planet_other_star": "um planeta em volta de outra estrela",
+ "step_why_exo_what": "Um planeta em volta de uma estrela que não é o Sol – exo quer dizer fora.",
+ "opt_star_dims": "a estrela fica um pouco mais fraca quando o planeta passa na frente",
+ "step_why_exo_found": "A estrela fica um pouco mais fraca quando o planeta passa na frente. O planeta em si é fraco demais para aparecer ao lado da estrela.",
+ "close_exoplanets_1": "Quem sabe alguém encontre sinais de vida em um deles enquanto você estiver vivo.",
+ "talk_star_signs_3": "A astrologia diz que os signos contam como você é e o que vai acontecer. É uma tradição antiga, e muita gente curte o horóscopo – mas não é ciência. Quando foi testada, as estrelas não disseram nada sobre as pessoas.",
+ "q_sign_matches": "O seu signo do calendário sempre combina com a constelação onde o Sol estava quando você nasceu: {first} ou {second}?",
+ "step_why_sign_matches": "Não – quase sempre é a constelação do lado, porque o céu deslizou desde que os signos ganharam nome. Me pergunte «onde está o Sol entre as estrelas?» que eu te digo a de hoje.",
+ "step_why_astrology_science": "Não. É uma tradição e uma crença, e você pode curtir à vontade. Mas nos testes, os signos não conseguiram dizer nada de verdadeiro sobre as pessoas.",
+ "hint_star_signs": "Pense no eixo da Terra, que oscila devagar.",
+ "talk_sky_coordinates_1": "Cada estrela tem um endereço no céu: ascensão reta e declinação – uma espécie de longitude e latitude no próprio céu.",
+ "talk_sky_coordinates_2": "Onde você vê a estrela do seu quintal é, em vez disso, altura e direção: quantos graus acima do horizonte e para que lado. Isso muda durante a noite enquanto a Terra gira.",
+ "talk_sky_coordinates_3": "A sua mão é uma régua: um punho com o braço esticado cobre cerca de dez graus, um dedo cerca de um. Do horizonte até bem em cima da cabeça são noventa graus.",
+ "talk_sky_coordinates_4": "Com um binóculo, você começa numa estrela brilhante que conhece e vai pulando de estrela em estrela até o que está procurando. É assim que a maioria se orienta.",
+ "opt_street_address": "a direção a partir da sua casa",
+ "step_why_sky_address": "Ascensão reta e declinação. Elas são as mesmas para uma estrela onde quer que você esteja, enquanto a direção e a altura mudam com o lugar e a hora.",
+ "hint_sky_coordinates": "Estique o braço e olhe.",
+ "close_sky_coordinates_1": "Da próxima vez que eu disser que algo está a meia altura, são uns quatro ou cinco punhos acima do horizonte.",
+ "talk_how_computed_1": "Eu não procuro nada na internet. Eu calculo o céu aqui no aparelho, com uma pequena biblioteca chamada Astronomy Engine.",
+ "talk_how_computed_3": "Depois calculo onde você veria o planeta do seu lugar: a rotação da Terra, a inclinação, e até o jeito como o ar curva a luz perto do horizonte.",
+ "talk_how_computed_4": "As estrelas vêm do Yale Bright Star Catalogue, e as constelações fomos nós que desenhamos.",
+ "q_where_from": "Como eu sei onde estão os planetas: {first} ou {second}?",
+ "step_why_where_from": "Calculo a partir das órbitas deles, aqui mesmo. Por isso funciona sem internet, e nada sobre onde você está sai do aparelho.",
+ "step_why_how_exact": "Cerca de um minuto de arco – um trinta avos da largura da Lua. Eu arredondo quando te digo, porque «baixo a sudoeste» é mais fácil de usar lá fora.",
+ "hint_how_computed": "Pense no que acontece quando não tem internet.",
+ "talk_light_pollution_2": "Debaixo de um céu bem escuro dá para ver uns milhares de estrelas e a Via Láctea. Numa cidade grande, talvez umas poucas dezenas.",
+ "q_stars_city": "Numa cidade dá para ver {first} ou {second} estrelas?",
+ "q_dark_eyes": "Quanto tempo os olhos levam para se acostumar ao escuro: {first} ou {second}?",
+ "hint_light_pollution": "Pense numa noite no campo e em outra na cidade.",
+ "talk_myth_fact_1": "Fala-se muita coisa sobre o espaço. Algumas são verdade, e outras são mitos.",
+ "hint_myth_fact": "Pense se pode mesmo ser assim.",
+ "q_myth_great_wall": "Dá para ver a Grande Muralha da China da Lua. {first} ou {second}?",
+ "q_myth_same_face": "A Lua sempre mostra a mesma face para nós. {first} ou {second}?",
+ "q_myth_sign_personality": "O seu signo decide como você é. {first} ou {second}?",
+ "q_myth_black_hole_vacuum": "Os buracos negros sugam tudo em volta como um aspirador de pó. {first} ou {second}?",
+ "step_why_myth_black_hole_vacuum": "Mito. Longe de um buraco negro, ele puxa igual a uma estrela com o mesmo peso. As coisas podem girar em volta dele sem problema – é preciso chegar muito perto para cair dentro.",
+ "q_myth_old_light": "Quando você olha para uma estrela, vê a estrela como ela era muito tempo atrás. {first} ou {second}?",
+ "close_myth_fact_1": "Boa! Sempre vale a pena perguntar: como a gente sabe disso?"
+})
+F.update({
+ "sign.intent": [
+  "qual é o meu signo",
+  "que signo é agora",
+  "onde está o sol entre as estrelas",
+  "em que constelação está o sol",
+  "me fala dos signos do zodíaco",
+  "qual é o signo do zodíaco agora"
+ ],
+ "find.intent": [
+  "o que eu posso encontrar no céu hoje à noite",
+  "vamos lá fora encontrar alguma coisa no céu",
+  "me ajuda a encontrar alguma coisa no céu",
+  "o que eu devo procurar hoje à noite",
+  "vamos ver as estrelas"
+ ],
+ "topic_how_computed.voc": [
+  "como você calcula o céu",
+  "como você calcula",
+  "astronomy engine"
+ ],
+ "opt_street_address.voc": [
+  "a direção a partir da sua casa",
+  "direção",
+  "casa"
+ ]
+})
+
+# every way of asking for the star sign is also heard as the question
+F["q_sun_sign.voc"] = list(dict.fromkeys(F["q_sun_sign.voc"] + F["sign.intent"]))
+# horoscopes are the horoscope skill's – the star sign question never takes them
+F["q_sun_sign.voc"] = [x for x in F["q_sun_sign.voc"] if "horo" not in x]

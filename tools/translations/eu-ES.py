@@ -753,3 +753,405 @@ F.update({
 })
 
 PANEL["space.intro"] = "Zauden lekuko zerua. Galdetu «zer ikus dezaket zeruan gaur gauean?», «noiz sartzen da eguzkia?», «noiz da ilargi betea?», «Jupiter ikus dezaket gaur gauean?», «noiz daude izar iheskorrak?» edo «noiz da hurrengo eklipsea?». Dena gailu honetan kalkulatzen da, bere lekurako eta oraingo ordurako – ez da ezer hartzen internetetik. Esan «erakutsi zeruko mapa» zure gaineko zerua ikusteko, eta «irakatsi espazioari buruz» eguna eta gauari, ilargiari, planetei, izarrei eta dena zein handia den buruzko ikasgai eta asmakizun txikietarako."
+
+
+# Milestone 4: levels 3 and 4, star signs, myth or fact, find it tonight – machine translated from English, not reviewed
+TJ.update({
+ "title_sign": "Eguzkia eta zodiakoko zeinuak",
+ "sign_sun_in": "Gaur eguzkiaren atzean dagoen konstelazioa hau da: {con}.",
+ "sign_same": "Hori da egutegiko zeinua ere une honetan: {con}.",
+ "sign_calendar": "Baina egutegiko zeinua une honetan hau da: {con}.",
+ "sign_why": "Ez datoz bat, Lurraren ardatza poliki-poliki kulunkatzen delako, ziba bat bezala. Zeinuek duela 2000 urte baino gehiago izena hartu zutenetik, zerua ia zeinu oso bat lerratu da.",
+ "sign_oph": "Sugeduna ez da hamabi zeinuetako bat ere, nahiz eta eguzkiak urtero zeharkatzen duen azaroaren amaieran eta abenduan.",
+ "sign_astrology": "Horoskopoak zodiakoko zeinuetan oinarritzen dira. Jende askok ezagutzen eta gustuko duen tradizio zahar bat da, baina ez da zientzia: izarrek ez dute erabakitzen nor zaren edo zer gertatuko zaizun.",
+ "title_find": "Aurkitu zeruan",
+ "find_intro_now": "Goazen kanpora zeruan zerbait aurkitzera oraintxe bertan.",
+ "find_intro_later": "Gaur gauean {time}etan, ilun dagoenean, kanpora irten eta hauek aurki ditzakezu.",
+ "find_eyes": "Jarri leku ilun batean, argietatik urrun, eta utzi begiei minutu batzuk iluntasunera ohitzeko.",
+ "find_nothing": "Gaur gauean ez dago aurkitzeko erraza den gauza askorik. Saiatu beste gau batean – eta galdetu zer dagoen zeruan.",
+ "find_moon": "Lehenik ilargia: begiratu {height} {dir}.",
+ "find_planet": "Gero {planet}: keinurik egiten ez duen puntu distiratsu bat, {height} {dir}.",
+ "find_figure": "Eta gero {con}: begiratu {height} {dir}.",
+ "find_found_q": "Aurkitu duzu?",
+ "find_yes": "Oso ondo!",
+ "find_hint_moon": "Agian etxe edo zuhaitz baten atzean dago. Mugitu pixka bat, edo begiratu berriro geroago gaur gauean.",
+ "find_hint_planet": "{Planet} inguruko izarrak baino distiratsuagoa da, eta bere argia lasaia da izarrek keinu egiten duten bitartean.",
+ "find_hint_figure": "Bilatu lehenik norabide horretako izarrik distiratsuenak eta gero haien arteko marrazkia. Zeruko mapak lagun zaitzake – eskatu besterik ez erakusteko.",
+ "find_done": "Hori da gaur gaueko zerua. Ondo pasa!",
+ "topic_star_lives": "izarren bizitza",
+ "talk_star_lives_1": "Izarrak gas eta hautsezko hodei erraldoietan jaiotzen dira. Hodeia trinkoena den tokian, grabitateak biltzen du, erdian hain bero egin arte non izarra distiratzen hasten den.",
+ "talk_star_lives_2": "Eguzkia bezalako izar batek hamar mila milioi urte inguru distiratzen du. Gure eguzkia erdi bidean dago, gutxi gorabehera.",
+ "talk_star_lives_3": "Azkenean, eguzkia puztu eta erraldoi gorri bihurtuko da, kanpoko geruzak botako ditu eta nukleo txiki eta bero bat utziko du: nano zuri bat.",
+ "talk_star_lives_4": "Eguzkia baino askoz astunagoak diren izarrak bakarrik amaitzen dira leherketa erraldoi batean, supernoba batean – eta denetan astunenek zulo beltz bat uzten dute.",
+ "q_star_born": "Non jaiotzen dira izarrak: {first} ala {second}?",
+ "opt_in_clouds": "gas eta hautsezko hodeietan",
+ "opt_from_planets": "planetetatik",
+ "step_why_star_born": "Gas eta hautsezko hodeietan. Grabitateak gasa biltzen du erdian hain bero eta trinko egon arte non hidrogenoa helio bihurtzen den – eta izarrak distiratzen du.",
+ "q_sun_end": "Zer bihurtuko da gure eguzkia azken-azkenean: {first} ala {second}?",
+ "opt_white_dwarf": "nano zuri bat",
+ "opt_black_hole": "zulo beltz bat",
+ "step_why_sun_end": "Nano zuri bat. Eguzkia arinegia da zulo beltz bihurtzeko – horretarako askoz astunagoa den izar bat behar da. Eta ez da gertatuko bost mila milioi urte barru arte.",
+ "hint_star_lives": "Pentsa zenbat pisatzen duen eguzkiak izarrik handienekin alderatuta.",
+ "close_star_lives_1": "Zure odoleko burdina eta zure hezurretako kaltzioa eguzkia jaio baino askoz lehenago hil ziren izarretan egin ziren. Izar-hautsez egina zaude.",
+ "topic_galaxies": "galaxiak eta argi-urteak",
+ "talk_galaxies_1": "Eguzkia gure galaxiako ehunka mila milioi izarretako bat da, Esne Bidea – barruan bizi garen espiral erraldoi eta laua.",
+ "talk_galaxies_2": "Gau ilun batean zeruan zehar doan banda zurbil gisa ikusten duzu. Banda hori mila milioika izarren argia da, banan-banan ikusteko urrunegi.",
+ "talk_galaxies_3": "Han kanpoan distantziak argi-urtetan neurtzen dira: argiak urtebetean egiten duen bidea – ia hamar bilioi kilometro.",
+ "talk_galaxies_4": "Galaxia handi hurbilena, Andromeda, bi milioi eta erdi argi-urtera dago. Leku ilun batetik begi hutsez ikus dezakezu, orban txiki ahul baten gisa.",
+ "q_light_year": "Argi-urte bat {first} ala {second} da?",
+ "opt_a_distance": "distantzia bat",
+ "opt_a_time": "denbora bat",
+ "step_why_light_year": "Distantzia bat – argiak urtebetean egiten duen bidea. Urte hitzak argiak zenbat denbora daraman bidaiatzen esaten du soilik.",
+ "q_milky_way_stars": "Zenbat izar daude Esne Bidean: {first} ala {second}?",
+ "opt_hundreds_of_billions": "ehunka mila milioi",
+ "opt_a_few_thousand": "mila batzuk",
+ "step_why_milky_way_stars": "Ehunka mila milioi. Begi hutsez gehienez mila batzuk ikus ditzakezu gau ilun batean – zati txiki-txiki bat.",
+ "hint_galaxies": "Pentsa argiak urte oso batean zenbat bide egin dezakeen.",
+ "close_galaxies_1": "Eta Esne Bidea ikus dezakegun unibertsoko agian bi bilioi galaxietako bat besterik ez da.",
+ "topic_black_holes": "zulo beltzak",
+ "talk_black_holes_1": "Zulo beltz bat hainbeste materia estututa dagoen leku bat da, non grabitateak ez duen ezer irteten uzten – ezta argia ere.",
+ "talk_black_holes_2": "Itzultzerik ez dagoen ertzari gertaera-horizontea deitzen zaio. Handik kanpo, zulo beltz batek beste edozein gauza astunek bezala erakartzen du.",
+ "talk_black_holes_3": "2019an, Event Horizon Telescope-k – Lur osoko irrati-teleskopioak elkarrekin lanean – zulo beltz baten itzalaren lehen irudia erakutsi zuen: erdigune ilun bat, inguruan gas bero eta distiratsuzko eraztun batekin.",
+ "talk_black_holes_4": "Gure galaxiaren erdian eguzkia baino lau milioi aldiz astunagoa den zulo beltz bat dago. Oso urrun dago, eta guztiz seguru gaude.",
+ "q_bh_light": "Argiak irten al daiteke zulo beltz baten barrutik: {first} ala {second}?",
+ "step_why_bh_light": "Ez. Gertaera-horizontearen barruan argia bera ere harrapatuta geratzen da – horregatik da beltza.",
+ "q_bh_picture": "Zer erakusten du zulo beltz baten irudi ospetsuak: {first} ala {second}?",
+ "opt_shadow": "bere itzal iluna, inguruan gas distiratsuarekin",
+ "opt_inside": "nolakoa den barrutik",
+ "step_why_bh_picture": "Itzala, inguruan gas distiratsuarekin. Inork ezin du zulo beltz baten barrura begiratu – ez da argirik ateratzen.",
+ "hint_black_holes": "Zer esaten dizu beltz hitzak argiari buruz?",
+ "close_black_holes_1": "Eguzkia pisu bereko zulo beltz batekin aldatuko bagenu, Lurrak haren inguruan biraka jarraituko luke berdin-berdin – ilun eta hotz egongo litzateke, besterik ez.",
+ "topic_big_bang": "Big Banga",
+ "talk_big_bang_1": "Duela 13.800 milioi urte inguru, ikus dezakegun unibertso osoa estututa zegoen, sinestezin bero eta trinko. Ordutik hedatzen eta hozten ari da.",
+ "talk_big_bang_2": "Badakigu galaxia urrunak gugandik urruntzen ari direlako – zenbat eta urrunago, orduan eta azkarrago – eta hasiera beroaren distira ahula oraindik zeru osoan jasotzen dugulako.",
+ "talk_big_bang_3": "Big Banga ez zen leku bateko leherketa bat izan. Espazioa bera ari da luzatzen, leku guztietan aldi berean.",
+ "q_universe_age": "Zenbat urte ditu unibertsoak: {first} ala {second}?",
+ "opt_about_14_billion": "14.000 milioi urte inguru",
+ "opt_about_6000": "6000 urte inguru",
+ "step_why_universe_age": "13.800 milioi urte inguru. Lurrak 4.500 milioi urte inguru ditu – horren herena.",
+ "q_expanding": "Zer da egia unibertsoari buruz: {first} ala {second}?",
+ "opt_getting_bigger": "handitzen ari da",
+ "opt_staying_same": "beti tamaina berekoa da",
+ "step_why_expanding": "Handitzen ari da. Galaxiak elkarrengandik urruntzen ari dira haien arteko espazioa luzatzen delako.",
+ "hint_big_bang": "Pentsa gugandik urruntzen ari diren galaxietan.",
+ "close_big_bang_1": "Andromedari begiratzen diozunean, duela bi milioi eta erdi urte handik irten zen argia ikusten duzu. Urrun begiratzea iraganera begiratzea da.",
+ "topic_exoplanets": "beste izar batzuen planetak",
+ "talk_exoplanets_1": "Izar askok planetak ere badituzte. Exoplaneta deitzen diegu, eta bost mila baino gehiago aurkitu dira.",
+ "talk_exoplanets_2": "Txikiegiak eta ahulegiak dira beren izar distiratsuaren ondoan ikusteko. Gehienak aurkitzen dira izarra apur bat ahultzen delako planeta bat aurretik pasatzen den bakoitzean, edo izarra pixka bat kulunkatzen delako planetak tiratzen dionean.",
+ "talk_exoplanets_3": "Batzuk agian beren izarretik distantzia egokian daude ura likido egon dadin. Han zerbait bizi den, inork ez daki oraindik.",
+ "q_exo_what": "Zer da exoplaneta bat: {first} ala {second}?",
+ "opt_planet_other_star": "beste izar baten inguruko planeta bat",
+ "opt_new_star": "izar berri bat",
+ "step_why_exo_what": "Eguzkia ez den beste izar baten inguruko planeta bat – exo-k kanpoan esan nahi du.",
+ "q_exo_found": "Nola aurkitzen dira exoplaneta gehienak: {first} ala {second}?",
+ "opt_star_dims": "izarra apur bat ahultzen da planeta aurretik pasatzen denean",
+ "opt_photo_easy": "planetari argazki bat ateratzen zaio, besterik gabe",
+ "step_why_exo_found": "Izarra apur bat ahultzen da planeta aurretik pasatzen denean. Planeta bera ahulegia da bere izarraren ondoan ikusteko.",
+ "hint_exoplanets": "Planeta bat txiki-txikia eta iluna da izar baten ondoan.",
+ "close_exoplanets_1": "Agian norbaitek bizi-arrastoak aurkituko ditu horietako batean zu bizi zaren bitartean.",
+ "topic_star_signs": "zodiakoko zeinuak",
+ "talk_star_signs_1": "Urtean zehar, eguzkia izarren artean poliki mugitzen dela dirudi. Aurretik pasatzen den konstelazioek zodiakoa osatzen dute.",
+ "talk_star_signs_2": "Hamabi zeinuek haien izena hartu zuten duela 2000 urte baino gehiago. Baina Lurraren ardatza poliki kulunkatzen da, beraz gaur eguzkia ia konstelazio bat aurrerago dago – eta hamahirugarren batetik ere pasatzen da, Sugedunatik.",
+ "talk_star_signs_3": "Astrologiak dio zeinuek nolakoa zaren eta zer gertatuko den kontatzen dutela. Tradizio zahar bat da, eta jende askok gustuko du bere horoskopoa – baina ez da zientzia. Probatu denean, izarrek ez dute ezer esan pertsonei buruz.",
+ "q_sign_matches": "Zure egutegiko zeinua beti bat dator jaio zinenean eguzkia zegoen konstelazioarekin: {first} ala {second}?",
+ "step_why_sign_matches": "Ez – gehienetan ondoko konstelazioa da, zerua lerratu egin delako zeinuek izena hartu zutenetik. Galdetu iezadazu «non dago eguzkia izarren artean?» eta gaurkoa esango dizut.",
+ "q_astrology_science": "Astrologia zientzia al da: {first} ala {second}?",
+ "step_why_astrology_science": "Ez. Tradizio eta sinesmen bat da, eta gozatu dezakezu nahi baduzu. Baina probetan, zeinuek ezin izan dute ezer egiazkorik esan pertsonei buruz.",
+ "hint_star_signs": "Pentsa Lurraren ardatzean, poliki kulunkatzen dena.",
+ "close_star_signs_1": "Astronomia izarrak benetan non dauden da. Eta hori nahikoa zirraragarria da.",
+ "topic_sky_coordinates": "zeruan orientatzea",
+ "talk_sky_coordinates_1": "Izar bakoitzak helbide bat du zeruan: igoera zuzena eta deklinazioa – zeruan bertan longitude eta latitude moduko bat.",
+ "talk_sky_coordinates_2": "Zure lorategitik non ikusten duzun, aldiz, altuera eta norabidea da: zenbat gradu horizontetik gora, eta zein aldetara. Hori gauean zehar aldatzen da Lurrak biraka egiten duen bitartean.",
+ "talk_sky_coordinates_3": "Zure eskua erregela bat da: beso luzatuan ukabil batek hamar gradu inguru estaltzen ditu, hatz batek gradu bat inguru. Horizontetik buruaren gainera laurogeita hamar gradu daude.",
+ "talk_sky_coordinates_4": "Prismatikoekin, ezagutzen duzun izar distiratsu batetik hasten zara eta izarretik izarrera jauzi egiten duzu bilatzen duzunera arte. Horrela orientatzen dira gehienak.",
+ "q_sky_address": "Zer erabiltzen dute astronomoek izar baten helbide gisa zeruan: {first} ala {second}?",
+ "opt_ra_dec": "igoera zuzena eta deklinazioa",
+ "opt_street_address": "zure etxetik dagoen norabidea",
+ "step_why_sky_address": "Igoera zuzena eta deklinazioa. Berdinak dira izar batentzat zauden lekuan zaudela ere, norabidea eta altuera lekuarekin eta orduarekin aldatzen diren bitartean.",
+ "q_fist_degrees": "Zenbat zeru estaltzen du ukabil batek beso luzatuan: {first} ala {second}?",
+ "opt_ten_degrees": "hamar gradu inguru",
+ "opt_one_degree": "gradu bat inguru",
+ "step_why_fist_degrees": "Hamar gradu inguru. Hatz bat gradu bat inguru da – ilbetearen zabalera bikoitza.",
+ "hint_sky_coordinates": "Luzatu besoa eta begiratu.",
+ "close_sky_coordinates_1": "Hurrengoan zerbait erdi-goian dagoela esaten dizudanean, horizontetik lau edo bost ukabil gora da.",
+ "topic_how_computed": "nola kalkulatzen dudan zerua",
+ "talk_how_computed_1": "Ez dut ezer bilatzen interneten. Zerua hemen kalkulatzen dut, gailuan bertan, Astronomy Engine izeneko liburutegi txiki batekin.",
+ "talk_how_computed_2": "Planeten orbitak astronomoek kalkulatutako zenbaki-segida luze gisa ezagutzen ditu – VSOP87 bezalako ereduak – eta galdetzen duzun unean planeta bakoitza non dagoen batzen du.",
+ "talk_how_computed_3": "Gero zure lekutik non ikusiko zenukeen kalkulatzen dut: Lurraren biraketa, makurdura, baita aireak horizontetik gertu argia nola okertzen duen ere.",
+ "talk_how_computed_4": "Izarrak Yale Bright Star Catalogue-tik datoz, eta konstelazioak guk geuk marraztu ditugu.",
+ "q_where_from": "Nola dakit non dauden planetak: {first} ala {second}?",
+ "opt_calculates": "haien orbitetatik kalkulatzen dut",
+ "opt_internet": "interneti galdetzen diot",
+ "step_why_where_from": "Haien orbitetatik kalkulatzen dut, hementxe. Horregatik dabil internetik gabe, eta zu non zauden ezer ez da gailutik irteten.",
+ "q_how_exact": "Zein zehatza da: {first} ala {second}?",
+ "opt_arcminute": "arku-minutu bat inguru – begiak ikus dezakeena baino askoz hobea",
+ "opt_rough": "gutxi gorabehera bakarrik – lau haizeetako bat oso bat inguru",
+ "step_why_how_exact": "Arku-minutu bat inguru – ilargiaren zabaleraren hogeita hamarren bat. Biribildu egiten dut esaten dizudanean, «behean hego-mendebaldean» errazagoa delako kanpoan erabiltzeko.",
+ "hint_how_computed": "Pentsa zer gertatzen den internetik ez dagoenean.",
+ "close_how_computed_1": "Kalkulu mota berak zundak bidaltzen ditu Martera eta eklipseak ehunka urte lehenago aurresaten ditu.",
+ "topic_light_pollution": "argi-kutsadura eta zeru iluna",
+ "talk_light_pollution_1": "Hiri batean, farolek eta errotulu argiztatuek zerua distiratzen dute, eta izar gehienak bertan desagertzen dira.",
+ "talk_light_pollution_2": "Benetan ilun dagoen zeru baten azpian mila batzuk izar eta Esne Bidea ikus ditzakezu. Hiri handi batean, agian dozena batzuk.",
+ "talk_light_pollution_3": "Begiek ere denbora behar dute: hogei minutu inguru behar dituzte ilunpetan izar ahulak ikusteko. Telefono distiratsu bati begirada bat, eta hasieratik hasi behar duzu – argi gorria leunagoa da haientzat.",
+ "q_stars_city": "Hiri batean {first} ala {second} izar ikusten dira?",
+ "opt_fewer": "gutxiago",
+ "opt_more": "gehiago",
+ "step_why_stars_city": "Gutxiago. Hiriko argiak airea argiztatzen du, eta izar ahulak bertan itotzen dira.",
+ "q_dark_eyes": "Zenbat behar dute begiek iluntasunera ohitzeko: {first} ala {second}?",
+ "opt_twenty_minutes": "hogei minutu inguru",
+ "step_why_dark_eyes": "Hogei minutu inguru – eta denbora gehiagoz hobetzen jarraitzen dute pixka bat.",
+ "hint_light_pollution": "Pentsa gau bat landan eta beste bat hirian.",
+ "close_light_pollution_1": "Merezi du zeru iluna zaintzea: izarrengatik eta gaua behar duten animaliengatik.",
+ "topic_myth_fact": "mitoa ala egia",
+ "talk_myth_fact_1": "Gauza asko esaten dira espazioari buruz. Batzuk egiak dira, eta beste batzuk mitoak.",
+ "talk_myth_fact_2": "Nik zerbait esango dut, eta zuk esango didazu: mitoa ala egia?",
+ "opt_myth": "mitoa",
+ "opt_fact": "egia",
+ "hint_myth_fact": "Pentsa benetan horrela izan daitekeen.",
+ "q_myth_dark_side": "Ilargiak inoiz eguzki-argirik jasotzen ez duen alde ilun bat du. {first} ala {second}?",
+ "step_why_myth_dark_side": "Mitoa. Ilargiak Lurretik inoiz ikusten ez dugun alde bat du, baina besteak adina eguzki-argi jasotzen du.",
+ "q_myth_great_wall": "Txinako Harresi Handia ilargitik ikus daiteke. {first} ala {second}?",
+ "step_why_myth_great_wall": "Mitoa. Harresia luzea da, baina oso estua. Espazio-estaziotik ere astronautek nekez ikusten dute – eta ilargia mila aldiz urrunago dago.",
+ "q_myth_seasons_distance": "Uda da Lurra eguzkitik hurbilago dagoelako. {first} ala {second}?",
+ "step_why_myth_seasons_distance": "Mitoa. Lurra makurtuta dagoelako da. Izatez, Lurra eguzkitik hurbilen urtarrilaren hasieran dago.",
+ "q_myth_sun_star": "Eguzkia izar bat da. {first} ala {second}?",
+ "step_why_myth_sun_star": "Egia. Eguzkia izar arrunt-arrunta da – askoz handiagoa dirudi oso hurbil dagoelako besterik ez.",
+ "q_myth_same_face": "Ilargiak beti alde bera erakusten digu. {first} ala {second}?",
+ "step_why_myth_same_face": "Egia. Ilargiak bere buruaren inguruan bira bat ematen du Lurrari ematen dion bira bakoitzeko, beraz alde bera dago beti guri begira.",
+ "q_myth_space_silent": "Espazioan ez dago soinurik. {first} ala {second}?",
+ "step_why_myth_space_silent": "Egia. Soinuak airea edo beste zerbait behar du bidaiatzeko, eta espazioa ia hutsik dago. Filmetako eztandak ikuskizunagatik gehitzen dira.",
+ "q_myth_sign_personality": "Zure zodiakoko zeinuak erabakitzen du nolakoa zaren. {first} ala {second}?",
+ "step_why_myth_sign_personality": "Mitoa. Jende askok gustuko ditu horoskopoak, baina probatu denean, zeinuek ez dute ezer esan pertsonak nolakoak diren.",
+ "q_myth_black_hole_vacuum": "Zulo beltzek inguruan duten guztia xurgatzen dute, xurgagailu bat bezala. {first} ala {second}?",
+ "step_why_myth_black_hole_vacuum": "Mitoa. Zulo beltz batetik urrun, pisu bereko izar batek bezala erakartzen du. Gauzek arazorik gabe egin dezakete bira haren inguruan – oso-oso hurbildu behar da barrura erortzeko.",
+ "q_myth_twinkle_air": "Izarrek keinu egiten dute airearen erruz. {first} ala {second}?",
+ "step_why_myth_twinkle_air": "Egia. Gure gaineko airea etengabe mugitzen da eta izarren argia pixka bat okertzen du. Espaziotik ikusita, izarrek ez dute keinurik egiten.",
+ "q_myth_venus_hotter": "Artizarra Merkurio baino beroagoa da, nahiz eta Merkurio eguzkitik hurbilago egon. {first} ala {second}?",
+ "step_why_myth_venus_hotter": "Egia. Artizarreko karbono dioxidozko aire lodiak beroa gordetzen du – 460 gradu baino gehiago daude han, egunez eta gauez.",
+ "q_myth_north_star_brightest": "Iparrizarra zeruko izarrik distiratsuena da. {first} ala {second}?",
+ "step_why_myth_north_star_brightest": "Mitoa. Iparrizarrak distira nahiko arrunta du. Ospetsua da iparraldean geldi dagoelako, ez gehien distiratzen duelako – hori Sirius da.",
+ "q_myth_old_light": "Izar bati begiratzen diozunean, duela asko zen bezala ikusten duzu. {first} ala {second}?",
+ "step_why_myth_old_light": "Egia. Argiak urteak daramatza bidaiatzen, batzuetan milaka urte. Iraganera begira zaude.",
+ "close_myth_fact_1": "Ondo pentsatuta! Beti merezi du galdetzea: nola dakigu hori?"
+})
+F.update({
+ "q_sun_sign.voc": [
+  "zodiakoko zeinua",
+  "nire zeinua",
+  "zodiakoa",
+  "non dago eguzkia izarren artean",
+  "zein konstelaziotan dago eguzkia",
+  "horoskopoa"
+ ],
+ "topic_star_lives.voc": [
+  "izarren bizitza",
+  "nola jaiotzen diren izarrak",
+  "supernobak",
+  "nano zuriak"
+ ],
+ "topic_galaxies.voc": [
+  "galaxiak eta argi-urteak",
+  "galaxiak",
+  "esne bidea",
+  "argi urteak",
+  "andromeda"
+ ],
+ "topic_black_holes.voc": [
+  "zulo beltzak",
+  "zulo beltza"
+ ],
+ "topic_big_bang.voc": [
+  "big banga",
+  "big bang",
+  "unibertsoa"
+ ],
+ "topic_exoplanets.voc": [
+  "beste izar batzuen planetak",
+  "exoplanetak",
+  "exoplaneta",
+  "bizia espazioan"
+ ],
+ "topic_star_signs.voc": [
+  "zodiakoko zeinuak",
+  "zodiakoa",
+  "astrologia",
+  "horoskopoak"
+ ],
+ "topic_sky_coordinates.voc": [
+  "zeruan orientatzea",
+  "koordenatuak",
+  "prismatikoak",
+  "teleskopioa"
+ ],
+ "topic_how_computed.voc": [
+  "nola kalkulatzen duzun zerua",
+  "nola kalkulatzen duzu",
+  "astronomy engine"
+ ],
+ "topic_light_pollution.voc": [
+  "argi-kutsadura",
+  "argi kutsadura",
+  "zeru iluna"
+ ],
+ "topic_myth_fact.voc": [
+  "mitoa ala egia",
+  "mitoak",
+  "mitoa"
+ ],
+ "opt_in_clouds.voc": [
+  "hodeietan",
+  "hodeiak",
+  "gasa eta hautsa"
+ ],
+ "opt_from_planets.voc": [
+  "planetetatik",
+  "planetak"
+ ],
+ "opt_white_dwarf.voc": [
+  "nano zuri bat",
+  "nano zuria"
+ ],
+ "opt_black_hole.voc": [
+  "zulo beltz bat",
+  "zulo beltza"
+ ],
+ "opt_a_distance.voc": [
+  "distantzia bat",
+  "distantzia"
+ ],
+ "opt_a_time.voc": [
+  "denbora bat",
+  "denbora"
+ ],
+ "opt_hundreds_of_billions.voc": [
+  "ehunka mila milioi",
+  "mila milioi"
+ ],
+ "opt_a_few_thousand.voc": [
+  "mila batzuk"
+ ],
+ "opt_shadow.voc": [
+  "itzala",
+  "bere itzala",
+  "gas distiratsua"
+ ],
+ "opt_inside.voc": [
+  "barrutik",
+  "barrua"
+ ],
+ "opt_about_14_billion.voc": [
+  "14.000 milioi",
+  "hamalau mila milioi",
+  "milioi urte"
+ ],
+ "opt_about_6000.voc": [
+  "6000",
+  "sei mila",
+  "6000 urte"
+ ],
+ "opt_getting_bigger.voc": [
+  "handitzen ari da",
+  "handiagoa",
+  "hedatzen"
+ ],
+ "opt_staying_same.voc": [
+  "tamaina berekoa",
+  "tamaina bera"
+ ],
+ "opt_planet_other_star.voc": [
+  "beste izar baten inguruko planeta bat",
+  "planeta bat",
+  "planeta"
+ ],
+ "opt_new_star.voc": [
+  "izar berri bat",
+  "izar berria"
+ ],
+ "opt_star_dims.voc": [
+  "ahultzen da",
+  "izarra ahultzen da"
+ ],
+ "opt_photo_easy.voc": [
+  "argazki bat",
+  "argazkia"
+ ],
+ "opt_ra_dec.voc": [
+  "igoera zuzena",
+  "deklinazioa",
+  "igoera zuzena eta deklinazioa"
+ ],
+ "opt_street_address.voc": [
+  "zure etxetik dagoen norabidea",
+  "norabidea",
+  "etxea"
+ ],
+ "opt_ten_degrees.voc": [
+  "hamar gradu",
+  "10 gradu",
+  "hamar"
+ ],
+ "opt_one_degree.voc": [
+  "gradu bat",
+  "1 gradu"
+ ],
+ "opt_calculates.voc": [
+  "kalkulatzen duzu",
+  "kalkulatu",
+  "orbitak",
+  "orbitetatik"
+ ],
+ "opt_internet.voc": [
+  "internet",
+  "interneti"
+ ],
+ "opt_arcminute.voc": [
+  "arku-minutu bat",
+  "arku minutu",
+  "oso zehatza",
+  "askoz hobea"
+ ],
+ "opt_rough.voc": [
+  "gutxi gorabehera"
+ ],
+ "opt_fewer.voc": [
+  "gutxiago"
+ ],
+ "opt_more.voc": [
+  "gehiago"
+ ],
+ "opt_twenty_minutes.voc": [
+  "hogei minutu",
+  "20 minutu",
+  "minutu"
+ ],
+ "opt_myth.voc": [
+  "mitoa",
+  "mito bat",
+  "gezurra",
+  "ez da egia"
+ ],
+ "opt_fact.voc": [
+  "egia",
+  "egia da"
+ ],
+ "sign.intent": [
+  "zein da nire zeinua",
+  "zein zeinu da orain",
+  "non dago eguzkia izarren artean",
+  "zein konstelaziotan dago eguzkia",
+  "hitz egin zodiakoko zeinuei buruz",
+  "zein zodiako zeinu da orain"
+ ],
+ "find.intent": [
+  "zer aurki dezaket zeruan gaur gauean",
+  "goazen kanpora zeruan zerbait aurkitzera",
+  "lagundu zeruan zerbait aurkitzen",
+  "zer bilatu behar dut gaur gauean",
+  "goazen izarrak ikustera"
+ ]
+})
+
+# every way of asking for the star sign is also heard as the question
+F["q_sun_sign.voc"] = list(dict.fromkeys(F["q_sun_sign.voc"] + F["sign.intent"]))
+# horoscopes are the horoscope skill's – the star sign question never takes them
+F["q_sun_sign.voc"] = [x for x in F["q_sun_sign.voc"] if "horo" not in x]

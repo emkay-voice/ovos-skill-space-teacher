@@ -1,6 +1,9 @@
 {"utterance": "cando é a próxima eclipse", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "cando é a próxima eclipse de sol", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "cando é a próxima eclipse de lúa", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "que podo atopar no ceo esta noite", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "imos saír a buscar algo no ceo", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "axúdame a atopar algo no ceo", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "ensíname sobre o espazo", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "ensíname astronomía", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "comeza o profesor do espazo", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
@@ -18,6 +21,9 @@
 {"utterance": "podo ver xúpiter esta noite", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
 {"utterance": "que vimos co profesor do espazo", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
 {"utterance": "que aprendín do espazo", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "cal é o meu signo do zodíaco", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sign.intent", "machine_generated": true}
+{"utterance": "que signo é agora", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sign.intent", "machine_generated": true}
+{"utterance": "onde está o sol entre as estrelas", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sign.intent", "machine_generated": true}
 {"utterance": "a que hora se pon o sol", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
 {"utterance": "a que hora nace o sol", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
 {"utterance": "cando é o solpor", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}

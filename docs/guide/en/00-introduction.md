@@ -9,7 +9,7 @@ ovos-teacher-core and works on any OpenVoiceOS. It isn't meant to set lots
 of school exercises. It tells you about the sky – above all *your* sky,
 tonight, where you live.
 
-## What it can do now (milestones 1–3)
+## What it can do now (milestones 1–4)
 
 - **"What can I see in the sky tonight?"** – when it gets dark, the Moon's
   phase and whether it is up, which planets you can see with your own eyes
@@ -50,14 +50,38 @@ they haven't heard.
   spaceflight, and how old you would be on Mars. Plus the game **"Which
   planet?"**: a clue – rust, rings, the hottest, the one lying on its side –
   and three planets to choose from.
+- **Level 3 – the universe** (13 and up): the lives of the stars, galaxies
+  and light years, black holes and the Event Horizon Telescope's picture, the
+  Big Bang, planets around other stars, and star signs.
+- **Level 4 – for grown-ups and the curious:** finding your way in the sky
+  (right ascension and declination, your fist as a ruler, star-hopping with
+  binoculars), how the teacher works out the sky, light pollution and dark
+  skies.
+- **"Myth or fact?"** from level 2: a sentence people often hear – "the Moon
+  has a dark side", "black holes suck in everything" – and whether it's true.
 
 The answers in the lessons are for reviewers to check like everything else:
 they are all on the review sheet.
 
+## Star signs
+
+"What's my star sign?" or "where is the Sun among the stars?" says which
+constellation the Sun really stands in today and which sign the calendar
+says. They have drifted almost a whole sign apart, because the Earth's axis
+slowly wobbles (precession), and the Sun also crosses Ophiuchus, which isn't
+one of the twelve. Every answer ends the same way: horoscopes are an old
+tradition many people enjoy, but not science – the stars don't decide who you
+are. It is said kindly, and never makes fun of anyone.
+
+## Go out and find it
+
+"What can I find in the sky tonight?" picks up to three things that are up
+when it's dark – the Moon, the brightest planet, an easy constellation – says
+where to look, asks "did you find it?" and gives a hint if not.
+
 ## What comes next
 
-4. Levels 3 and 4 (the universe, black holes, for grown-ups and the curious),
-   star signs, NASA pictures and the starry sky as a calm screen.
+4. NASA pictures (credited, no logos) and the starry sky as a calm screen.
 5. The International Space Station (optional, needs the network).
 
 ## What it isn't

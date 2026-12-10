@@ -1,6 +1,9 @@
 {"utterance": "hvornår er der formørkelse", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "hvornår er den næste formørkelse", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "hvornår er den næste solformørkelse", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "hvad kan jeg finde på himlen i aften", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "lad os gå ud og finde noget på himlen", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "hjælp mig med at finde noget på himlen", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "lær mig om rummet", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "lær mig om astronomi", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "start rumlæreren", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
@@ -18,6 +21,9 @@
 {"utterance": "kan jeg se jupiter i aften", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
 {"utterance": "hvad har vi været igennem i rumlæreren", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
 {"utterance": "hvad har jeg lært om rummet", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "hvad er mit stjernetegn", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sign.intent", "machine_generated": true}
+{"utterance": "hvilket stjernetegn er det nu", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sign.intent", "machine_generated": true}
+{"utterance": "hvor står solen blandt stjernerne", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sign.intent", "machine_generated": true}
 {"utterance": "hvornår går solen ned", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
 {"utterance": "hvornår står solen op", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
 {"utterance": "hvornår er det solnedgang", "lang": "da-DK", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}

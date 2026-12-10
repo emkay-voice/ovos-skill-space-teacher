@@ -4,7 +4,7 @@ This is what the teacher answers – worked out by the teacher itself for fixed 
 
 ## Kvistgård, Thursday, December 10, 2026 · 8:45 PM
 
-**Question: "What can I see in the sky tonight?"**
+**Question: "What can i find in the sky tonight?"**
 
 > It's dark now, and it stays dark until about 7:45 AM.  
 > The Moon is a thin crescent that is growing – 3 percent of it is lit.  
@@ -92,9 +92,17 @@ This is what the teacher answers – worked out by the teacher itself for fixed 
 > Look for Ursa Major halfway up in the north.  
 > Look for Cassiopeia high up in the north-west.  
 
+**Question: "What is my star sign?"**
+
+> Today the Sun stands in front of Ophiuchus.  
+> The calendar's star sign right now is Sagittarius, though.  
+> They don't match, because the Earth's axis slowly wobbles like a spinning top. Since the signs were named more than 2,000 years ago, the sky has slipped almost a whole sign.  
+> Ophiuchus isn't even one of the twelve signs, although the Sun passes through it every year at the end of November and in December.  
+> Horoscopes are built on the star signs. It's an old tradition that many people know and enjoy, but it isn't science: the stars don't decide who you are or what will happen to you.  
+
 ## Kvistgård, Monday, June 21, 2027 · 11:00 PM
 
-**Question: "What can I see in the sky tonight?"**
+**Question: "What can i find in the sky tonight?"**
 
 > The sun went down at 10:00 PM, and from about 11:05 PM it's dark enough to see the planets.  
 > The Moon is just past full and getting smaller – 93 percent of it is lit.  
@@ -122,7 +130,7 @@ This is what the teacher answers – worked out by the teacher itself for fixed 
 
 ## A device with no location, Thursday, December 10, 2026 · 8:45 PM
 
-**Question: "What can I see in the sky tonight?"**
+**Question: "What can i find in the sky tonight?"**
 
 > I don't know where you are, so I can't work out your sky – the sky looks different from every place on Earth. Set your town in the control panel under Location, and then I can tell you.  
 

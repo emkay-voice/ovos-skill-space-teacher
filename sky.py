@@ -376,3 +376,29 @@ def next_solar(place: Place, now: dt.datetime, years: int = 12) -> Optional[Ecli
                            start=local(info.partial_begin.time, place.tz),
                            end=local(info.partial_end.time, place.tz))
         info = ae.NextLocalSolarEclipse(info.peak.time, place.observer)
+
+
+# ---- star signs ---------------------------------------------------------------------------
+#: the twelve signs of the calendar, from 0° of the Sun's ecliptic longitude (the March equinox)
+SIGNS = ("Ari", "Tau", "Gem", "Cnc", "Leo", "Vir", "Lib", "Sco", "Sgr", "Cap", "Aqr", "Psc")
+
+
+@dataclass
+class SunSign:
+    constellation: str      # where the Sun really is, by the IAU's boundaries (e.g. "Oph")
+    sign: str               # the calendar's sign, by the Sun's longitude (e.g. "Sgr")
+
+    @property
+    def same(self) -> bool:
+        return self.constellation == self.sign
+
+
+def sun_sign(when: dt.datetime) -> SunSign:
+    """Which constellation the Sun stands in, and which star sign the calendar
+    says – they have drifted apart by almost a whole sign since the signs were
+    named, because the Earth's axis slowly wobbles (precession)."""
+    t = to_time(when)
+    eq = ae.EquatorFromVector(ae.GeoVector(ae.Body.Sun, t, True))     # J2000, as the boundaries are
+    con = ae.Constellation(eq.ra, eq.dec).symbol
+    lon = ae.SunPosition(t).elon                                       # the true ecliptic of the date
+    return SunSign(con, SIGNS[int(lon // 30) % 12])

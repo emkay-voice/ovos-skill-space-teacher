@@ -761,3 +761,412 @@ F.update({
 })
 
 PANEL["space.intro"] = "Der Himmel, wo du bist. Frag „Was kann ich heute Abend am Himmel sehen?“, „Wann geht die Sonne unter?“, „Wann ist Vollmond?“, „Kann ich heute Abend Jupiter sehen?“, „Wann gibt es Sternschnuppen?“ oder „Wann ist die nächste Finsternis?“. Alles wird auf diesem Gerät für seinen Ort und die jetzige Zeit berechnet – nichts wird aus dem Internet geholt. Sag „Zeig mir die Sternkarte“, um den Himmel über dir zu sehen, und „Bring mir etwas über den Weltraum bei“ für Lektionen und kleine Ratespiele über Tag und Nacht, den Mond, die Planeten, die Sterne und wie groß alles ist."
+
+
+# Milestone 4: levels 3 and 4, star signs, myth or fact, find it tonight – machine translated from English, not reviewed
+TJ.update({
+ "title_sign": "Die Sonne und die Sternzeichen",
+ "sign_sun_in": "Heute steht die Sonne vor dem Sternbild {con}.",
+ "sign_same": "Das ist auch gerade das Sternzeichen im Kalender: {con}.",
+ "sign_calendar": "Das Sternzeichen im Kalender ist gerade aber {con}.",
+ "sign_why": "Sie passen nicht zusammen, weil die Erdachse langsam taumelt wie ein Kreisel. Seit die Sternzeichen vor über 2000 Jahren ihre Namen bekamen, ist der Himmel fast ein ganzes Zeichen weitergerutscht.",
+ "sign_oph": "Der Schlangenträger ist nicht einmal eines der zwölf Sternzeichen, obwohl die Sonne jedes Jahr Ende November und im Dezember durch ihn wandert.",
+ "sign_astrology": "Horoskope bauen auf den Sternzeichen auf. Das ist eine alte Tradition, die viele kennen und mögen, aber es ist keine Wissenschaft: Die Sterne bestimmen nicht, wer du bist oder was dir passiert.",
+ "title_find": "Finde es am Himmel",
+ "find_intro_now": "Lass uns rausgehen und gleich jetzt etwas am Himmel finden.",
+ "find_intro_later": "Heute Abend um {time}, wenn es dunkel ist, kannst du rausgehen und diese hier finden.",
+ "find_eyes": "Stell dich an einen dunklen Ort, weg von Lampen, und gib deinen Augen ein paar Minuten, sich an die Dunkelheit zu gewöhnen.",
+ "find_nothing": "Heute Abend gibt es nicht viel, das leicht zu finden ist. Versuch es an einem anderen Abend – und frag mich, was am Himmel ist.",
+ "find_moon": "Zuerst der Mond: Schau {height} im {dir}.",
+ "find_planet": "Dann {planet}: ein heller Punkt, der nicht funkelt, {height} im {dir}.",
+ "find_figure": "Und dann das Sternbild {con}: Schau {height} im {dir}.",
+ "find_found_q": "Hast du es gefunden?",
+ "find_yes": "Gut gemacht!",
+ "find_hint_moon": "Vielleicht ist er hinter einem Haus oder einem Baum. Geh ein Stück zur Seite oder schau später am Abend noch einmal.",
+ "find_hint_planet": "{Planet} ist heller als die Sterne drumherum, und sein Licht ist ruhig, während die Sterne funkeln.",
+ "find_hint_figure": "Such in dieser Richtung zuerst die hellsten Sterne und dann das Muster zwischen ihnen. Die Sternkarte kann helfen – bitte mich einfach, sie zu zeigen.",
+ "find_done": "Das war der Himmel heute Abend. Viel Spaß da draußen!",
+ "topic_star_lives": "das Leben der Sterne",
+ "talk_star_lives_1": "Sterne entstehen in riesigen Wolken aus Gas und Staub. Wo die Wolke am dichtesten ist, zieht die Schwerkraft sie zusammen, bis es in der Mitte so heiß ist, dass der Stern zu leuchten beginnt.",
+ "talk_star_lives_2": "Ein Stern wie die Sonne leuchtet etwa zehn Milliarden Jahre. Unsere Sonne ist ungefähr bei der Hälfte.",
+ "talk_star_lives_3": "Am Ende bläht sich die Sonne zu einem Roten Riesen auf, stößt ihre äußeren Schichten ab und lässt einen kleinen, heißen Kern zurück: einen Weißen Zwerg.",
+ "talk_star_lives_4": "Nur Sterne, die viel schwerer sind als die Sonne, enden in einer riesigen Explosion, einer Supernova – und die allerschwersten hinterlassen ein Schwarzes Loch.",
+ "q_star_born": "Wo entstehen Sterne: {first} oder {second}?",
+ "opt_in_clouds": "in Wolken aus Gas und Staub",
+ "opt_from_planets": "aus Planeten",
+ "step_why_star_born": "In Wolken aus Gas und Staub. Die Schwerkraft zieht das Gas zusammen, bis es in der Mitte so heiß und dicht ist, dass Wasserstoff zu Helium verschmilzt – und der Stern leuchtet.",
+ "q_sun_end": "Was wird aus unserer Sonne ganz am Ende: {first} oder {second}?",
+ "opt_white_dwarf": "ein Weißer Zwerg",
+ "opt_black_hole": "ein Schwarzes Loch",
+ "step_why_sun_end": "Ein Weißer Zwerg. Die Sonne ist viel zu leicht für ein Schwarzes Loch – dafür braucht es einen Stern, der viele Male schwerer ist. Und das passiert erst in etwa fünf Milliarden Jahren.",
+ "hint_star_lives": "Denk daran, wie schwer die Sonne im Vergleich zu den größten Sternen ist.",
+ "close_star_lives_1": "Das Eisen in deinem Blut und das Kalzium in deinen Knochen entstanden in Sternen, die lange vor der Sonne gestorben sind. Du bist aus Sternenstaub.",
+ "topic_galaxies": "Galaxien und Lichtjahre",
+ "talk_galaxies_1": "Die Sonne ist einer von Hunderten Milliarden Sternen in unserer Galaxie, der Milchstraße – einer riesigen, flachen Spirale, in der wir wohnen.",
+ "talk_galaxies_2": "In einer dunklen Nacht siehst du sie als blasses Band über den Himmel. Das Band ist das Licht von Milliarden Sternen, viel zu weit weg, um sie einzeln zu sehen.",
+ "talk_galaxies_3": "Entfernungen da draußen misst man in Lichtjahren: wie weit das Licht in einem Jahr kommt – fast zehn Billionen Kilometer.",
+ "talk_galaxies_4": "Die nächste große Galaxie, Andromeda, ist zweieinhalb Millionen Lichtjahre entfernt. Von einem dunklen Ort aus siehst du sie mit bloßem Auge als schwaches Fleckchen.",
+ "q_light_year": "Ist ein Lichtjahr {first} oder {second}?",
+ "opt_a_distance": "eine Entfernung",
+ "opt_a_time": "eine Zeit",
+ "step_why_light_year": "Eine Entfernung – wie weit das Licht in einem Jahr kommt. Das Wort Jahr sagt nur, wie lange das Licht unterwegs war.",
+ "q_milky_way_stars": "Wie viele Sterne gibt es in der Milchstraße: {first} oder {second}?",
+ "opt_hundreds_of_billions": "Hunderte Milliarden",
+ "opt_a_few_thousand": "ein paar Tausend",
+ "step_why_milky_way_stars": "Hunderte Milliarden. Mit bloßem Auge siehst du in einer dunklen Nacht höchstens ein paar Tausend – ein winziger Teil davon.",
+ "hint_galaxies": "Denk daran, wie weit Licht in einem ganzen Jahr kommen kann.",
+ "close_galaxies_1": "Und die Milchstraße ist nur eine von vielleicht zwei Billionen Galaxien im Universum, das wir sehen können.",
+ "topic_black_holes": "Schwarze Löcher",
+ "talk_black_holes_1": "Ein Schwarzes Loch ist ein Ort, an dem so viel Materie zusammengepresst ist, dass die Schwerkraft nichts herauslässt – nicht einmal Licht.",
+ "talk_black_holes_2": "Die Grenze, von der man nicht zurückkommt, heißt Ereignishorizont. Außerhalb davon zieht ein Schwarzes Loch wie alles andere, das schwer ist.",
+ "talk_black_holes_3": "2019 zeigte das Event Horizon Telescope – Radioteleskope auf der ganzen Erde, die zusammenarbeiten – das erste Bild vom Schatten eines Schwarzen Lochs: eine dunkle Mitte mit einem leuchtenden Ring aus heißem Gas.",
+ "talk_black_holes_4": "In der Mitte unserer eigenen Galaxie gibt es ein Schwarzes Loch, das vier Millionen Mal schwerer ist als die Sonne. Es ist weit weg, und wir sind ganz sicher.",
+ "q_bh_light": "Kann Licht aus dem Inneren eines Schwarzen Lochs entkommen: {first} oder {second}?",
+ "step_why_bh_light": "Nein. Innerhalb des Ereignishorizonts wird selbst das Licht festgehalten – deshalb ist es schwarz.",
+ "q_bh_picture": "Was zeigt das berühmte Bild eines Schwarzen Lochs: {first} oder {second}?",
+ "opt_shadow": "seinen dunklen Schatten mit leuchtendem Gas drumherum",
+ "opt_inside": "wie es innen aussieht",
+ "step_why_bh_picture": "Den Schatten mit dem leuchtenden Gas drumherum. Niemand kann in ein Schwarzes Loch hineinsehen – es kommt kein Licht heraus.",
+ "hint_black_holes": "Was sagt dir das Wort schwarz über das Licht?",
+ "close_black_holes_1": "Würde man die Sonne gegen ein Schwarzes Loch mit demselben Gewicht tauschen, würde die Erde genauso weiter um es kreisen – es wäre nur dunkel und kalt.",
+ "topic_big_bang": "den Urknall",
+ "talk_big_bang_1": "Vor etwa 13,8 Milliarden Jahren war das ganze Universum, das wir sehen können, zusammengepresst, unglaublich heiß und dicht. Seitdem dehnt es sich aus und kühlt ab.",
+ "talk_big_bang_2": "Das wissen wir, weil sich ferne Galaxien von uns wegbewegen – je weiter weg, desto schneller – und weil wir das schwache Nachglühen des heißen Anfangs noch überall am Himmel auffangen können.",
+ "talk_big_bang_3": "Der Urknall war keine Explosion an einem Ort. Der Raum selbst dehnt sich, überall gleichzeitig.",
+ "q_universe_age": "Wie alt ist das Universum: {first} oder {second}?",
+ "opt_about_14_billion": "etwa 14 Milliarden Jahre",
+ "opt_about_6000": "etwa 6000 Jahre",
+ "step_why_universe_age": "Etwa 13,8 Milliarden Jahre. Die Erde ist etwa 4,5 Milliarden Jahre alt – ein Drittel davon.",
+ "q_expanding": "Was stimmt über das Universum: {first} oder {second}?",
+ "opt_getting_bigger": "es wird größer",
+ "opt_staying_same": "es bleibt gleich groß",
+ "step_why_expanding": "Es wird größer. Die Galaxien entfernen sich voneinander, weil sich der Raum zwischen ihnen dehnt.",
+ "hint_big_bang": "Denk an die Galaxien, die sich von uns wegbewegen.",
+ "close_big_bang_1": "Wenn du Andromeda anschaust, siehst du Licht, das sie vor zweieinhalb Millionen Jahren verlassen hat. Weit hinaus schauen heißt zurück in die Zeit schauen.",
+ "topic_exoplanets": "Planeten um andere Sterne",
+ "talk_exoplanets_1": "Viele Sterne haben auch Planeten. Wir nennen sie Exoplaneten, und mehr als fünftausend wurden schon gefunden.",
+ "talk_exoplanets_2": "Sie sind viel zu klein und schwach, um sie neben ihrem hellen Stern zu sehen. Die meisten findet man, weil der Stern ein winziges bisschen dunkler wird, wenn ein Planet vor ihm vorbeizieht, oder weil der Stern ein wenig wackelt, wenn der Planet an ihm zieht.",
+ "talk_exoplanets_3": "Manche sind vielleicht genau im richtigen Abstand zu ihrem Stern, damit Wasser flüssig sein kann. Ob dort etwas lebt, weiß noch niemand.",
+ "q_exo_what": "Was ist ein Exoplanet: {first} oder {second}?",
+ "opt_planet_other_star": "ein Planet um einen anderen Stern",
+ "opt_new_star": "ein neuer Stern",
+ "step_why_exo_what": "Ein Planet um einen anderen Stern als die Sonne – exo heißt außerhalb.",
+ "q_exo_found": "Wie werden die meisten Exoplaneten gefunden: {first} oder {second}?",
+ "opt_star_dims": "der Stern wird etwas dunkler, wenn der Planet vor ihm vorbeizieht",
+ "opt_photo_easy": "man fotografiert einfach den Planeten",
+ "step_why_exo_found": "Der Stern wird etwas dunkler, wenn der Planet vor ihm vorbeizieht. Der Planet selbst ist viel zu schwach, um ihn neben seinem Stern zu sehen.",
+ "hint_exoplanets": "Ein Planet ist winzig und dunkel neben einem Stern.",
+ "close_exoplanets_1": "Vielleicht findet jemand noch zu deinen Lebzeiten Spuren von Leben auf einem von ihnen.",
+ "topic_star_signs": "Sternzeichen",
+ "talk_star_signs_1": "Im Laufe des Jahres scheint die Sonne langsam zwischen den Sternen zu wandern. Die Sternbilder, vor denen sie vorbeizieht, sind der Tierkreis.",
+ "talk_star_signs_2": "Die zwölf Sternzeichen wurden vor über 2000 Jahren nach ihnen benannt. Aber die Erdachse taumelt langsam, darum steht die Sonne heute fast ein ganzes Sternbild weiter – und sie zieht auch durch ein dreizehntes, den Schlangenträger.",
+ "talk_star_signs_3": "Die Astrologie sagt, die Zeichen verraten, wie man ist und was passieren wird. Das ist eine alte Tradition, und viele mögen ihr Horoskop – aber es ist keine Wissenschaft. Wenn man es getestet hat, haben die Sterne nichts über Menschen verraten.",
+ "q_sign_matches": "Passt dein Sternzeichen aus dem Kalender immer zu dem Sternbild, in dem die Sonne bei deiner Geburt stand: {first} oder {second}?",
+ "step_why_sign_matches": "Nein – meistens ist es das Sternbild daneben, weil der Himmel weitergerutscht ist, seit die Zeichen ihre Namen bekamen. Frag mich „Wo steht die Sonne zwischen den Sternen?“, dann sage ich dir den heutigen Stand.",
+ "q_astrology_science": "Ist Astrologie Wissenschaft: {first} oder {second}?",
+ "step_why_astrology_science": "Nein. Sie ist eine Tradition und ein Glaube, und du darfst gern Spaß daran haben. Aber in Tests konnten Sternzeichen nichts Wahres über Menschen sagen.",
+ "hint_star_signs": "Denk an die Erdachse, die langsam taumelt.",
+ "close_star_signs_1": "In der Astronomie geht es darum, wo die Sterne wirklich stehen. Und das ist spannend genug.",
+ "topic_sky_coordinates": "sich am Himmel zurechtfinden",
+ "talk_sky_coordinates_1": "Jeder Stern hat eine Adresse am Himmel: Rektaszension und Deklination – eine Art Längen- und Breitengrad am Himmel selbst.",
+ "talk_sky_coordinates_2": "Wo du ihn von deinem Garten aus siehst, sind dagegen Höhe und Richtung: wie viele Grad über dem Horizont und in welche Richtung. Das ändert sich im Lauf der Nacht, während sich die Erde dreht.",
+ "talk_sky_coordinates_3": "Deine Hand ist ein Lineal: Eine Faust am ausgestreckten Arm deckt etwa zehn Grad ab, ein Finger etwa eins. Vom Horizont bis senkrecht nach oben sind es neunzig Grad.",
+ "talk_sky_coordinates_4": "Mit einem Fernglas startet man bei einem hellen Stern, den man kennt, und hüpft von Stern zu Stern zu dem, was man sucht. So finden sich die meisten zurecht.",
+ "q_sky_address": "Was benutzen Astronomen als Adresse eines Sterns am Himmel: {first} oder {second}?",
+ "opt_ra_dec": "Rektaszension und Deklination",
+ "opt_street_address": "die Richtung von deinem Haus aus",
+ "step_why_sky_address": "Rektaszension und Deklination. Sie sind für einen Stern überall gleich, während Richtung und Höhe sich mit Ort und Uhrzeit ändern.",
+ "q_fist_degrees": "Wie viel vom Himmel deckt eine Faust am ausgestreckten Arm ab: {first} oder {second}?",
+ "opt_ten_degrees": "etwa zehn Grad",
+ "opt_one_degree": "etwa ein Grad",
+ "step_why_fist_degrees": "Etwa zehn Grad. Ein Finger ist etwa ein Grad – doppelt so breit wie der Vollmond.",
+ "hint_sky_coordinates": "Streck den Arm aus und schau.",
+ "close_sky_coordinates_1": "Wenn ich das nächste Mal sage, dass etwas halbhoch steht, sind das etwa vier, fünf Fäuste über dem Horizont.",
+ "topic_how_computed": "wie ich den Himmel ausrechne",
+ "talk_how_computed_1": "Ich schaue nichts im Internet nach. Ich rechne den Himmel hier auf dem Gerät aus, mit einer kleinen Bibliothek namens Astronomy Engine.",
+ "talk_how_computed_2": "Sie kennt die Bahnen der Planeten als lange Zahlenreihen, die Astronomen berechnet haben – Modelle wie VSOP87 – und rechnet zusammen, wo jeder Planet in dem Moment ist, in dem du fragst.",
+ "talk_how_computed_3": "Dann rechne ich um, wo du ihn von deinem Ort aus siehst: die Drehung der Erde, ihre Neigung, sogar wie die Luft das Licht am Horizont beugt.",
+ "talk_how_computed_4": "Die Sterne kommen aus dem Yale Bright Star Catalogue, und die Sternbildlinien haben wir selbst gezeichnet.",
+ "q_where_from": "Woher weiß ich, wo die Planeten stehen: {first} oder {second}?",
+ "opt_calculates": "ich rechne es aus ihren Bahnen aus",
+ "opt_internet": "ich frage das Internet",
+ "step_why_where_from": "Ich rechne es aus ihren Bahnen aus, genau hier. Darum geht es ohne Internet, und nichts darüber, wo du bist, verlässt das Gerät.",
+ "q_how_exact": "Wie genau ist das: {first} oder {second}?",
+ "opt_arcminute": "etwa eine Bogenminute – viel besser, als das Auge sehen kann",
+ "opt_rough": "nur ungefähr – etwa eine ganze Himmelsrichtung",
+ "step_why_how_exact": "Etwa eine Bogenminute – ein Dreißigstel der Mondbreite. Ich runde ab, wenn ich es dir sage, weil „tief im Südwesten“ draußen leichter zu benutzen ist.",
+ "hint_how_computed": "Denk daran, was passiert, wenn es kein Internet gibt.",
+ "close_how_computed_1": "Dieselbe Art Rechnung schickt Raumsonden zum Mars und sagt Finsternisse Hunderte Jahre voraus.",
+ "topic_light_pollution": "Lichtverschmutzung und dunkler Himmel",
+ "talk_light_pollution_1": "In einer Stadt bringen Straßenlampen und Leuchtreklamen den Himmel zum Glühen, und die meisten Sterne verschwinden darin.",
+ "talk_light_pollution_2": "Unter einem richtig dunklen Himmel siehst du ein paar Tausend Sterne und die Milchstraße. In einer Großstadt vielleicht ein paar Dutzend.",
+ "talk_light_pollution_3": "Deine Augen brauchen auch Zeit: Es dauert etwa zwanzig Minuten im Dunkeln, bis sie die schwachen Sterne sehen. Ein Blick auf ein helles Handy, und du fängst von vorn an – rotes Licht ist schonender.",
+ "q_stars_city": "Sieht man in einer Stadt {first} oder {second} Sterne?",
+ "opt_fewer": "weniger",
+ "opt_more": "mehr",
+ "step_why_stars_city": "Weniger. Das Licht der Stadt erhellt die Luft, und die schwachen Sterne gehen darin unter.",
+ "q_dark_eyes": "Wie lange brauchen die Augen, um sich an die Dunkelheit zu gewöhnen: {first} oder {second}?",
+ "opt_twenty_minutes": "etwa zwanzig Minuten",
+ "step_why_dark_eyes": "Etwa zwanzig Minuten – und sie werden noch länger ein bisschen besser.",
+ "hint_light_pollution": "Denk an eine Nacht auf dem Land und eine in der Stadt.",
+ "close_light_pollution_1": "Ein dunkler Himmel ist es wert, geschützt zu werden: für die Sterne und für die Tiere, die die Nacht brauchen.",
+ "topic_myth_fact": "Mythos oder Fakt",
+ "talk_myth_fact_1": "Über den Weltraum wird viel erzählt. Manches stimmt, und manches sind Mythen.",
+ "talk_myth_fact_2": "Ich sage etwas, und du sagst mir: Mythos oder Fakt?",
+ "opt_myth": "Mythos",
+ "opt_fact": "Fakt",
+ "hint_myth_fact": "Überleg, ob es wirklich so sein kann.",
+ "q_myth_dark_side": "Der Mond hat eine dunkle Seite, die nie Sonnenlicht bekommt. {first} oder {second}?",
+ "step_why_myth_dark_side": "Mythos. Der Mond hat eine Rückseite, die wir von der Erde nie sehen, aber sie bekommt genauso viel Sonnenlicht wie die Vorderseite.",
+ "q_myth_great_wall": "Man kann die Chinesische Mauer vom Mond aus sehen. {first} oder {second}?",
+ "step_why_myth_great_wall": "Mythos. Die Mauer ist lang, aber sehr schmal. Selbst von der Raumstation aus können Astronauten sie kaum erkennen – und der Mond ist tausendmal weiter weg.",
+ "q_myth_seasons_distance": "Es ist Sommer, weil die Erde näher an der Sonne ist. {first} oder {second}?",
+ "step_why_myth_seasons_distance": "Mythos. Es liegt daran, dass die Erde geneigt ist. Am nächsten an der Sonne ist die Erde sogar Anfang Januar.",
+ "q_myth_sun_star": "Die Sonne ist ein Stern. {first} oder {second}?",
+ "step_why_myth_sun_star": "Fakt. Die Sonne ist ein ganz gewöhnlicher Stern – sie sieht nur viel größer aus, weil sie so nah ist.",
+ "q_myth_same_face": "Der Mond zeigt uns immer dieselbe Seite. {first} oder {second}?",
+ "step_why_myth_same_face": "Fakt. Der Mond dreht sich einmal um sich selbst, während er einmal um die Erde läuft, darum zeigt immer dieselbe Seite zu uns.",
+ "q_myth_space_silent": "Im Weltraum gibt es keinen Schall. {first} oder {second}?",
+ "step_why_myth_space_silent": "Fakt. Schall braucht Luft oder etwas anderes, um sich auszubreiten, und der Weltraum ist fast leer. Das Krachen in Filmen ist zum Spaß dazugemacht.",
+ "q_myth_sign_personality": "Dein Sternzeichen bestimmt, wie du bist. {first} oder {second}?",
+ "step_why_myth_sign_personality": "Mythos. Viele mögen Horoskope, aber wenn man es getestet hat, sagen Sternzeichen nichts darüber, wie Menschen sind.",
+ "q_myth_black_hole_vacuum": "Schwarze Löcher saugen alles um sich herum ein wie ein Staubsauger. {first} oder {second}?",
+ "step_why_myth_black_hole_vacuum": "Mythos. Weit weg von einem Schwarzen Loch zieht es wie ein Stern mit demselben Gewicht. Dinge können es gut umkreisen – man muss sehr nah heran, um hineinzufallen.",
+ "q_myth_twinkle_air": "Sterne funkeln wegen der Luft. {first} oder {second}?",
+ "step_why_myth_twinkle_air": "Fakt. Die Luft über uns bewegt sich ständig und lenkt das Sternenlicht ein wenig ab. Vom Weltraum aus gesehen funkeln Sterne nicht.",
+ "q_myth_venus_hotter": "Die Venus ist heißer als der Merkur, obwohl der Merkur näher an der Sonne ist. {first} oder {second}?",
+ "step_why_myth_venus_hotter": "Fakt. Die dicke Luft aus Kohlendioxid auf der Venus hält die Wärme fest – dort sind es über 460 Grad, Tag und Nacht.",
+ "q_myth_north_star_brightest": "Der Polarstern ist der hellste Stern am Himmel. {first} oder {second}?",
+ "step_why_myth_north_star_brightest": "Mythos. Der Polarstern ist eher gewöhnlich hell. Berühmt ist er, weil er im Norden stillsteht, nicht weil er am hellsten leuchtet – das tut Sirius.",
+ "q_myth_old_light": "Wenn du einen Stern anschaust, siehst du ihn so, wie er vor langer Zeit war. {first} oder {second}?",
+ "step_why_myth_old_light": "Fakt. Das Licht war jahrelang unterwegs, manchmal Tausende Jahre. Du schaust zurück in die Zeit.",
+ "close_myth_fact_1": "Gut überlegt! Es lohnt sich immer zu fragen: Woher wissen wir das?"
+})
+F.update({
+ "q_sun_sign.voc": [
+  "sternzeichen",
+  "tierkreis",
+  "wo steht die sonne zwischen den sternen",
+  "in welchem sternbild steht die sonne",
+  "welches sternzeichen ist gerade",
+  "horoskop"
+ ],
+ "topic_star_lives.voc": [
+  "das leben der sterne",
+  "leben der sterne",
+  "wie sterne entstehen",
+  "supernova",
+  "weiße zwerge"
+ ],
+ "topic_galaxies.voc": [
+  "galaxien und lichtjahre",
+  "galaxien",
+  "milchstraße",
+  "lichtjahre",
+  "andromeda"
+ ],
+ "topic_black_holes.voc": [
+  "schwarze löcher",
+  "schwarzes loch"
+ ],
+ "topic_big_bang.voc": [
+  "den urknall",
+  "urknall",
+  "das universum"
+ ],
+ "topic_exoplanets.voc": [
+  "planeten um andere sterne",
+  "exoplaneten",
+  "exoplanet",
+  "leben im weltraum"
+ ],
+ "topic_star_signs.voc": [
+  "sternzeichen",
+  "tierkreis",
+  "astrologie",
+  "horoskope"
+ ],
+ "topic_sky_coordinates.voc": [
+  "sich am himmel zurechtfinden",
+  "himmelskoordinaten",
+  "koordinaten",
+  "fernglas",
+  "teleskop"
+ ],
+ "topic_how_computed.voc": [
+  "wie du den himmel ausrechnest",
+  "wie du rechnest",
+  "astronomy engine"
+ ],
+ "topic_light_pollution.voc": [
+  "lichtverschmutzung",
+  "dunkler himmel"
+ ],
+ "topic_myth_fact.voc": [
+  "mythos oder fakt",
+  "mythen",
+  "mythos"
+ ],
+ "opt_in_clouds.voc": [
+  "in wolken",
+  "wolken",
+  "gas und staub"
+ ],
+ "opt_from_planets.voc": [
+  "aus planeten",
+  "planeten"
+ ],
+ "opt_white_dwarf.voc": [
+  "ein weißer zwerg",
+  "weißer zwerg"
+ ],
+ "opt_black_hole.voc": [
+  "ein schwarzes loch",
+  "schwarzes loch"
+ ],
+ "opt_a_distance.voc": [
+  "eine entfernung",
+  "entfernung"
+ ],
+ "opt_a_time.voc": [
+  "eine zeit",
+  "zeit"
+ ],
+ "opt_hundreds_of_billions.voc": [
+  "hunderte milliarden",
+  "milliarden"
+ ],
+ "opt_a_few_thousand.voc": [
+  "ein paar tausend",
+  "tausend"
+ ],
+ "opt_shadow.voc": [
+  "den schatten",
+  "schatten",
+  "leuchtendes gas"
+ ],
+ "opt_inside.voc": [
+  "innen",
+  "wie es innen aussieht"
+ ],
+ "opt_about_14_billion.voc": [
+  "14 milliarden",
+  "vierzehn milliarden",
+  "milliarden jahre"
+ ],
+ "opt_about_6000.voc": [
+  "6000",
+  "sechstausend",
+  "6000 jahre"
+ ],
+ "opt_getting_bigger.voc": [
+  "es wird größer",
+  "größer",
+  "dehnt sich aus"
+ ],
+ "opt_staying_same.voc": [
+  "gleich groß",
+  "es bleibt gleich",
+  "gleich"
+ ],
+ "opt_planet_other_star.voc": [
+  "ein planet um einen anderen stern",
+  "ein planet",
+  "planet"
+ ],
+ "opt_new_star.voc": [
+  "ein neuer stern",
+  "neuer stern"
+ ],
+ "opt_star_dims.voc": [
+  "dunkler",
+  "der stern wird dunkler"
+ ],
+ "opt_photo_easy.voc": [
+  "ein foto",
+  "foto",
+  "fotografiert"
+ ],
+ "opt_ra_dec.voc": [
+  "rektaszension",
+  "deklination",
+  "rektaszension und deklination"
+ ],
+ "opt_street_address.voc": [
+  "die richtung von deinem haus",
+  "richtung",
+  "haus"
+ ],
+ "opt_ten_degrees.voc": [
+  "zehn grad",
+  "10 grad",
+  "zehn"
+ ],
+ "opt_one_degree.voc": [
+  "ein grad",
+  "1 grad"
+ ],
+ "opt_calculates.voc": [
+  "du rechnest es aus",
+  "ausrechnen",
+  "rechnest",
+  "bahnen"
+ ],
+ "opt_internet.voc": [
+  "das internet",
+  "internet"
+ ],
+ "opt_arcminute.voc": [
+  "eine bogenminute",
+  "bogenminute",
+  "sehr genau",
+  "viel besser"
+ ],
+ "opt_rough.voc": [
+  "ungefähr",
+  "nur ungefähr"
+ ],
+ "opt_fewer.voc": [
+  "weniger"
+ ],
+ "opt_more.voc": [
+  "mehr"
+ ],
+ "opt_twenty_minutes.voc": [
+  "zwanzig minuten",
+  "20 minuten",
+  "minuten"
+ ],
+ "opt_myth.voc": [
+  "mythos",
+  "ein mythos",
+  "falsch",
+  "stimmt nicht"
+ ],
+ "opt_fact.voc": [
+  "fakt",
+  "ein fakt",
+  "wahr",
+  "stimmt"
+ ],
+ "sign.intent": [
+  "was ist mein sternzeichen",
+  "welches sternzeichen ist gerade",
+  "wo steht die sonne zwischen den sternen",
+  "in welchem sternbild steht die sonne",
+  "erzähl mir von den sternzeichen",
+  "welches tierkreiszeichen ist jetzt"
+ ],
+ "find.intent": [
+  "was kann ich heute abend am himmel finden",
+  "lass uns rausgehen und etwas am himmel finden",
+  "hilf mir etwas am himmel zu finden",
+  "wonach soll ich heute abend schauen",
+  "lass uns sterne gucken"
+ ]
+})
+
+# every way of asking for the star sign is also heard as the question
+F["q_sun_sign.voc"] = list(dict.fromkeys(F["q_sun_sign.voc"] + F["sign.intent"]))
+# horoscopes are the horoscope skill's – the star sign question never takes them
+F["q_sun_sign.voc"] = [x for x in F["q_sun_sign.voc"] if "horo" not in x]

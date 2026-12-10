@@ -768,3 +768,417 @@ F.update({
 })
 
 PANEL["space.intro"] = "Le ciel là où tu es. Demande « qu'est-ce que je peux voir dans le ciel ce soir ? », « à quelle heure le soleil se couche ? », « quand est la pleine lune ? », « est-ce que je peux voir Jupiter ce soir ? », « quand y a-t-il des étoiles filantes ? » ou « quand est la prochaine éclipse ? ». Tout est calculé sur cet appareil pour son lieu et l'heure actuelle – rien n'est pris sur internet. Dis « montre-moi la carte du ciel » pour voir le ciel au-dessus de toi, et « apprends-moi l'espace » pour des leçons et de petites devinettes sur le jour et la nuit, la Lune, les planètes, les étoiles et la taille de tout ça."
+
+
+# Milestone 4: levels 3 and 4, star signs, myth or fact, find it tonight – machine translated from English, not reviewed
+TJ.update({
+ "title_sign": "Le Soleil et les signes du zodiaque",
+ "sign_sun_in": "Aujourd'hui, la constellation derrière le Soleil est {con}.",
+ "sign_same": "C'est aussi le signe du calendrier en ce moment : {con}.",
+ "sign_calendar": "Le signe du calendrier en ce moment, c'est pourtant {con}.",
+ "sign_why": "Ils ne correspondent pas, parce que l'axe de la Terre oscille lentement comme une toupie. Depuis que les signes ont reçu leur nom il y a plus de 2000 ans, le ciel s'est décalé de presque un signe entier.",
+ "sign_oph": "Ophiuchus ne fait même pas partie des douze signes, alors que le Soleil la traverse chaque année fin novembre et en décembre.",
+ "sign_astrology": "Les horoscopes reposent sur les signes du zodiaque. C'est une vieille tradition que beaucoup de gens connaissent et aiment bien, mais ce n'est pas de la science : les étoiles ne décident pas qui tu es ni ce qui va t'arriver.",
+ "title_find": "Trouve-le dans le ciel",
+ "find_intro_now": "Sortons trouver quelque chose dans le ciel tout de suite.",
+ "find_intro_later": "Ce soir à {time}, quand il fera nuit, tu pourras sortir et trouver ceux-ci.",
+ "find_eyes": "Mets-toi dans un endroit sombre, loin des lampes, et laisse quelques minutes à tes yeux pour s'habituer à l'obscurité.",
+ "find_nothing": "Il n'y a pas grand-chose de facile à trouver ce soir. Réessaie un autre soir – et demande-moi ce qu'il y a dans le ciel.",
+ "find_moon": "D'abord la Lune : regarde {height} {dir}.",
+ "find_planet": "Ensuite {planet} : un point brillant qui ne scintille pas, {height} {dir}.",
+ "find_figure": "Et puis {con} : regarde {height} {dir}.",
+ "find_found_q": "Tu l'as trouvé ?",
+ "find_yes": "Bravo !",
+ "find_hint_moon": "Elle est peut-être derrière une maison ou un arbre. Déplace-toi un peu, ou regarde de nouveau plus tard ce soir.",
+ "find_hint_planet": "{Planet} brille plus que les étoiles autour, et sa lumière est calme alors que les étoiles scintillent.",
+ "find_hint_figure": "Cherche d'abord les étoiles les plus brillantes dans cette direction, puis le dessin entre elles. La carte du ciel peut t'aider – demande-moi simplement de la montrer.",
+ "find_done": "Voilà le ciel de ce soir. Bonne observation !",
+ "topic_star_lives": "la vie des étoiles",
+ "talk_star_lives_1": "Les étoiles naissent dans d'immenses nuages de gaz et de poussière. Là où le nuage est le plus dense, la gravité le rassemble jusqu'à ce qu'il fasse si chaud au centre que l'étoile se met à briller.",
+ "talk_star_lives_2": "Une étoile comme le Soleil brille pendant environ dix milliards d'années. Notre Soleil en est à peu près à la moitié.",
+ "talk_star_lives_3": "À la fin, le Soleil gonflera pour devenir une géante rouge, rejettera ses couches extérieures et laissera un petit cœur très chaud : une naine blanche.",
+ "talk_star_lives_4": "Seules les étoiles beaucoup plus lourdes que le Soleil finissent dans une énorme explosion, une supernova – et les toutes plus lourdes laissent derrière elles un trou noir.",
+ "q_star_born": "Où naissent les étoiles : {first} ou {second} ?",
+ "opt_in_clouds": "dans des nuages de gaz et de poussière",
+ "opt_from_planets": "à partir de planètes",
+ "step_why_star_born": "Dans des nuages de gaz et de poussière. La gravité rassemble le gaz jusqu'à ce qu'au centre, il fasse si chaud et si dense que l'hydrogène fusionne en hélium – et l'étoile brille.",
+ "q_sun_end": "Que deviendra notre Soleil tout à la fin : {first} ou {second} ?",
+ "opt_white_dwarf": "une naine blanche",
+ "opt_black_hole": "un trou noir",
+ "step_why_sun_end": "Une naine blanche. Le Soleil est bien trop léger pour devenir un trou noir – il faut une étoile bien plus lourde. Et ça n'arrivera pas avant environ cinq milliards d'années.",
+ "hint_star_lives": "Pense au poids du Soleil comparé aux plus grosses étoiles.",
+ "close_star_lives_1": "Le fer de ton sang et le calcium de tes os ont été fabriqués dans des étoiles mortes bien avant la naissance du Soleil. Tu es fait de poussière d'étoiles.",
+ "topic_galaxies": "les galaxies et les années-lumière",
+ "talk_galaxies_1": "Le Soleil est une étoile parmi des centaines de milliards dans notre galaxie, la Voie lactée – une immense spirale plate à l'intérieur de laquelle nous vivons.",
+ "talk_galaxies_2": "Par une nuit noire, tu la vois comme une bande pâle à travers le ciel. Cette bande, c'est la lumière de milliards d'étoiles, bien trop loin pour les voir une par une.",
+ "talk_galaxies_3": "Là-bas, on mesure les distances en années-lumière : la distance que parcourt la lumière en un an – presque dix mille milliards de kilomètres.",
+ "talk_galaxies_4": "La grande galaxie la plus proche, Andromède, est à deux millions et demi d'années-lumière. Depuis un endroit bien sombre, tu peux la voir à l'œil nu comme une petite tache pâle.",
+ "q_light_year": "Une année-lumière, c'est {first} ou {second} ?",
+ "opt_a_distance": "une distance",
+ "opt_a_time": "une durée",
+ "step_why_light_year": "Une distance – celle que parcourt la lumière en un an. Le mot année est juste là pour dire combien de temps la lumière a voyagé.",
+ "q_milky_way_stars": "Combien d'étoiles y a-t-il dans la Voie lactée : {first} ou {second} ?",
+ "opt_hundreds_of_billions": "des centaines de milliards",
+ "opt_a_few_thousand": "quelques milliers",
+ "step_why_milky_way_stars": "Des centaines de milliards. À l'œil nu, tu en vois au plus quelques milliers par une nuit noire – une toute petite partie.",
+ "hint_galaxies": "Pense à la distance que la lumière peut parcourir en une année entière.",
+ "close_galaxies_1": "Et la Voie lactée n'est qu'une galaxie parmi peut-être deux mille milliards dans l'univers que nous pouvons voir.",
+ "topic_black_holes": "les trous noirs",
+ "talk_black_holes_1": "Un trou noir, c'est un endroit où tant de matière est tassée que la gravité ne laisse rien sortir – pas même la lumière.",
+ "talk_black_holes_2": "La limite d'où l'on ne peut pas revenir s'appelle l'horizon des événements. En dehors, un trou noir attire comme n'importe quel objet lourd.",
+ "talk_black_holes_3": "En 2019, l'Event Horizon Telescope – des radiotélescopes du monde entier qui travaillent ensemble – a montré la première image de l'ombre d'un trou noir : un centre sombre entouré d'un anneau de gaz chaud et lumineux.",
+ "talk_black_holes_4": "Au centre de notre propre galaxie, il y a un trou noir quatre millions de fois plus lourd que le Soleil. Il est très loin, et nous sommes tout à fait en sécurité.",
+ "q_bh_light": "La lumière peut-elle sortir de l'intérieur d'un trou noir : {first} ou {second} ?",
+ "step_why_bh_light": "Non. À l'intérieur de l'horizon des événements, même la lumière est retenue – c'est pour ça qu'il est noir.",
+ "q_bh_picture": "Que montre la célèbre image d'un trou noir : {first} ou {second} ?",
+ "opt_shadow": "son ombre sombre entourée de gaz lumineux",
+ "opt_inside": "à quoi il ressemble à l'intérieur",
+ "step_why_bh_picture": "L'ombre entourée de gaz lumineux. Personne ne peut voir à l'intérieur d'un trou noir – aucune lumière n'en sort.",
+ "hint_black_holes": "Que te dit le mot noir sur la lumière ?",
+ "close_black_holes_1": "Si l'on remplaçait le Soleil par un trou noir du même poids, la Terre continuerait à tourner autour exactement pareil – il ferait juste noir et froid.",
+ "topic_big_bang": "le Big Bang",
+ "talk_big_bang_1": "Il y a environ 13,8 milliards d'années, tout l'univers que nous pouvons voir était tassé, incroyablement chaud et dense. Depuis, il s'étend et se refroidit.",
+ "talk_big_bang_2": "Nous le savons parce que les galaxies lointaines s'éloignent de nous – plus elles sont loin, plus elles vont vite – et parce que nous captons encore la faible lueur du début brûlant, partout dans le ciel.",
+ "talk_big_bang_3": "Le Big Bang n'était pas une explosion à un endroit. C'est l'espace lui-même qui s'étire, partout à la fois.",
+ "q_universe_age": "Quel âge a l'univers : {first} ou {second} ?",
+ "opt_about_14_billion": "environ 14 milliards d'années",
+ "opt_about_6000": "environ 6000 ans",
+ "step_why_universe_age": "Environ 13,8 milliards d'années. La Terre a environ 4,5 milliards d'années – un tiers de ça.",
+ "q_expanding": "Qu'est-ce qui est vrai pour l'univers : {first} ou {second} ?",
+ "opt_getting_bigger": "il grandit",
+ "opt_staying_same": "il garde toujours la même taille",
+ "step_why_expanding": "Il grandit. Les galaxies s'éloignent les unes des autres parce que l'espace entre elles s'étire.",
+ "hint_big_bang": "Pense aux galaxies qui s'éloignent de nous.",
+ "close_big_bang_1": "Quand tu regardes Andromède, tu vois une lumière partie il y a deux millions et demi d'années. Regarder loin, c'est regarder dans le passé.",
+ "topic_exoplanets": "les planètes autour d'autres étoiles",
+ "talk_exoplanets_1": "Beaucoup d'étoiles ont aussi des planètes. On les appelle des exoplanètes, et on en a trouvé plus de cinq mille.",
+ "talk_exoplanets_2": "Elles sont bien trop petites et faibles pour être vues à côté de leur étoile brillante. La plupart sont trouvées parce que l'étoile faiblit un tout petit peu chaque fois qu'une planète passe devant, ou parce que l'étoile bouge un peu quand la planète la tire.",
+ "talk_exoplanets_3": "Certaines sont peut-être juste à la bonne distance de leur étoile pour que l'eau y soit liquide. Si quelque chose y vit, personne ne le sait encore.",
+ "q_exo_what": "Qu'est-ce qu'une exoplanète : {first} ou {second} ?",
+ "opt_planet_other_star": "une planète autour d'une autre étoile",
+ "opt_new_star": "une nouvelle étoile",
+ "step_why_exo_what": "Une planète autour d'une autre étoile que le Soleil – exo veut dire en dehors.",
+ "q_exo_found": "Comment trouve-t-on la plupart des exoplanètes : {first} ou {second} ?",
+ "opt_star_dims": "l'étoile faiblit un peu quand la planète passe devant",
+ "opt_photo_easy": "on prend simplement la planète en photo",
+ "step_why_exo_found": "L'étoile faiblit un peu quand la planète passe devant. La planète elle-même est bien trop faible pour être vue à côté de son étoile.",
+ "hint_exoplanets": "Une planète est minuscule et sombre à côté d'une étoile.",
+ "close_exoplanets_1": "Peut-être que quelqu'un trouvera des traces de vie sur l'une d'elles de ton vivant.",
+ "topic_star_signs": "les signes du zodiaque",
+ "talk_star_signs_1": "Au fil de l'année, le Soleil semble se déplacer lentement parmi les étoiles. Les constellations devant lesquelles il passe forment le zodiaque.",
+ "talk_star_signs_2": "Les douze signes ont reçu leur nom d'après elles il y a plus de 2000 ans. Mais l'axe de la Terre oscille lentement, alors aujourd'hui le Soleil est presque une constellation plus loin – et il traverse aussi une treizième, Ophiuchus.",
+ "talk_star_signs_3": "L'astrologie dit que les signes révèlent comment on est et ce qui va arriver. C'est une vieille tradition, et beaucoup aiment leur horoscope – mais ce n'est pas de la science. Quand on l'a testée, les étoiles n'ont rien dit sur les gens.",
+ "q_sign_matches": "Ton signe du calendrier correspond-il toujours à la constellation où était le Soleil à ta naissance : {first} ou {second} ?",
+ "step_why_sign_matches": "Non – le plus souvent, c'est la constellation d'à côté, parce que le ciel s'est décalé depuis que les signes ont reçu leur nom. Demande-moi « où est le Soleil parmi les étoiles ? » et je te dirai celle d'aujourd'hui.",
+ "q_astrology_science": "L'astrologie est-elle une science : {first} ou {second} ?",
+ "step_why_astrology_science": "Non. C'est une tradition et une croyance, et tu as le droit de l'aimer. Mais lors de tests, les signes n'ont rien pu dire de vrai sur les gens.",
+ "hint_star_signs": "Pense à l'axe de la Terre qui oscille lentement.",
+ "close_star_signs_1": "L'astronomie, c'est savoir où sont vraiment les étoiles. Et c'est déjà passionnant.",
+ "topic_sky_coordinates": "se repérer dans le ciel",
+ "talk_sky_coordinates_1": "Chaque étoile a une adresse dans le ciel : l'ascension droite et la déclinaison – une sorte de longitude et de latitude sur le ciel lui-même.",
+ "talk_sky_coordinates_2": "Là où tu la vois depuis ton jardin, c'est plutôt la hauteur et la direction : combien de degrés au-dessus de l'horizon, et de quel côté. Ça change pendant la nuit, pendant que la Terre tourne.",
+ "talk_sky_coordinates_3": "Ta main est une règle : un poing à bout de bras couvre environ dix degrés, un doigt environ un. De l'horizon jusqu'au-dessus de ta tête, il y a quatre-vingt-dix degrés.",
+ "talk_sky_coordinates_4": "Avec des jumelles, on part d'une étoile brillante qu'on connaît et on saute d'étoile en étoile jusqu'à ce qu'on cherche. C'est comme ça que la plupart des gens se repèrent.",
+ "q_sky_address": "Qu'utilisent les astronomes comme adresse d'une étoile dans le ciel : {first} ou {second} ?",
+ "opt_ra_dec": "l'ascension droite et la déclinaison",
+ "opt_street_address": "la direction depuis ta maison",
+ "step_why_sky_address": "L'ascension droite et la déclinaison. Elles restent les mêmes pour une étoile où que tu sois, alors que la direction et la hauteur changent avec le lieu et l'heure.",
+ "q_fist_degrees": "Quelle part du ciel couvre un poing à bout de bras : {first} ou {second} ?",
+ "opt_ten_degrees": "environ dix degrés",
+ "opt_one_degree": "environ un degré",
+ "step_why_fist_degrees": "Environ dix degrés. Un doigt fait environ un degré – deux fois la largeur de la pleine lune.",
+ "hint_sky_coordinates": "Tends le bras et regarde.",
+ "close_sky_coordinates_1": "La prochaine fois que je dis que quelque chose est à mi-hauteur, c'est environ quatre ou cinq poings au-dessus de l'horizon.",
+ "topic_how_computed": "comment je calcule le ciel",
+ "talk_how_computed_1": "Je ne cherche rien sur Internet. Je calcule le ciel ici, sur l'appareil, avec une petite bibliothèque qui s'appelle Astronomy Engine.",
+ "talk_how_computed_2": "Elle connaît les orbites des planètes sous forme de longues séries de nombres calculées par des astronomes – des modèles comme VSOP87 – et additionne où est chaque planète au moment où tu demandes.",
+ "talk_how_computed_3": "Ensuite je calcule où tu la verrais depuis chez toi : la rotation de la Terre, son inclinaison, et même la façon dont l'air courbe la lumière près de l'horizon.",
+ "talk_how_computed_4": "Les étoiles viennent du Yale Bright Star Catalogue, et nous avons dessiné nous-mêmes les constellations.",
+ "q_where_from": "Comment je sais où sont les planètes : {first} ou {second} ?",
+ "opt_calculates": "je le calcule à partir de leurs orbites",
+ "opt_internet": "je demande à Internet",
+ "step_why_where_from": "Je le calcule à partir de leurs orbites, ici même. C'est pour ça que ça marche sans Internet, et que rien sur l'endroit où tu es ne quitte l'appareil.",
+ "q_how_exact": "C'est précis comment : {first} ou {second} ?",
+ "opt_arcminute": "environ une minute d'arc – bien mieux que ce que l'œil peut voir",
+ "opt_rough": "à peu près seulement – environ un point cardinal entier",
+ "step_why_how_exact": "Environ une minute d'arc – un trentième de la largeur de la Lune. J'arrondis quand je te le dis, parce que « bas au sud-ouest » est plus facile à utiliser dehors.",
+ "hint_how_computed": "Pense à ce qui se passe quand il n'y a pas d'Internet.",
+ "close_how_computed_1": "Le même genre de calcul envoie des sondes vers Mars et prédit des éclipses des centaines d'années à l'avance.",
+ "topic_light_pollution": "la pollution lumineuse et le ciel noir",
+ "talk_light_pollution_1": "En ville, les lampadaires et les enseignes éclairées font briller le ciel, et la plupart des étoiles disparaissent dedans.",
+ "talk_light_pollution_2": "Sous un ciel vraiment noir, tu peux voir quelques milliers d'étoiles et la Voie lactée. Dans une grande ville, peut-être quelques dizaines.",
+ "talk_light_pollution_3": "Tes yeux ont aussi besoin de temps : il faut environ vingt minutes dans le noir pour qu'ils voient les étoiles faibles. Un coup d'œil sur un téléphone lumineux et tu recommences – la lumière rouge est plus douce pour eux.",
+ "q_stars_city": "En ville, voit-on {first} ou {second} d'étoiles ?",
+ "opt_fewer": "moins",
+ "opt_more": "plus",
+ "step_why_stars_city": "Moins. La lumière de la ville éclaire l'air, et les étoiles faibles s'y noient.",
+ "q_dark_eyes": "Combien de temps faut-il aux yeux pour s'habituer au noir : {first} ou {second} ?",
+ "opt_twenty_minutes": "environ vingt minutes",
+ "step_why_dark_eyes": "Environ vingt minutes – et ils continuent de s'améliorer un peu encore plus longtemps.",
+ "hint_light_pollution": "Pense à une nuit à la campagne et à une nuit en ville.",
+ "close_light_pollution_1": "Un ciel noir mérite d'être protégé : pour les étoiles, et pour les animaux qui ont besoin de la nuit.",
+ "topic_myth_fact": "mythe ou réalité",
+ "talk_myth_fact_1": "On dit beaucoup de choses sur l'espace. Certaines sont vraies, d'autres sont des mythes.",
+ "talk_myth_fact_2": "Je dis quelque chose, et tu me dis : mythe ou réalité ?",
+ "opt_myth": "mythe",
+ "opt_fact": "réalité",
+ "hint_myth_fact": "Réfléchis : est-ce que ça peut vraiment être comme ça ?",
+ "q_myth_dark_side": "La Lune a une face cachée qui ne reçoit jamais de lumière du Soleil. {first} ou {second} ?",
+ "step_why_myth_dark_side": "Mythe. La Lune a une face qu'on ne voit jamais depuis la Terre, mais elle reçoit autant de lumière du Soleil que l'autre.",
+ "q_myth_great_wall": "On peut voir la Grande Muraille de Chine depuis la Lune. {first} ou {second} ?",
+ "step_why_myth_great_wall": "Mythe. La muraille est longue mais très étroite. Même depuis la station spatiale, les astronautes la distinguent à peine – et la Lune est mille fois plus loin.",
+ "q_myth_seasons_distance": "C'est l'été parce que la Terre est plus près du Soleil. {first} ou {second} ?",
+ "step_why_myth_seasons_distance": "Mythe. C'est parce que la Terre est penchée. La Terre est même au plus près du Soleil début janvier.",
+ "q_myth_sun_star": "Le Soleil est une étoile. {first} ou {second} ?",
+ "step_why_myth_sun_star": "Réalité. Le Soleil est une étoile tout à fait ordinaire – il paraît juste beaucoup plus grand parce qu'il est très proche.",
+ "q_myth_same_face": "La Lune nous montre toujours la même face. {first} ou {second} ?",
+ "step_why_myth_same_face": "Réalité. La Lune fait un tour sur elle-même à chaque tour autour de la Terre, alors c'est toujours la même face qui est tournée vers nous.",
+ "q_myth_space_silent": "Il n'y a pas de son dans l'espace. {first} ou {second} ?",
+ "step_why_myth_space_silent": "Réalité. Le son a besoin d'air ou d'autre chose pour voyager, et l'espace est presque vide. Les boums dans les films sont ajoutés pour le spectacle.",
+ "q_myth_sign_personality": "Ton signe du zodiaque décide de ton caractère. {first} ou {second} ?",
+ "step_why_myth_sign_personality": "Mythe. Beaucoup aiment les horoscopes, mais quand on l'a testé, les signes n'ont rien dit sur le caractère des gens.",
+ "q_myth_black_hole_vacuum": "Les trous noirs aspirent tout autour d'eux comme un aspirateur. {first} ou {second} ?",
+ "step_why_myth_black_hole_vacuum": "Mythe. Loin d'un trou noir, il attire comme une étoile du même poids. Les choses peuvent tourner autour sans problème – il faut s'approcher très près pour tomber dedans.",
+ "q_myth_twinkle_air": "Les étoiles scintillent à cause de l'air. {first} ou {second} ?",
+ "step_why_myth_twinkle_air": "Réalité. L'air au-dessus de nous bouge tout le temps et dévie un peu la lumière des étoiles. Vues de l'espace, les étoiles ne scintillent pas.",
+ "q_myth_venus_hotter": "Vénus est plus chaude que Mercure, même si Mercure est plus près du Soleil. {first} ou {second} ?",
+ "step_why_myth_venus_hotter": "Réalité. L'air épais de dioxyde de carbone de Vénus garde la chaleur – il y fait plus de 460 degrés, jour et nuit.",
+ "q_myth_north_star_brightest": "L'étoile Polaire est l'étoile la plus brillante du ciel. {first} ou {second} ?",
+ "step_why_myth_north_star_brightest": "Mythe. L'étoile Polaire a un éclat plutôt ordinaire. Elle est célèbre parce qu'elle reste immobile au nord, pas parce qu'elle brille le plus – c'est Sirius.",
+ "q_myth_old_light": "Quand tu regardes une étoile, tu la vois telle qu'elle était il y a longtemps. {first} ou {second} ?",
+ "step_why_myth_old_light": "Réalité. La lumière a voyagé pendant des années, parfois des milliers d'années. Tu regardes dans le passé.",
+ "close_myth_fact_1": "Bien réfléchi ! Ça vaut toujours la peine de demander : comment le sait-on ?"
+})
+F.update({
+ "q_sun_sign.voc": [
+  "signe du zodiaque",
+  "signe astrologique",
+  "zodiaque",
+  "où est le soleil parmi les étoiles",
+  "dans quelle constellation est le soleil",
+  "horoscope"
+ ],
+ "topic_star_lives.voc": [
+  "la vie des étoiles",
+  "vie des étoiles",
+  "comment naissent les étoiles",
+  "supernova",
+  "naines blanches"
+ ],
+ "topic_galaxies.voc": [
+  "les galaxies et les années lumière",
+  "les galaxies",
+  "galaxies",
+  "la voie lactée",
+  "années lumière",
+  "andromède"
+ ],
+ "topic_black_holes.voc": [
+  "les trous noirs",
+  "trous noirs",
+  "trou noir"
+ ],
+ "topic_big_bang.voc": [
+  "le big bang",
+  "big bang",
+  "l'univers"
+ ],
+ "topic_exoplanets.voc": [
+  "les planètes autour d'autres étoiles",
+  "exoplanètes",
+  "exoplanète",
+  "la vie dans l'espace"
+ ],
+ "topic_star_signs.voc": [
+  "les signes du zodiaque",
+  "signes du zodiaque",
+  "zodiaque",
+  "astrologie",
+  "horoscopes"
+ ],
+ "topic_sky_coordinates.voc": [
+  "se repérer dans le ciel",
+  "coordonnées",
+  "jumelles",
+  "télescope"
+ ],
+ "topic_how_computed.voc": [
+  "comment tu calcules le ciel",
+  "comment tu calcules",
+  "astronomy engine"
+ ],
+ "topic_light_pollution.voc": [
+  "la pollution lumineuse",
+  "pollution lumineuse",
+  "ciel noir"
+ ],
+ "topic_myth_fact.voc": [
+  "mythe ou réalité",
+  "les mythes",
+  "mythes",
+  "mythe"
+ ],
+ "opt_in_clouds.voc": [
+  "dans des nuages",
+  "nuages",
+  "gaz et poussière"
+ ],
+ "opt_from_planets.voc": [
+  "à partir de planètes",
+  "planètes"
+ ],
+ "opt_white_dwarf.voc": [
+  "une naine blanche",
+  "naine blanche"
+ ],
+ "opt_black_hole.voc": [
+  "un trou noir",
+  "trou noir"
+ ],
+ "opt_a_distance.voc": [
+  "une distance",
+  "distance"
+ ],
+ "opt_a_time.voc": [
+  "une durée",
+  "durée",
+  "un temps"
+ ],
+ "opt_hundreds_of_billions.voc": [
+  "des centaines de milliards",
+  "milliards"
+ ],
+ "opt_a_few_thousand.voc": [
+  "quelques milliers",
+  "milliers"
+ ],
+ "opt_shadow.voc": [
+  "son ombre",
+  "l'ombre",
+  "ombre",
+  "gaz lumineux"
+ ],
+ "opt_inside.voc": [
+  "l'intérieur",
+  "à l'intérieur"
+ ],
+ "opt_about_14_billion.voc": [
+  "14 milliards",
+  "quatorze milliards",
+  "milliards d'années"
+ ],
+ "opt_about_6000.voc": [
+  "6000",
+  "six mille",
+  "6000 ans"
+ ],
+ "opt_getting_bigger.voc": [
+  "il grandit",
+  "plus grand",
+  "s'étend"
+ ],
+ "opt_staying_same.voc": [
+  "la même taille",
+  "même taille"
+ ],
+ "opt_planet_other_star.voc": [
+  "une planète autour d'une autre étoile",
+  "une planète",
+  "planète"
+ ],
+ "opt_new_star.voc": [
+  "une nouvelle étoile",
+  "nouvelle étoile"
+ ],
+ "opt_star_dims.voc": [
+  "faiblit",
+  "l'étoile faiblit",
+  "moins brillante"
+ ],
+ "opt_photo_easy.voc": [
+  "une photo",
+  "photo"
+ ],
+ "opt_ra_dec.voc": [
+  "ascension droite",
+  "déclinaison",
+  "l'ascension droite et la déclinaison"
+ ],
+ "opt_street_address.voc": [
+  "la direction depuis ta maison",
+  "direction",
+  "maison"
+ ],
+ "opt_ten_degrees.voc": [
+  "dix degrés",
+  "10 degrés",
+  "dix"
+ ],
+ "opt_one_degree.voc": [
+  "un degré",
+  "1 degré"
+ ],
+ "opt_calculates.voc": [
+  "tu le calcules",
+  "calcules",
+  "calcul",
+  "orbites"
+ ],
+ "opt_internet.voc": [
+  "internet",
+  "tu demandes à internet"
+ ],
+ "opt_arcminute.voc": [
+  "une minute d'arc",
+  "minute d'arc",
+  "très précis",
+  "bien mieux"
+ ],
+ "opt_rough.voc": [
+  "à peu près",
+  "à peu près seulement"
+ ],
+ "opt_fewer.voc": [
+  "moins"
+ ],
+ "opt_more.voc": [
+  "plus"
+ ],
+ "opt_twenty_minutes.voc": [
+  "vingt minutes",
+  "20 minutes",
+  "minutes"
+ ],
+ "opt_myth.voc": [
+  "mythe",
+  "un mythe",
+  "faux",
+  "pas vrai"
+ ],
+ "opt_fact.voc": [
+  "réalité",
+  "vrai",
+  "c'est vrai",
+  "un fait"
+ ],
+ "sign.intent": [
+  "quel est mon signe du zodiaque",
+  "quel signe est-ce en ce moment",
+  "où est le soleil parmi les étoiles",
+  "dans quelle constellation est le soleil",
+  "parle-moi des signes du zodiaque",
+  "quel est le signe du moment"
+ ],
+ "find.intent": [
+  "que puis-je trouver dans le ciel ce soir",
+  "sortons trouver quelque chose dans le ciel",
+  "aide-moi à trouver quelque chose dans le ciel",
+  "que dois-je chercher ce soir",
+  "allons observer les étoiles"
+ ]
+})
+
+# every way of asking for the star sign is also heard as the question
+F["q_sun_sign.voc"] = list(dict.fromkeys(F["q_sun_sign.voc"] + F["sign.intent"]))
+# horoscopes are the horoscope skill's – the star sign question never takes them
+F["q_sun_sign.voc"] = [x for x in F["q_sun_sign.voc"] if "horo" not in x]

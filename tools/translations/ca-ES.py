@@ -755,3 +755,416 @@ F.update({
 })
 
 PANEL["space.intro"] = "El cel on ets. Pregunta «què puc veure al cel aquesta nit?», «a quina hora es pon el sol?», «quan hi ha lluna plena?», «puc veure Júpiter aquesta nit?», «quan hi ha estels fugaços?» o «quan és el proper eclipsi?». Tot es calcula en aquest dispositiu per al seu lloc i l'hora d'ara – no es baixa res d'internet. Digues «ensenya'm el mapa del cel» per veure el cel que tens a sobre, i «ensenya'm sobre l'espai» per a lliçons i petites endevinalles sobre el dia i la nit, la Lluna, els planetes, les estrelles i com n'és de gran tot."
+
+
+# Milestone 4: levels 3 and 4, star signs, myth or fact, find it tonight – machine translated from English, not reviewed
+TJ.update({
+ "title_sign": "El sol i els signes del zodíac",
+ "sign_sun_in": "Avui la constel·lació que hi ha darrere del sol és {con}.",
+ "sign_same": "Aquest és també el signe del calendari ara mateix: {con}.",
+ "sign_calendar": "Però el signe del calendari ara mateix és {con}.",
+ "sign_why": "No coincideixen perquè l'eix de la Terra trontolla a poc a poc, com una baldufa. Des que els signes van rebre el nom fa més de 2000 anys, el cel s'ha desplaçat gairebé un signe sencer.",
+ "sign_oph": "El Serpentari ni tan sols és un dels dotze signes, tot i que el sol hi passa cada any a finals de novembre i al desembre.",
+ "sign_astrology": "Els horòscops es basen en els signes del zodíac. És una tradició antiga que molta gent coneix i gaudeix, però no és ciència: les estrelles no decideixen qui ets ni què et passarà.",
+ "title_find": "Troba-ho al cel",
+ "find_intro_now": "Sortim a buscar alguna cosa al cel ara mateix.",
+ "find_intro_later": "Aquesta nit a les {time}, quan sigui fosc, pots sortir a buscar això.",
+ "find_eyes": "Posa't en un lloc fosc, lluny dels llums, i deixa que els ulls s'acostumin a la foscor uns minuts.",
+ "find_nothing": "Aquesta nit no hi ha gaire cosa fàcil de trobar. Prova-ho una altra nit – i pregunta'm què hi ha al cel.",
+ "find_moon": "Primer la Lluna: mira {height} {dir}.",
+ "find_planet": "Després {planet}: un punt brillant que no fa pampallugues, {height} {dir}.",
+ "find_figure": "I després {con}: mira {height} {dir}.",
+ "find_found_q": "L'has trobat?",
+ "find_yes": "Molt bé!",
+ "find_hint_moon": "Potser és darrere d'una casa o d'un arbre. Mou-te una mica o torna a mirar més tard aquesta nit.",
+ "find_hint_planet": "{Planet} brilla més que les estrelles del voltant, i la seva llum és tranquil·la mentre les estrelles fan pampallugues.",
+ "find_hint_figure": "Busca primer les estrelles més brillants en aquella direcció i després el dibuix entre elles. El mapa del cel t'hi pot ajudar – només demana'm que te l'ensenyi.",
+ "find_done": "Aquest és el cel d'aquesta nit. Que el gaudeixis!",
+ "topic_star_lives": "la vida de les estrelles",
+ "talk_star_lives_1": "Les estrelles neixen en núvols enormes de gas i pols. On el núvol és més dens, la gravetat l'ajunta fins que al centre fa tanta calor que l'estrella comença a brillar.",
+ "talk_star_lives_2": "Una estrella com el sol brilla uns deu mil milions d'anys. El nostre sol va més o menys per la meitat.",
+ "talk_star_lives_3": "Al final, el sol s'inflarà fins a ser una gegant vermella, deixarà anar les capes de fora i quedarà un nucli petit i calent: una nana blanca.",
+ "talk_star_lives_4": "Només les estrelles molt més pesants que el sol acaben en una explosió enorme, una supernova – i les més pesants de totes deixen un forat negre.",
+ "q_star_born": "On neixen les estrelles: {first} o {second}?",
+ "opt_in_clouds": "en núvols de gas i pols",
+ "opt_from_planets": "a partir de planetes",
+ "step_why_star_born": "En núvols de gas i pols. La gravetat ajunta el gas fins que al centre fa tanta calor i és tan dens que l'hidrogen es fusiona en heli – i l'estrella brilla.",
+ "q_sun_end": "En què es convertirà el nostre sol al final de tot: {first} o {second}?",
+ "opt_white_dwarf": "una nana blanca",
+ "opt_black_hole": "un forat negre",
+ "step_why_sun_end": "En una nana blanca. El sol és massa lleuger per convertir-se en un forat negre – cal una estrella moltes vegades més pesant. I no passarà fins d'aquí a uns cinc mil milions d'anys.",
+ "hint_star_lives": "Pensa en el que pesa el sol comparat amb les estrelles més grans.",
+ "close_star_lives_1": "El ferro de la teva sang i el calci dels teus ossos es van fabricar en estrelles que van morir molt abans que nasqués el sol. Estàs fet de pols d'estrelles.",
+ "topic_galaxies": "les galàxies i els anys llum",
+ "talk_galaxies_1": "El sol és una estrella entre centenars de milers de milions de la nostra galàxia, la Via Làctia – una espiral enorme i plana dins de la qual vivim.",
+ "talk_galaxies_2": "En una nit fosca la veus com una banda pàl·lida que travessa el cel. Aquesta banda és la llum de milers de milions d'estrelles, massa lluny per veure-les una a una.",
+ "talk_galaxies_3": "Allà fora, les distàncies es mesuren en anys llum: el que recorre la llum en un any – gairebé deu bilions de quilòmetres.",
+ "talk_galaxies_4": "La galàxia gran més propera, Andròmeda, és a dos milions i mig d'anys llum. Des d'un lloc fosc la pots veure a ull nu com una taqueta tènue.",
+ "q_light_year": "Un any llum és {first} o {second}?",
+ "opt_a_distance": "una distància",
+ "opt_a_time": "un temps",
+ "step_why_light_year": "Una distància – el que recorre la llum en un any. La paraula any només diu quant de temps ha viatjat la llum.",
+ "q_milky_way_stars": "Quantes estrelles hi ha a la Via Làctia: {first} o {second}?",
+ "opt_hundreds_of_billions": "centenars de milers de milions",
+ "opt_a_few_thousand": "uns quants milers",
+ "step_why_milky_way_stars": "Centenars de milers de milions. A ull nu en pots veure com a molt uns quants milers en una nit fosca – una part minúscula.",
+ "hint_galaxies": "Pensa en com de lluny pot arribar la llum en tot un any.",
+ "close_galaxies_1": "I la Via Làctia és només una de potser dos bilions de galàxies de l'univers que podem veure.",
+ "topic_black_holes": "els forats negres",
+ "talk_black_holes_1": "Un forat negre és un lloc on hi ha tanta matèria atapeïda que la gravetat no deixa sortir res – ni tan sols la llum.",
+ "talk_black_holes_2": "La vora d'on ja no es pot tornar es diu horitzó d'esdeveniments. Fora d'aquesta vora, un forat negre atreu com qualsevol altra cosa pesant.",
+ "talk_black_holes_3": "El 2019, l'Event Horizon Telescope – radiotelescopis de tota la Terra treballant junts – va mostrar la primera imatge de l'ombra d'un forat negre: un centre fosc amb un anell de gas calent i brillant al voltant.",
+ "talk_black_holes_4": "Al centre de la nostra pròpia galàxia hi ha un forat negre quatre milions de vegades més pesant que el sol. És molt lluny, i estem ben segurs.",
+ "q_bh_light": "Pot sortir la llum de dins d'un forat negre: {first} o {second}?",
+ "step_why_bh_light": "No. Dins de l'horitzó d'esdeveniments, fins i tot la llum queda atrapada – per això és negre.",
+ "q_bh_picture": "Què mostra la famosa imatge d'un forat negre: {first} o {second}?",
+ "opt_shadow": "la seva ombra fosca amb gas brillant al voltant",
+ "opt_inside": "com és per dins",
+ "step_why_bh_picture": "L'ombra amb el gas brillant al voltant. Ningú no pot veure dins d'un forat negre – no en surt gens de llum.",
+ "hint_black_holes": "Què et diu la paraula negre sobre la llum?",
+ "close_black_holes_1": "Si canviéssim el sol per un forat negre que pesés el mateix, la Terra continuaria girant-hi al voltant igual – només que seria fosc i faria fred.",
+ "topic_big_bang": "el Big Bang",
+ "talk_big_bang_1": "Fa uns 13.800 milions d'anys, tot l'univers que podem veure estava atapeït, increïblement calent i dens. Des d'aleshores s'expandeix i es refreda.",
+ "talk_big_bang_2": "Ho sabem perquè les galàxies llunyanes s'allunyen de nosaltres – com més lluny, més de pressa – i perquè encara captem la feble lluentor del començament calent, per tot el cel.",
+ "talk_big_bang_3": "El Big Bang no va ser una explosió en un lloc. És el mateix espai que s'estira, a tot arreu alhora.",
+ "q_universe_age": "Quants anys té l'univers: {first} o {second}?",
+ "opt_about_14_billion": "uns 14.000 milions d'anys",
+ "opt_about_6000": "uns 6000 anys",
+ "step_why_universe_age": "Uns 13.800 milions d'anys. La Terra en té uns 4500 milions – un terç d'això.",
+ "q_expanding": "Què és cert de l'univers: {first} o {second}?",
+ "opt_getting_bigger": "s'està fent més gran",
+ "opt_staying_same": "sempre té la mateixa mida",
+ "step_why_expanding": "S'està fent més gran. Les galàxies s'allunyen les unes de les altres perquè l'espai entre elles s'estira.",
+ "hint_big_bang": "Pensa en les galàxies que s'allunyen de nosaltres.",
+ "close_big_bang_1": "Quan mires Andròmeda, veus llum que en va sortir fa dos milions i mig d'anys. Mirar lluny és mirar el passat.",
+ "topic_exoplanets": "els planetes d'altres estrelles",
+ "talk_exoplanets_1": "Moltes estrelles també tenen planetes. Els anomenem exoplanetes, i ja se n'han trobat més de cinc mil.",
+ "talk_exoplanets_2": "Són massa petits i febles per veure'ls al costat de la seva estrella brillant. La majoria es troben perquè l'estrella s'apaga una miqueta cada vegada que un planeta hi passa per davant, o perquè l'estrella es belluga una mica quan el planeta l'estira.",
+ "talk_exoplanets_3": "Alguns potser són just a la distància bona de la seva estrella perquè l'aigua sigui líquida. Si hi viu alguna cosa, encara ningú no ho sap.",
+ "q_exo_what": "Què és un exoplaneta: {first} o {second}?",
+ "opt_planet_other_star": "un planeta al voltant d'una altra estrella",
+ "opt_new_star": "una estrella nova",
+ "step_why_exo_what": "Un planeta al voltant d'una estrella que no és el sol – exo vol dir fora.",
+ "q_exo_found": "Com es troben la majoria dels exoplanetes: {first} o {second}?",
+ "opt_star_dims": "l'estrella s'apaga una mica quan el planeta hi passa per davant",
+ "opt_photo_easy": "es fa una foto del planeta i ja està",
+ "step_why_exo_found": "L'estrella s'apaga una mica quan el planeta hi passa per davant. El planeta mateix és massa feble per veure'l al costat de la seva estrella.",
+ "hint_exoplanets": "Un planeta és minúscul i fosc al costat d'una estrella.",
+ "close_exoplanets_1": "Potser algú trobarà senyals de vida en un d'ells mentre tu visquis.",
+ "topic_star_signs": "els signes del zodíac",
+ "talk_star_signs_1": "Al llarg de l'any, el sol sembla moure's a poc a poc entre les estrelles. Les constel·lacions per davant de les quals passa formen el zodíac.",
+ "talk_star_signs_2": "Els dotze signes van rebre el nom per elles fa més de 2000 anys. Però l'eix de la Terra trontolla a poc a poc, així que avui el sol és gairebé una constel·lació més enllà – i a més passa per una tretzena, el Serpentari.",
+ "talk_star_signs_3": "L'astrologia diu que els signes expliquen com ets i què passarà. És una tradició antiga, i a molta gent li agrada el seu horòscop – però no és ciència. Quan s'ha posat a prova, les estrelles no han dit res sobre les persones.",
+ "q_sign_matches": "El teu signe del calendari coincideix sempre amb la constel·lació on era el sol quan vas néixer: {first} o {second}?",
+ "step_why_sign_matches": "No – gairebé sempre és la constel·lació del costat, perquè el cel s'ha desplaçat des que els signes van rebre el nom. Pregunta'm «on és el sol entre les estrelles?» i et dic la d'avui.",
+ "q_astrology_science": "L'astrologia és ciència: {first} o {second}?",
+ "step_why_astrology_science": "No. És una tradició i una creença, i la pots gaudir si vols. Però a les proves, els signes no han pogut dir res de cert sobre les persones.",
+ "hint_star_signs": "Pensa en l'eix de la Terra, que trontolla a poc a poc.",
+ "close_star_signs_1": "L'astronomia tracta d'on són de debò les estrelles. I això ja és prou emocionant.",
+ "topic_sky_coordinates": "orientar-se al cel",
+ "talk_sky_coordinates_1": "Cada estrella té una adreça al cel: ascensió recta i declinació – una mena de longitud i latitud al mateix cel.",
+ "talk_sky_coordinates_2": "On la veus des del teu jardí és, en canvi, altura i direcció: quants graus sobre l'horitzó i cap a quin costat. Això canvia durant la nit mentre la Terra gira.",
+ "talk_sky_coordinates_3": "La teva mà és un regle: un puny amb el braç estirat tapa uns deu graus, un dit més o menys un. De l'horitzó fins just a sobre del cap hi ha noranta graus.",
+ "talk_sky_coordinates_4": "Amb uns prismàtics es comença per una estrella brillant que coneixes i se salta d'estrella en estrella fins al que busques. Així s'orienta la majoria.",
+ "q_sky_address": "Què fan servir els astrònoms com a adreça d'una estrella al cel: {first} o {second}?",
+ "opt_ra_dec": "ascensió recta i declinació",
+ "opt_street_address": "la direcció des de casa teva",
+ "step_why_sky_address": "Ascensió recta i declinació. Són les mateixes per a una estrella siguis on siguis, mentre que la direcció i l'altura canvien amb el lloc i l'hora.",
+ "q_fist_degrees": "Quant cel tapa un puny amb el braç estirat: {first} o {second}?",
+ "opt_ten_degrees": "uns deu graus",
+ "opt_one_degree": "més o menys un grau",
+ "step_why_fist_degrees": "Uns deu graus. Un dit és més o menys un grau – el doble d'ample que la lluna plena.",
+ "hint_sky_coordinates": "Estira el braç i mira.",
+ "close_sky_coordinates_1": "La propera vegada que et digui que una cosa és a mitja altura, són uns quatre o cinc punys sobre l'horitzó.",
+ "topic_how_computed": "com calculo el cel",
+ "talk_how_computed_1": "No busco res a internet. Calculo el cel aquí, a l'aparell, amb una petita biblioteca que es diu Astronomy Engine.",
+ "talk_how_computed_2": "Coneix les òrbites dels planetes com a llargues sèries de nombres que han calculat els astrònoms – models com VSOP87 – i suma on és cada planeta en el moment que preguntes.",
+ "talk_how_computed_3": "Després calculo on el veuries des del teu lloc: el gir de la Terra, la seva inclinació, fins i tot com l'aire doblega la llum a prop de l'horitzó.",
+ "talk_how_computed_4": "Les estrelles vénen del Yale Bright Star Catalogue, i les constel·lacions les hem dibuixat nosaltres.",
+ "q_where_from": "Com sé on són els planetes: {first} o {second}?",
+ "opt_calculates": "ho calculo a partir de les seves òrbites",
+ "opt_internet": "ho pregunto a internet",
+ "step_why_where_from": "Ho calculo a partir de les seves òrbites, aquí mateix. Per això funciona sense internet, i res sobre on ets no surt de l'aparell.",
+ "q_how_exact": "Quina precisió té: {first} o {second}?",
+ "opt_arcminute": "més o menys un minut d'arc – molt millor del que veu l'ull",
+ "opt_rough": "només aproximada – més o menys un punt cardinal sencer",
+ "step_why_how_exact": "Més o menys un minut d'arc – una trentena part de l'amplada de la Lluna. Arrodoneixo quan t'ho dic, perquè «baix al sud-oest» és més fàcil de fer servir a fora.",
+ "hint_how_computed": "Pensa en el que passa quan no hi ha internet.",
+ "close_how_computed_1": "Aquest mateix tipus de càlcul envia sondes a Mart i prediu eclipsis amb centenars d'anys d'antelació.",
+ "topic_light_pollution": "la contaminació lumínica i el cel fosc",
+ "talk_light_pollution_1": "En una ciutat, els fanals i els rètols lluminosos fan brillar el cel, i la majoria de les estrelles hi desapareixen.",
+ "talk_light_pollution_2": "Sota un cel ben fosc pots veure uns quants milers d'estrelles i la Via Làctia. En una gran ciutat, potser unes poques dotzenes.",
+ "talk_light_pollution_3": "Els ulls també necessiten temps: triguen uns vint minuts a les fosques a veure les estrelles febles. Una ullada a un mòbil brillant i tornes a començar – la llum vermella és més suau per a ells.",
+ "q_stars_city": "En una ciutat es veuen {first} o {second} estrelles?",
+ "opt_fewer": "menys",
+ "opt_more": "més",
+ "step_why_stars_city": "Menys. La llum de la ciutat il·lumina l'aire, i les estrelles febles s'hi ofeguen.",
+ "q_dark_eyes": "Quant triguen els ulls a acostumar-se a la foscor: {first} o {second}?",
+ "opt_twenty_minutes": "uns vint minuts",
+ "step_why_dark_eyes": "Uns vint minuts – i continuen millorant una mica durant més temps.",
+ "hint_light_pollution": "Pensa en una nit al camp i una altra a la ciutat.",
+ "close_light_pollution_1": "Val la pena tenir cura d'un cel fosc: per les estrelles i pels animals que necessiten la nit.",
+ "topic_myth_fact": "mite o realitat",
+ "talk_myth_fact_1": "Es diuen moltes coses sobre l'espai. Algunes són veritat, i d'altres són mites.",
+ "talk_myth_fact_2": "Jo dic una cosa, i tu em dius: mite o realitat?",
+ "opt_myth": "mite",
+ "opt_fact": "realitat",
+ "hint_myth_fact": "Pensa si de debò pot ser així.",
+ "q_myth_dark_side": "La Lluna té una cara fosca que mai no rep llum del sol. {first} o {second}?",
+ "step_why_myth_dark_side": "Mite. La Lluna té una cara que mai no veiem des de la Terra, però rep tanta llum del sol com l'altra.",
+ "q_myth_great_wall": "La Gran Muralla Xinesa es veu des de la Lluna. {first} o {second}?",
+ "step_why_myth_great_wall": "Mite. La muralla és llarga, però molt estreta. Fins i tot des de l'estació espacial els astronautes amb prou feines la veuen – i la Lluna és mil vegades més lluny.",
+ "q_myth_seasons_distance": "És estiu perquè la Terra és més a prop del sol. {first} o {second}?",
+ "step_why_myth_seasons_distance": "Mite. És perquè la Terra està inclinada. De fet, la Terra és més a prop del sol a principis de gener.",
+ "q_myth_sun_star": "El sol és una estrella. {first} o {second}?",
+ "step_why_myth_sun_star": "Realitat. El sol és una estrella normal i corrent – només sembla molt més gran perquè és molt a prop.",
+ "q_myth_same_face": "La Lluna ens ensenya sempre la mateixa cara. {first} o {second}?",
+ "step_why_myth_same_face": "Realitat. La Lluna fa una volta sobre si mateixa per cada volta que fa a la Terra, així que sempre ens mira la mateixa cara.",
+ "q_myth_space_silent": "A l'espai no hi ha so. {first} o {second}?",
+ "step_why_myth_space_silent": "Realitat. El so necessita aire o alguna cosa per on viatjar, i l'espai és gairebé buit. Les explosions de les pel·lícules s'hi afegeixen per donar-hi emoció.",
+ "q_myth_sign_personality": "El teu signe del zodíac decideix com ets. {first} o {second}?",
+ "step_why_myth_sign_personality": "Mite. A molta gent li agraden els horòscops, però quan s'ha posat a prova, els signes no diuen res de com són les persones.",
+ "q_myth_black_hole_vacuum": "Els forats negres s'empassen tot el que tenen al voltant com un aspirador. {first} o {second}?",
+ "step_why_myth_black_hole_vacuum": "Mite. Lluny d'un forat negre, atreu igual que una estrella que pesi el mateix. Les coses hi poden girar al voltant sense problema – cal acostar-s'hi moltíssim per caure-hi.",
+ "q_myth_twinkle_air": "Les estrelles fan pampallugues per culpa de l'aire. {first} o {second}?",
+ "step_why_myth_twinkle_air": "Realitat. L'aire que tenim a sobre es mou tota l'estona i doblega una mica la llum de les estrelles. Vistes des de l'espai, les estrelles no fan pampallugues.",
+ "q_myth_venus_hotter": "Venus és més calenta que Mercuri, tot i que Mercuri és més a prop del sol. {first} o {second}?",
+ "step_why_myth_venus_hotter": "Realitat. L'aire espès de diòxid de carboni de Venus guarda la calor – allà fa més de 460 graus, de dia i de nit.",
+ "q_myth_north_star_brightest": "L'estrella Polar és l'estrella més brillant del cel. {first} o {second}?",
+ "step_why_myth_north_star_brightest": "Mite. La Polar té una brillantor força normal. És famosa perquè es queda quieta al nord, no perquè brilli més – aquesta és Sírius.",
+ "q_myth_old_light": "Quan mires una estrella, la veus com era fa molt de temps. {first} o {second}?",
+ "step_why_myth_old_light": "Realitat. La llum ha viatjat durant anys, de vegades milers d'anys. Estàs mirant el passat.",
+ "close_myth_fact_1": "Ben pensat! Sempre val la pena preguntar: com ho sabem?"
+})
+F.update({
+ "q_sun_sign.voc": [
+  "signe del zodíac",
+  "el meu signe",
+  "zodíac",
+  "on és el sol entre les estrelles",
+  "en quina constel·lació és el sol",
+  "horòscop"
+ ],
+ "topic_star_lives.voc": [
+  "la vida de les estrelles",
+  "vida de les estrelles",
+  "com neixen les estrelles",
+  "supernoves",
+  "nanes blanques"
+ ],
+ "topic_galaxies.voc": [
+  "les galàxies i els anys llum",
+  "les galàxies",
+  "galàxies",
+  "la via làctia",
+  "anys llum",
+  "andròmeda"
+ ],
+ "topic_black_holes.voc": [
+  "els forats negres",
+  "forats negres",
+  "forat negre"
+ ],
+ "topic_big_bang.voc": [
+  "el big bang",
+  "big bang",
+  "l'univers"
+ ],
+ "topic_exoplanets.voc": [
+  "els planetes d'altres estrelles",
+  "exoplanetes",
+  "exoplaneta",
+  "vida a l'espai"
+ ],
+ "topic_star_signs.voc": [
+  "els signes del zodíac",
+  "signes del zodíac",
+  "zodíac",
+  "astrologia",
+  "horòscops"
+ ],
+ "topic_sky_coordinates.voc": [
+  "orientar-se al cel",
+  "coordenades",
+  "prismàtics",
+  "telescopi"
+ ],
+ "topic_how_computed.voc": [
+  "com calcules el cel",
+  "com calcules",
+  "astronomy engine"
+ ],
+ "topic_light_pollution.voc": [
+  "la contaminació lumínica",
+  "contaminació lumínica",
+  "cel fosc"
+ ],
+ "topic_myth_fact.voc": [
+  "mite o realitat",
+  "els mites",
+  "mites",
+  "mite"
+ ],
+ "opt_in_clouds.voc": [
+  "en núvols",
+  "núvols",
+  "gas i pols"
+ ],
+ "opt_from_planets.voc": [
+  "a partir de planetes",
+  "planetes"
+ ],
+ "opt_white_dwarf.voc": [
+  "una nana blanca",
+  "nana blanca"
+ ],
+ "opt_black_hole.voc": [
+  "un forat negre",
+  "forat negre"
+ ],
+ "opt_a_distance.voc": [
+  "una distància",
+  "distància"
+ ],
+ "opt_a_time.voc": [
+  "un temps",
+  "temps"
+ ],
+ "opt_hundreds_of_billions.voc": [
+  "centenars de milers de milions",
+  "milers de milions"
+ ],
+ "opt_a_few_thousand.voc": [
+  "uns quants milers",
+  "milers"
+ ],
+ "opt_shadow.voc": [
+  "la seva ombra",
+  "l'ombra",
+  "ombra",
+  "gas brillant"
+ ],
+ "opt_inside.voc": [
+  "per dins",
+  "dins"
+ ],
+ "opt_about_14_billion.voc": [
+  "14.000 milions",
+  "catorze mil milions",
+  "milions d'anys"
+ ],
+ "opt_about_6000.voc": [
+  "6000",
+  "sis mil",
+  "6000 anys"
+ ],
+ "opt_getting_bigger.voc": [
+  "més gran",
+  "es fa més gran",
+  "s'expandeix"
+ ],
+ "opt_staying_same.voc": [
+  "la mateixa mida",
+  "mateixa mida"
+ ],
+ "opt_planet_other_star.voc": [
+  "un planeta al voltant d'una altra estrella",
+  "un planeta",
+  "planeta"
+ ],
+ "opt_new_star.voc": [
+  "una estrella nova",
+  "estrella nova"
+ ],
+ "opt_star_dims.voc": [
+  "s'apaga",
+  "l'estrella s'apaga",
+  "menys brillant"
+ ],
+ "opt_photo_easy.voc": [
+  "una foto",
+  "foto"
+ ],
+ "opt_ra_dec.voc": [
+  "ascensió recta",
+  "declinació",
+  "ascensió recta i declinació"
+ ],
+ "opt_street_address.voc": [
+  "la direcció des de casa teva",
+  "direcció",
+  "casa"
+ ],
+ "opt_ten_degrees.voc": [
+  "deu graus",
+  "10 graus",
+  "deu"
+ ],
+ "opt_one_degree.voc": [
+  "un grau",
+  "1 grau"
+ ],
+ "opt_calculates.voc": [
+  "ho calcules",
+  "calcules",
+  "calcular",
+  "òrbites"
+ ],
+ "opt_internet.voc": [
+  "internet",
+  "ho preguntes a internet"
+ ],
+ "opt_arcminute.voc": [
+  "un minut d'arc",
+  "minut d'arc",
+  "molt precís",
+  "molt millor"
+ ],
+ "opt_rough.voc": [
+  "aproximada",
+  "només aproximada"
+ ],
+ "opt_fewer.voc": [
+  "menys"
+ ],
+ "opt_more.voc": [
+  "més"
+ ],
+ "opt_twenty_minutes.voc": [
+  "vint minuts",
+  "20 minuts",
+  "minuts"
+ ],
+ "opt_myth.voc": [
+  "mite",
+  "un mite",
+  "fals",
+  "no és veritat"
+ ],
+ "opt_fact.voc": [
+  "realitat",
+  "veritat",
+  "és veritat",
+  "un fet"
+ ],
+ "sign.intent": [
+  "quin és el meu signe del zodíac",
+  "quin signe és ara",
+  "on és el sol entre les estrelles",
+  "en quina constel·lació és el sol",
+  "parla'm dels signes del zodíac",
+  "quin signe del zodíac toca ara"
+ ],
+ "find.intent": [
+  "què puc trobar al cel aquesta nit",
+  "sortim a buscar alguna cosa al cel",
+  "ajuda'm a trobar alguna cosa al cel",
+  "què he de buscar aquesta nit",
+  "anem a mirar les estrelles"
+ ]
+})
+
+# every way of asking for the star sign is also heard as the question
+F["q_sun_sign.voc"] = list(dict.fromkeys(F["q_sun_sign.voc"] + F["sign.intent"]))
+# horoscopes are the horoscope skill's – the star sign question never takes them
+F["q_sun_sign.voc"] = [x for x in F["q_sun_sign.voc"] if "horo" not in x]

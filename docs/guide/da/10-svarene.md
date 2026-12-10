@@ -4,7 +4,7 @@ Her er, hvad læreren svarer – regnet ud af læreren selv for faste steder og 
 
 ## Kvistgård, torsdag den 10. december 2026 · 20.45
 
-**Spørgsmål: "Hvad kan jeg se på himlen i aften?"**
+**Spørgsmål: "Hvad kan jeg finde på himlen i aften?"**
 
 > Det er mørkt nu, og det bliver ved med at være mørkt til omkring klokken 7.45.  
 > Månen er et tyndt segl, der vokser – 3 procent af den er lyst op.  
@@ -92,9 +92,17 @@ Her er, hvad læreren svarer – regnet ud af læreren selv for faste steder og 
 > Kig efter Store Bjørn halvt oppe mod nord.  
 > Kig efter Cassiopeia højt oppe mod nordvest.  
 
+**Spørgsmål: "Hvad er mit stjernetegn?"**
+
+> I dag står Solen foran Slangebæreren.  
+> Kalenderens stjernetegn er nu Skytten.  
+> De passer ikke sammen, fordi Jordens akse langsomt slingrer som en snurretop. Siden stjernetegnene fik deres navne for over 2000 år siden, er himlen gledet næsten et helt tegn.  
+> Slangebæreren er ikke engang et af de tolv stjernetegn, selv om Solen går igennem den hvert år sidst i november og i december.  
+> Horoskoper bygger på stjernetegnene. Det er en gammel tradition, som mange kender og hygger sig med, men det er ikke videnskab: stjernerne bestemmer ikke, hvem du er, eller hvad der sker for dig.  
+
 ## Kvistgård, mandag den 21. juni 2027 · 23.00
 
-**Spørgsmål: "Hvad kan jeg se på himlen i aften?"**
+**Spørgsmål: "Hvad kan jeg finde på himlen i aften?"**
 
 > Solen gik ned klokken 22.00, og fra omkring klokken 23.05 er det mørkt nok til at se planeterne.  
 > Månen har lige været fuld og bliver mindre – 93 procent af den er lyst op.  
@@ -122,7 +130,7 @@ Her er, hvad læreren svarer – regnet ud af læreren selv for faste steder og 
 
 ## En enhed uden placering, torsdag den 10. december 2026 · 20.45
 
-**Spørgsmål: "Hvad kan jeg se på himlen i aften?"**
+**Spørgsmål: "Hvad kan jeg finde på himlen i aften?"**
 
 > Jeg ved ikke, hvor du er, så jeg kan ikke regne din himmel ud – himlen ser forskellig ud fra hvert sted på Jorden. Sæt din by i kontrolpanelet under Placering, så kan jeg fortælle dig det.  
 

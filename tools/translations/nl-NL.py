@@ -763,3 +763,411 @@ F.update({
 })
 
 PANEL["space.intro"] = "De hemel waar jij bent. Vraag „wat kan ik vanavond aan de hemel zien?”, „wanneer gaat de zon onder?”, „wanneer is het volle maan?”, „kan ik vanavond Jupiter zien?”, „wanneer zijn er vallende sterren?” of „wanneer is de volgende verduistering?”. Alles wordt op dit apparaat berekend voor zijn plek en de tijd van nu – er wordt niets van internet gehaald. Zeg ‘laat me de sterrenkaart zien’ om de hemel boven je te zien, en ‘leer me over de ruimte’ voor lessen en kleine raadspelletjes over dag en nacht, de maan, de planeten, de sterren en hoe groot alles is."
+
+
+# Milestone 4: levels 3 and 4, star signs, myth or fact, find it tonight – machine translated from English, not reviewed
+TJ.update({
+ "title_sign": "De zon en de sterrentekens",
+ "sign_sun_in": "Vandaag staat de zon voor het sterrenbeeld {con}.",
+ "sign_same": "Dat is nu ook het sterrenteken van de kalender: {con}.",
+ "sign_calendar": "Het sterrenteken van de kalender is nu wel {con}.",
+ "sign_why": "Ze komen niet overeen, omdat de aardas langzaam tolt als een tol. Sinds de sterrentekens meer dan 2000 jaar geleden hun naam kregen, is de hemel bijna een heel teken verschoven.",
+ "sign_oph": "De Slangendrager is niet eens een van de twaalf sterrentekens, hoewel de zon er elk jaar eind november en in december doorheen gaat.",
+ "sign_astrology": "Horoscopen zijn gebaseerd op de sterrentekens. Het is een oude traditie die veel mensen kennen en leuk vinden, maar het is geen wetenschap: de sterren bepalen niet wie je bent of wat er met je gebeurt.",
+ "title_find": "Zoek het aan de hemel",
+ "find_intro_now": "Laten we naar buiten gaan en nu meteen iets aan de hemel zoeken.",
+ "find_intro_later": "Vanavond om {time}, als het donker is, kun je naar buiten gaan en deze zoeken.",
+ "find_eyes": "Ga ergens in het donker staan, weg van lampen, en geef je ogen een paar minuten om aan het donker te wennen.",
+ "find_nothing": "Er is vanavond niet veel dat makkelijk te vinden is. Probeer het een andere avond – en vraag me wat er aan de hemel staat.",
+ "find_moon": "Eerst de maan: kijk {height} in het {dir}.",
+ "find_planet": "Dan {planet}: een helder puntje dat niet twinkelt, {height} in het {dir}.",
+ "find_figure": "En dan het sterrenbeeld {con}: kijk {height} in het {dir}.",
+ "find_found_q": "Heb je het gevonden?",
+ "find_yes": "Goed gedaan!",
+ "find_hint_moon": "Misschien staat hij achter een huis of een boom. Ga een stukje opzij, of kijk later vanavond nog eens.",
+ "find_hint_planet": "{Planet} is helderder dan de sterren eromheen, en het licht is rustig terwijl de sterren twinkelen.",
+ "find_hint_figure": "Zoek in die richting eerst de helderste sterren en dan het patroon ertussen. De sterrenkaart kan helpen – vraag me gewoon om hem te laten zien.",
+ "find_done": "Dat was de hemel van vanavond. Veel plezier buiten!",
+ "topic_star_lives": "het leven van de sterren",
+ "talk_star_lives_1": "Sterren worden geboren in enorme wolken van gas en stof. Waar de wolk het dichtst is, trekt de zwaartekracht hem samen tot het in het midden zo heet is dat de ster gaat stralen.",
+ "talk_star_lives_2": "Een ster als de zon schijnt ongeveer tien miljard jaar. Onze zon is ongeveer halverwege.",
+ "talk_star_lives_3": "Aan het eind zwelt de zon op tot een rode reus, stoot haar buitenste lagen af en laat een kleine, hete kern achter: een witte dwerg.",
+ "talk_star_lives_4": "Alleen sterren die veel zwaarder zijn dan de zon eindigen in een enorme explosie, een supernova – en de allerzwaarste laten een zwart gat achter.",
+ "q_star_born": "Waar worden sterren geboren: {first} of {second}?",
+ "opt_in_clouds": "in wolken van gas en stof",
+ "opt_from_planets": "uit planeten",
+ "step_why_star_born": "In wolken van gas en stof. De zwaartekracht trekt het gas samen tot het in het midden zo heet en dicht is dat waterstof samensmelt tot helium – en de ster straalt.",
+ "q_sun_end": "Wat wordt onze zon helemaal aan het eind: {first} of {second}?",
+ "opt_white_dwarf": "een witte dwerg",
+ "opt_black_hole": "een zwart gat",
+ "step_why_sun_end": "Een witte dwerg. De zon is veel te licht om een zwart gat te worden – daarvoor is een ster nodig die vele malen zwaarder is. En dat gebeurt pas over ongeveer vijf miljard jaar.",
+ "hint_star_lives": "Denk aan hoe zwaar de zon is vergeleken met de grootste sterren.",
+ "close_star_lives_1": "Het ijzer in je bloed en het kalk in je botten zijn gemaakt in sterren die lang voor de zon stierven. Je bent gemaakt van sterrenstof.",
+ "topic_galaxies": "sterrenstelsels en lichtjaren",
+ "talk_galaxies_1": "De zon is een van honderden miljarden sterren in ons sterrenstelsel, de Melkweg – een enorme, platte spiraal waar wij in wonen.",
+ "talk_galaxies_2": "Op een donkere nacht zie je hem als een bleke band langs de hemel. Die band is het licht van miljarden sterren, veel te ver weg om los te zien.",
+ "talk_galaxies_3": "Afstanden daarbuiten meet je in lichtjaren: hoe ver licht in een jaar reist – bijna tienduizend miljard kilometer.",
+ "talk_galaxies_4": "Het dichtstbijzijnde grote sterrenstelsel, Andromeda, is tweeënhalf miljoen lichtjaar weg. Vanaf een donkere plek zie je het met het blote oog als een zwak vlekje.",
+ "q_light_year": "Is een lichtjaar {first} of {second}?",
+ "opt_a_distance": "een afstand",
+ "opt_a_time": "een tijd",
+ "step_why_light_year": "Een afstand – hoe ver licht in één jaar komt. Het woord jaar zegt alleen hoe lang het licht onderweg is geweest.",
+ "q_milky_way_stars": "Hoeveel sterren staan er in de Melkweg: {first} of {second}?",
+ "opt_hundreds_of_billions": "honderden miljarden",
+ "opt_a_few_thousand": "een paar duizend",
+ "step_why_milky_way_stars": "Honderden miljarden. Met het blote oog zie je op een donkere nacht hooguit een paar duizend – een piepklein deel ervan.",
+ "hint_galaxies": "Denk aan hoe ver licht in een heel jaar kan komen.",
+ "close_galaxies_1": "En de Melkweg is maar een van misschien tweeduizend miljard sterrenstelsels in het heelal dat we kunnen zien.",
+ "topic_black_holes": "zwarte gaten",
+ "talk_black_holes_1": "Een zwart gat is een plek waar zoveel materie is samengeperst dat de zwaartekracht niets naar buiten laat – zelfs geen licht.",
+ "talk_black_holes_2": "De rand waar je niet van terug kunt, heet de waarnemingshorizon. Daarbuiten trekt een zwart gat net als alles wat zwaar is.",
+ "talk_black_holes_3": "In 2019 liet de Event Horizon Telescope – radiotelescopen over de hele aarde die samenwerken – de eerste foto zien van de schaduw van een zwart gat: een donker midden met een gloeiende ring van heet gas eromheen.",
+ "talk_black_holes_4": "In het midden van ons eigen sterrenstelsel zit een zwart gat dat vier miljoen keer zwaarder is dan de zon. Het is ver weg, en we zijn helemaal veilig.",
+ "q_bh_light": "Kan licht ontsnappen uit een zwart gat: {first} of {second}?",
+ "step_why_bh_light": "Nee. Binnen de waarnemingshorizon wordt zelfs licht vastgehouden – daarom is het zwart.",
+ "q_bh_picture": "Wat laat de beroemde foto van een zwart gat zien: {first} of {second}?",
+ "opt_shadow": "zijn donkere schaduw met gloeiend gas eromheen",
+ "opt_inside": "hoe het er vanbinnen uitziet",
+ "step_why_bh_picture": "De schaduw met het gloeiende gas eromheen. Niemand kan in een zwart gat kijken – er komt geen licht uit.",
+ "hint_black_holes": "Wat zegt het woord zwart over licht?",
+ "close_black_holes_1": "Als de zon werd verwisseld voor een zwart gat dat even zwaar is, zou de aarde er gewoon net zo omheen blijven draaien – alleen zou het donker en koud zijn.",
+ "topic_big_bang": "de oerknal",
+ "talk_big_bang_1": "Ongeveer 13,8 miljard jaar geleden zat het hele heelal dat we kunnen zien op elkaar gepakt, ongelooflijk heet en dicht. Sindsdien dijt het uit en koelt het af.",
+ "talk_big_bang_2": "Dat weten we omdat verre sterrenstelsels van ons af bewegen – hoe verder, hoe sneller – en omdat we de zwakke nagloed van het hete begin nog overal aan de hemel kunnen opvangen.",
+ "talk_big_bang_3": "De oerknal was geen explosie op één plek. De ruimte zelf rekt uit, overal tegelijk.",
+ "q_universe_age": "Hoe oud is het heelal: {first} of {second}?",
+ "opt_about_14_billion": "ongeveer 14 miljard jaar",
+ "opt_about_6000": "ongeveer 6000 jaar",
+ "step_why_universe_age": "Ongeveer 13,8 miljard jaar. De aarde is ongeveer 4,5 miljard jaar oud – een derde daarvan.",
+ "q_expanding": "Wat klopt er over het heelal: {first} of {second}?",
+ "opt_getting_bigger": "het wordt groter",
+ "opt_staying_same": "het blijft even groot",
+ "step_why_expanding": "Het wordt groter. De sterrenstelsels bewegen van elkaar af omdat de ruimte ertussen uitrekt.",
+ "hint_big_bang": "Denk aan de sterrenstelsels die van ons af bewegen.",
+ "close_big_bang_1": "Als je naar Andromeda kijkt, zie je licht dat er tweeënhalf miljoen jaar geleden vertrok. Ver weg kijken is terugkijken in de tijd.",
+ "topic_exoplanets": "planeten rond andere sterren",
+ "talk_exoplanets_1": "Veel sterren hebben ook planeten. We noemen ze exoplaneten, en er zijn er al meer dan vijfduizend gevonden.",
+ "talk_exoplanets_2": "Ze zijn veel te klein en zwak om naast hun heldere ster te zien. De meeste worden gevonden omdat de ster een heel klein beetje zwakker wordt als er een planeet voorlangs gaat, of omdat de ster een beetje wiebelt als de planeet eraan trekt.",
+ "talk_exoplanets_3": "Sommige staan misschien precies op de goede afstand van hun ster zodat water vloeibaar kan zijn. Of daar iets leeft, weet nog niemand.",
+ "q_exo_what": "Wat is een exoplaneet: {first} of {second}?",
+ "opt_planet_other_star": "een planeet rond een andere ster",
+ "opt_new_star": "een nieuwe ster",
+ "step_why_exo_what": "Een planeet rond een andere ster dan de zon – exo betekent buiten.",
+ "q_exo_found": "Hoe worden de meeste exoplaneten gevonden: {first} of {second}?",
+ "opt_star_dims": "de ster wordt iets zwakker als de planeet voorlangs gaat",
+ "opt_photo_easy": "je maakt gewoon een foto van de planeet",
+ "step_why_exo_found": "De ster wordt iets zwakker als de planeet voorlangs gaat. De planeet zelf is veel te zwak om naast zijn ster te zien.",
+ "hint_exoplanets": "Een planeet is piepklein en donker naast een ster.",
+ "close_exoplanets_1": "Misschien vindt iemand tijdens jouw leven sporen van leven op een van die planeten.",
+ "topic_star_signs": "sterrentekens",
+ "talk_star_signs_1": "In de loop van het jaar lijkt de zon langzaam tussen de sterren door te schuiven. De sterrenbeelden waar ze voor langs gaat, vormen de dierenriem.",
+ "talk_star_signs_2": "De twaalf sterrentekens zijn meer dan 2000 jaar geleden naar ze vernoemd. Maar de aardas tolt langzaam, dus vandaag staat de zon bijna een heel sterrenbeeld verder – en ze gaat ook door een dertiende, de Slangendrager.",
+ "talk_star_signs_3": "De astrologie zegt dat de tekens vertellen hoe je bent en wat er gaat gebeuren. Het is een oude traditie, en veel mensen vinden hun horoscoop leuk – maar het is geen wetenschap. Als het getest werd, zeiden de sterren niets over mensen.",
+ "q_sign_matches": "Klopt je sterrenteken van de kalender altijd met het sterrenbeeld waar de zon stond toen je werd geboren: {first} of {second}?",
+ "step_why_sign_matches": "Nee – meestal is het het sterrenbeeld ernaast, omdat de hemel is verschoven sinds de tekens hun naam kregen. Vraag me ‘waar staat de zon tussen de sterren?’ en ik vertel je die van vandaag.",
+ "q_astrology_science": "Is astrologie wetenschap: {first} of {second}?",
+ "step_why_astrology_science": "Nee. Het is een traditie en een geloof, en je mag het gerust leuk vinden. Maar in proeven konden sterrentekens niets waars over mensen zeggen.",
+ "hint_star_signs": "Denk aan de aardas die langzaam tolt.",
+ "close_star_signs_1": "Sterrenkunde gaat over waar de sterren echt staan. En dat is spannend genoeg.",
+ "topic_sky_coordinates": "je weg vinden aan de hemel",
+ "talk_sky_coordinates_1": "Elke ster heeft een adres aan de hemel: rechte klimming en declinatie – een soort lengte- en breedtegraad aan de hemel zelf.",
+ "talk_sky_coordinates_2": "Waar je hem vanuit je tuin ziet, is juist hoogte en richting: hoeveel graden boven de horizon, en welke kant op. Dat verandert in de loop van de nacht terwijl de aarde draait.",
+ "talk_sky_coordinates_3": "Je hand is een liniaal: een vuist op armlengte bedekt ongeveer tien graden, een vinger ongeveer één. Van de horizon recht omhoog is negentig graden.",
+ "talk_sky_coordinates_4": "Met een verrekijker begin je bij een heldere ster die je kent en spring je van ster naar ster naar wat je zoekt. Zo vinden de meeste mensen hun weg.",
+ "q_sky_address": "Wat gebruiken sterrenkundigen als adres van een ster aan de hemel: {first} of {second}?",
+ "opt_ra_dec": "rechte klimming en declinatie",
+ "opt_street_address": "de richting vanaf je huis",
+ "step_why_sky_address": "Rechte klimming en declinatie. Die zijn voor een ster overal hetzelfde, terwijl richting en hoogte veranderen met de plek en het uur.",
+ "q_fist_degrees": "Hoeveel van de hemel bedekt een vuist op armlengte: {first} of {second}?",
+ "opt_ten_degrees": "ongeveer tien graden",
+ "opt_one_degree": "ongeveer één graad",
+ "step_why_fist_degrees": "Ongeveer tien graden. Een vinger is ongeveer één graad – twee keer zo breed als de volle maan.",
+ "hint_sky_coordinates": "Steek je arm uit en kijk.",
+ "close_sky_coordinates_1": "Als ik de volgende keer zeg dat iets halverwege staat, is dat ongeveer vier, vijf vuisten boven de horizon.",
+ "topic_how_computed": "hoe ik de hemel uitreken",
+ "talk_how_computed_1": "Ik zoek niets op internet op. Ik reken de hemel hier op het apparaat uit, met een kleine bibliotheek die Astronomy Engine heet.",
+ "talk_how_computed_2": "Die kent de banen van de planeten als lange rijen getallen die sterrenkundigen hebben uitgerekend – modellen zoals VSOP87 – en telt op waar elke planeet is op het moment dat je het vraagt.",
+ "talk_how_computed_3": "Daarna reken ik om waar jij hem vanaf jouw plek zou zien: het draaien van de aarde, de scheve stand, zelfs hoe de lucht het licht bij de horizon afbuigt.",
+ "talk_how_computed_4": "De sterren komen uit de Yale Bright Star Catalogue, en de sterrenbeelden hebben we zelf getekend.",
+ "q_where_from": "Hoe weet ik waar de planeten staan: {first} of {second}?",
+ "opt_calculates": "ik reken het uit met hun banen",
+ "opt_internet": "ik vraag het aan internet",
+ "step_why_where_from": "Ik reken het uit met hun banen, hier ter plekke. Daarom werkt het zonder internet, en niets over waar je bent verlaat het apparaat.",
+ "q_how_exact": "Hoe precies is het: {first} of {second}?",
+ "opt_arcminute": "ongeveer een boogminuut – veel beter dan het oog kan zien",
+ "opt_rough": "maar ongeveer – zo'n hele windrichting",
+ "step_why_how_exact": "Ongeveer een boogminuut – een dertigste van de breedte van de maan. Ik rond af als ik het vertel, omdat ‘laag in het zuidwesten’ buiten makkelijker te gebruiken is.",
+ "hint_how_computed": "Denk aan wat er gebeurt als er geen internet is.",
+ "close_how_computed_1": "Dezelfde soort rekenwerk stuurt ruimtesondes naar Mars en voorspelt verduisteringen honderden jaren vooruit.",
+ "topic_light_pollution": "lichtvervuiling en een donkere hemel",
+ "talk_light_pollution_1": "In een stad laten straatlantaarns en verlichte borden de hemel gloeien, en de meeste sterren verdwijnen daarin.",
+ "talk_light_pollution_2": "Onder een echt donkere hemel kun je een paar duizend sterren en de Melkweg zien. In een grote stad misschien een paar dozijn.",
+ "talk_light_pollution_3": "Je ogen hebben ook tijd nodig: het duurt ongeveer twintig minuten in het donker voordat ze de zwakke sterren zien. Eén blik op een felle telefoon en je begint opnieuw – rood licht is zachter.",
+ "q_stars_city": "Zie je in een stad {first} of {second} sterren?",
+ "opt_fewer": "minder",
+ "opt_more": "meer",
+ "step_why_stars_city": "Minder. Het licht van de stad verlicht de lucht, en de zwakke sterren verdrinken erin.",
+ "q_dark_eyes": "Hoe lang hebben je ogen nodig om aan het donker te wennen: {first} of {second}?",
+ "opt_twenty_minutes": "ongeveer twintig minuten",
+ "step_why_dark_eyes": "Ongeveer twintig minuten – en ze worden daarna nog een tijdje een beetje beter.",
+ "hint_light_pollution": "Denk aan een nacht op het platteland en een in de stad.",
+ "close_light_pollution_1": "Een donkere hemel is het waard om te beschermen: voor de sterren en voor de dieren die de nacht nodig hebben.",
+ "topic_myth_fact": "fabel of feit",
+ "talk_myth_fact_1": "Mensen zeggen van alles over de ruimte. Sommige dingen kloppen, en sommige zijn fabels.",
+ "talk_myth_fact_2": "Ik zeg iets, en jij zegt: fabel of feit?",
+ "opt_myth": "fabel",
+ "opt_fact": "feit",
+ "hint_myth_fact": "Denk na of het echt zo kan zijn.",
+ "q_myth_dark_side": "De maan heeft een donkere kant die nooit zonlicht krijgt. {first} of {second}?",
+ "step_why_myth_dark_side": "Fabel. De maan heeft een achterkant die we vanaf de aarde nooit zien, maar die krijgt net zoveel zonlicht als de voorkant.",
+ "q_myth_great_wall": "Je kunt de Chinese Muur vanaf de maan zien. {first} of {second}?",
+ "step_why_myth_great_wall": "Fabel. De muur is lang maar heel smal. Zelfs vanuit het ruimtestation kunnen astronauten hem nauwelijks zien – en de maan is duizend keer verder weg.",
+ "q_myth_seasons_distance": "Het is zomer omdat de aarde dichter bij de zon staat. {first} of {second}?",
+ "step_why_myth_seasons_distance": "Fabel. Het komt doordat de aarde scheef staat. De aarde staat zelfs het dichtst bij de zon begin januari.",
+ "q_myth_sun_star": "De zon is een ster. {first} of {second}?",
+ "step_why_myth_sun_star": "Feit. De zon is een heel gewone ster – ze lijkt alleen veel groter omdat ze zo dichtbij is.",
+ "q_myth_same_face": "De maan laat ons altijd dezelfde kant zien. {first} of {second}?",
+ "step_why_myth_same_face": "Feit. De maan draait één keer om zichzelf voor elke keer dat ze om de aarde gaat, dus dezelfde kant is altijd naar ons toe gericht.",
+ "q_myth_space_silent": "Er is geen geluid in de ruimte. {first} of {second}?",
+ "step_why_myth_space_silent": "Feit. Geluid heeft lucht of iets anders nodig om door te reizen, en de ruimte is bijna leeg. De knallen in films zijn er voor de lol bij gedaan.",
+ "q_myth_sign_personality": "Je sterrenteken bepaalt hoe je bent. {first} of {second}?",
+ "step_why_myth_sign_personality": "Fabel. Veel mensen vinden horoscopen leuk, maar als het getest werd, zeiden sterrentekens niets over hoe mensen zijn.",
+ "q_myth_black_hole_vacuum": "Zwarte gaten zuigen alles om zich heen op als een stofzuiger. {first} of {second}?",
+ "step_why_myth_black_hole_vacuum": "Fabel. Ver van een zwart gat trekt het net als een ster die even zwaar is. Dingen kunnen er gewoon omheen draaien – je moet heel dichtbij komen om erin te vallen.",
+ "q_myth_twinkle_air": "Sterren twinkelen door de lucht. {first} of {second}?",
+ "step_why_myth_twinkle_air": "Feit. De lucht boven ons beweegt steeds en buigt het sterrenlicht een beetje af. Vanuit de ruimte gezien twinkelen sterren niet.",
+ "q_myth_venus_hotter": "Venus is heter dan Mercurius, ook al staat Mercurius dichter bij de zon. {first} of {second}?",
+ "step_why_myth_venus_hotter": "Feit. De dikke lucht van koolstofdioxide op Venus houdt de warmte vast – het is er meer dan 460 graden, dag en nacht.",
+ "q_myth_north_star_brightest": "De Poolster is de helderste ster aan de hemel. {first} of {second}?",
+ "step_why_myth_north_star_brightest": "Fabel. De Poolster is vrij gewoon van helderheid. Hij is beroemd omdat hij stil in het noorden staat, niet omdat hij het helderst is – dat is Sirius.",
+ "q_myth_old_light": "Als je naar een ster kijkt, zie je hem zoals hij lang geleden was. {first} of {second}?",
+ "step_why_myth_old_light": "Feit. Het licht is jaren onderweg geweest, soms duizenden jaren. Je kijkt terug in de tijd.",
+ "close_myth_fact_1": "Goed nagedacht! Het is altijd de moeite waard om te vragen: hoe weten we dat?"
+})
+F.update({
+ "q_sun_sign.voc": [
+  "sterrenteken",
+  "dierenriem",
+  "waar staat de zon tussen de sterren",
+  "in welk sterrenbeeld staat de zon",
+  "horoscoop"
+ ],
+ "topic_star_lives.voc": [
+  "het leven van de sterren",
+  "leven van sterren",
+  "hoe sterren ontstaan",
+  "supernova",
+  "witte dwergen"
+ ],
+ "topic_galaxies.voc": [
+  "sterrenstelsels en lichtjaren",
+  "sterrenstelsels",
+  "de melkweg",
+  "melkweg",
+  "lichtjaren",
+  "andromeda"
+ ],
+ "topic_black_holes.voc": [
+  "zwarte gaten",
+  "zwart gat"
+ ],
+ "topic_big_bang.voc": [
+  "de oerknal",
+  "oerknal",
+  "het heelal"
+ ],
+ "topic_exoplanets.voc": [
+  "planeten rond andere sterren",
+  "exoplaneten",
+  "exoplaneet",
+  "leven in de ruimte"
+ ],
+ "topic_star_signs.voc": [
+  "sterrentekens",
+  "dierenriem",
+  "astrologie",
+  "horoscopen"
+ ],
+ "topic_sky_coordinates.voc": [
+  "je weg vinden aan de hemel",
+  "coördinaten",
+  "verrekijker",
+  "telescoop"
+ ],
+ "topic_how_computed.voc": [
+  "hoe je de hemel uitrekent",
+  "hoe je rekent",
+  "astronomy engine"
+ ],
+ "topic_light_pollution.voc": [
+  "lichtvervuiling",
+  "donkere hemel"
+ ],
+ "topic_myth_fact.voc": [
+  "fabel of feit",
+  "fabels",
+  "fabel",
+  "mythe"
+ ],
+ "opt_in_clouds.voc": [
+  "in wolken",
+  "wolken",
+  "gas en stof"
+ ],
+ "opt_from_planets.voc": [
+  "uit planeten",
+  "planeten"
+ ],
+ "opt_white_dwarf.voc": [
+  "een witte dwerg",
+  "witte dwerg"
+ ],
+ "opt_black_hole.voc": [
+  "een zwart gat",
+  "zwart gat"
+ ],
+ "opt_a_distance.voc": [
+  "een afstand",
+  "afstand"
+ ],
+ "opt_a_time.voc": [
+  "een tijd",
+  "tijd"
+ ],
+ "opt_hundreds_of_billions.voc": [
+  "honderden miljarden",
+  "miljarden"
+ ],
+ "opt_a_few_thousand.voc": [
+  "een paar duizend",
+  "duizend"
+ ],
+ "opt_shadow.voc": [
+  "de schaduw",
+  "schaduw",
+  "gloeiend gas"
+ ],
+ "opt_inside.voc": [
+  "vanbinnen",
+  "binnenkant"
+ ],
+ "opt_about_14_billion.voc": [
+  "14 miljard",
+  "veertien miljard",
+  "miljard jaar"
+ ],
+ "opt_about_6000.voc": [
+  "6000",
+  "zesduizend",
+  "6000 jaar"
+ ],
+ "opt_getting_bigger.voc": [
+  "het wordt groter",
+  "groter",
+  "dijt uit"
+ ],
+ "opt_staying_same.voc": [
+  "even groot",
+  "het blijft even groot"
+ ],
+ "opt_planet_other_star.voc": [
+  "een planeet rond een andere ster",
+  "een planeet",
+  "planeet"
+ ],
+ "opt_new_star.voc": [
+  "een nieuwe ster",
+  "nieuwe ster"
+ ],
+ "opt_star_dims.voc": [
+  "zwakker",
+  "de ster wordt zwakker"
+ ],
+ "opt_photo_easy.voc": [
+  "een foto",
+  "foto"
+ ],
+ "opt_ra_dec.voc": [
+  "rechte klimming",
+  "declinatie",
+  "rechte klimming en declinatie"
+ ],
+ "opt_street_address.voc": [
+  "de richting vanaf je huis",
+  "richting",
+  "huis"
+ ],
+ "opt_ten_degrees.voc": [
+  "tien graden",
+  "10 graden",
+  "tien"
+ ],
+ "opt_one_degree.voc": [
+  "één graad",
+  "een graad",
+  "1 graad"
+ ],
+ "opt_calculates.voc": [
+  "je rekent het uit",
+  "uitrekenen",
+  "rekent",
+  "banen"
+ ],
+ "opt_internet.voc": [
+  "internet",
+  "het internet"
+ ],
+ "opt_arcminute.voc": [
+  "een boogminuut",
+  "boogminuut",
+  "heel precies",
+  "veel beter"
+ ],
+ "opt_rough.voc": [
+  "ongeveer",
+  "maar ongeveer"
+ ],
+ "opt_fewer.voc": [
+  "minder"
+ ],
+ "opt_more.voc": [
+  "meer"
+ ],
+ "opt_twenty_minutes.voc": [
+  "twintig minuten",
+  "20 minuten",
+  "minuten"
+ ],
+ "opt_myth.voc": [
+  "fabel",
+  "een fabel",
+  "mythe",
+  "niet waar"
+ ],
+ "opt_fact.voc": [
+  "feit",
+  "een feit",
+  "waar",
+  "het is waar"
+ ],
+ "sign.intent": [
+  "wat is mijn sterrenteken",
+  "welk sterrenteken is het nu",
+  "waar staat de zon tussen de sterren",
+  "in welk sterrenbeeld staat de zon",
+  "vertel over de sterrentekens",
+  "welk teken is het nu"
+ ],
+ "find.intent": [
+  "wat kan ik vanavond aan de hemel vinden",
+  "laten we naar buiten gaan en iets aan de hemel zoeken",
+  "help me iets aan de hemel te vinden",
+  "waar moet ik vanavond naar kijken",
+  "laten we naar de sterren kijken"
+ ]
+})
+
+# every way of asking for the star sign is also heard as the question
+F["q_sun_sign.voc"] = list(dict.fromkeys(F["q_sun_sign.voc"] + F["sign.intent"]))
+# horoscopes are the horoscope skill's – the star sign question never takes them
+F["q_sun_sign.voc"] = [x for x in F["q_sun_sign.voc"] if "horo" not in x]

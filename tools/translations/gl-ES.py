@@ -754,3 +754,416 @@ F.update({
 })
 
 PANEL["space.intro"] = "O ceo onde estás. Pregunta «que podo ver no ceo esta noite?», «a que hora se pon o sol?», «cando hai lúa chea?», «podo ver Xúpiter esta noite?», «cando hai estrelas fugaces?» ou «cando é a próxima eclipse?». Todo se calcula neste dispositivo para o seu lugar e a hora de agora – non se descarga nada de internet. Di «ensíname o mapa do ceo» para ver o ceo que tes enriba, e «ensíname sobre o espazo» para leccións e pequenas adiviñas sobre o día e a noite, a Lúa, os planetas, as estrelas e o grande que é todo."
+
+
+# Milestone 4: levels 3 and 4, star signs, myth or fact, find it tonight – machine translated from English, not reviewed
+TJ.update({
+ "title_sign": "O sol e os signos do zodíaco",
+ "sign_sun_in": "Hoxe a constelación que hai detrás do sol é {con}.",
+ "sign_same": "Ese é tamén o signo do calendario agora mesmo: {con}.",
+ "sign_calendar": "Pero o signo do calendario agora mesmo é {con}.",
+ "sign_why": "Non coinciden porque o eixe da Terra bambea amodo, coma unha buxaina. Desde que os signos recibiron o nome hai máis de 2000 anos, o ceo desprazouse case un signo enteiro.",
+ "sign_oph": "Ofiuco nin sequera é un dos doce signos, aínda que o sol pasa por ela cada ano a finais de novembro e en decembro.",
+ "sign_astrology": "Os horóscopos baséanse nos signos do zodíaco. É unha tradición antiga que moita xente coñece e goza, pero non é ciencia: as estrelas non deciden quen es nin o que che vai pasar.",
+ "title_find": "Atópao no ceo",
+ "find_intro_now": "Imos saír a buscar algo no ceo agora mesmo.",
+ "find_intro_later": "Esta noite ás {time}, cando sexa de noite, podes saír a buscar isto.",
+ "find_eyes": "Ponte nun sitio escuro, lonxe das luces, e deixa que os ollos se afagan á escuridade uns minutos.",
+ "find_nothing": "Esta noite non hai moito fácil de atopar. Proba outra noite – e pregúntame que hai no ceo.",
+ "find_moon": "Primeiro a Lúa: mira {height} {dir}.",
+ "find_planet": "Despois {planet}: un punto brillante que non escintila, {height} {dir}.",
+ "find_figure": "E despois {con}: mira {height} {dir}.",
+ "find_found_q": "Atopáchelo?",
+ "find_yes": "Moi ben!",
+ "find_hint_moon": "Quizais estea detrás dunha casa ou dunha árbore. Móvete un pouco ou volve mirar máis tarde esta noite.",
+ "find_hint_planet": "{Planet} brilla máis ca as estrelas do arredor, e a súa luz é tranquila mentres as estrelas escintilan.",
+ "find_hint_figure": "Busca primeiro as estrelas máis brillantes nesa dirección e despois o debuxo entre elas. O mapa do ceo pode axudarte – só pídeme que cho ensine.",
+ "find_done": "Ese é o ceo desta noite. Que o goces!",
+ "topic_star_lives": "a vida das estrelas",
+ "talk_star_lives_1": "As estrelas nacen en nubes enormes de gas e po. Onde a nube é máis densa, a gravidade xúntaa ata que no centro fai tanta calor que a estrela comeza a brillar.",
+ "talk_star_lives_2": "Unha estrela coma o sol brilla uns dez mil millóns de anos. O noso sol vai máis ou menos pola metade.",
+ "talk_star_lives_3": "Ao final, o sol incharase ata ser unha xigante vermella, soltará as capas de fóra e quedará un núcleo pequeno e quente: unha anana branca.",
+ "talk_star_lives_4": "Só as estrelas moito máis pesadas ca o sol rematan nunha explosión enorme, unha supernova – e as máis pesadas de todas deixan un burato negro.",
+ "q_star_born": "Onde nacen as estrelas: {first} ou {second}?",
+ "opt_in_clouds": "en nubes de gas e po",
+ "opt_from_planets": "a partir de planetas",
+ "step_why_star_born": "En nubes de gas e po. A gravidade xunta o gas ata que no centro fai tanta calor e é tan denso que o hidróxeno se funde en helio – e a estrela brilla.",
+ "q_sun_end": "En que se converterá o noso sol ao final de todo: {first} ou {second}?",
+ "opt_white_dwarf": "unha anana branca",
+ "opt_black_hole": "un burato negro",
+ "step_why_sun_end": "Nunha anana branca. O sol é demasiado lixeiro para converterse nun burato negro – cómpre unha estrela moitas veces máis pesada. E non pasará ata dentro duns cinco mil millóns de anos.",
+ "hint_star_lives": "Pensa no que pesa o sol comparado coas estrelas máis grandes.",
+ "close_star_lives_1": "O ferro do teu sangue e o calcio dos teus ósos fabricáronse en estrelas que morreron moito antes de que nacese o sol. Estás feito de po de estrelas.",
+ "topic_galaxies": "as galaxias e os anos luz",
+ "talk_galaxies_1": "O sol é unha estrela entre centos de miles de millóns da nosa galaxia, a Vía Láctea – unha espiral enorme e plana dentro da que vivimos.",
+ "talk_galaxies_2": "Nunha noite escura vela coma unha banda pálida que atravesa o ceo. Esa banda é a luz de miles de millóns de estrelas, demasiado lonxe para velas unha a unha.",
+ "talk_galaxies_3": "Alí fóra, as distancias mídense en anos luz: o que percorre a luz nun ano – case dez billóns de quilómetros.",
+ "talk_galaxies_4": "A galaxia grande máis próxima, Andrómeda, está a dous millóns e medio de anos luz. Desde un sitio escuro podes vela a simple vista coma unha manchiña tenue.",
+ "q_light_year": "Un ano luz é {first} ou {second}?",
+ "opt_a_distance": "unha distancia",
+ "opt_a_time": "un tempo",
+ "step_why_light_year": "Unha distancia – o que percorre a luz nun ano. A palabra ano só di canto tempo viaxou a luz.",
+ "q_milky_way_stars": "Cantas estrelas hai na Vía Láctea: {first} ou {second}?",
+ "opt_hundreds_of_billions": "centos de miles de millóns",
+ "opt_a_few_thousand": "uns poucos miles",
+ "step_why_milky_way_stars": "Centos de miles de millóns. A simple vista podes ver como moito uns miles nunha noite escura – unha parte diminuta.",
+ "hint_galaxies": "Pensa en canto pode chegar a luz en todo un ano.",
+ "close_galaxies_1": "E a Vía Láctea é só unha de quizais dous billóns de galaxias no universo que podemos ver.",
+ "topic_black_holes": "os buratos negros",
+ "talk_black_holes_1": "Un burato negro é un sitio onde hai tanta materia apertada que a gravidade non deixa saír nada – nin sequera a luz.",
+ "talk_black_holes_2": "O bordo do que xa non se pode volver chámase horizonte de eventos. Fóra del, un burato negro atrae coma calquera outra cousa pesada.",
+ "talk_black_holes_3": "En 2019, o Event Horizon Telescope – radiotelescopios de toda a Terra traballando xuntos – amosou a primeira imaxe da sombra dun burato negro: un centro escuro cun anel de gas quente e brillante arredor.",
+ "talk_black_holes_4": "No centro da nosa propia galaxia hai un burato negro catro millóns de veces máis pesado ca o sol. Está moi lonxe, e estamos totalmente a salvo.",
+ "q_bh_light": "Pode saír a luz de dentro dun burato negro: {first} ou {second}?",
+ "step_why_bh_light": "Non. Dentro do horizonte de eventos, ata a luz queda atrapada – por iso é negro.",
+ "q_bh_picture": "Que amosa a famosa imaxe dun burato negro: {first} ou {second}?",
+ "opt_shadow": "a súa sombra escura con gas brillante arredor",
+ "opt_inside": "como é por dentro",
+ "step_why_bh_picture": "A sombra co gas brillante arredor. Ninguén pode ver dentro dun burato negro – non sae nada de luz.",
+ "hint_black_holes": "Que che di a palabra negro sobre a luz?",
+ "close_black_holes_1": "Se cambiásemos o sol por un burato negro que pesase o mesmo, a Terra seguiría xirando arredor del igual – só que estaría escuro e faría frío.",
+ "topic_big_bang": "o Big Bang",
+ "talk_big_bang_1": "Hai uns 13 800 millóns de anos, todo o universo que podemos ver estaba apertado, incriblemente quente e denso. Desde entón expándese e arrefría.",
+ "talk_big_bang_2": "Sabémolo porque as galaxias afastadas se afastan de nós – canto máis lonxe, máis rápido – e porque aínda captamos o débil resplandor do comezo quente, en todo o ceo.",
+ "talk_big_bang_3": "O Big Bang non foi unha explosión nun sitio. É o propio espazo o que se estira, en todas partes á vez.",
+ "q_universe_age": "Cantos anos ten o universo: {first} ou {second}?",
+ "opt_about_14_billion": "uns 14 000 millóns de anos",
+ "opt_about_6000": "uns 6000 anos",
+ "step_why_universe_age": "Uns 13 800 millóns de anos. A Terra ten uns 4500 millóns de anos – un terzo diso.",
+ "q_expanding": "Que é verdade sobre o universo: {first} ou {second}?",
+ "opt_getting_bigger": "estase a facer máis grande",
+ "opt_staying_same": "sempre ten o mesmo tamaño",
+ "step_why_expanding": "Estase a facer máis grande. As galaxias afástanse unhas doutras porque o espazo entre elas se estira.",
+ "hint_big_bang": "Pensa nas galaxias que se afastan de nós.",
+ "close_big_bang_1": "Cando miras Andrómeda, ves luz que saíu de alí hai dous millóns e medio de anos. Mirar lonxe é mirar ao pasado.",
+ "topic_exoplanets": "os planetas doutras estrelas",
+ "talk_exoplanets_1": "Moitas estrelas tamén teñen planetas. Chamámoslles exoplanetas, e xa se atoparon máis de cinco mil.",
+ "talk_exoplanets_2": "Son demasiado pequenos e febles para velos xunto á súa estrela brillante. A maioría atópanse porque a estrela se apaga un chisco cada vez que un planeta pasa por diante, ou porque a estrela bambea un pouco cando o planeta tira dela.",
+ "talk_exoplanets_3": "Algúns quizais estean xusto á distancia boa da súa estrela para que a auga sexa líquida. Se alí vive algo, aínda ninguén o sabe.",
+ "q_exo_what": "Que é un exoplaneta: {first} ou {second}?",
+ "opt_planet_other_star": "un planeta arredor doutra estrela",
+ "opt_new_star": "unha estrela nova",
+ "step_why_exo_what": "Un planeta arredor dunha estrela que non é o sol – exo significa fóra.",
+ "q_exo_found": "Como se atopan a maioría dos exoplanetas: {first} ou {second}?",
+ "opt_star_dims": "a estrela apágase un pouco cando o planeta pasa por diante",
+ "opt_photo_easy": "sácaselle unha foto ao planeta e xa está",
+ "step_why_exo_found": "A estrela apágase un pouco cando o planeta pasa por diante. O propio planeta é demasiado feble para velo xunto á súa estrela.",
+ "hint_exoplanets": "Un planeta é diminuto e escuro ao lado dunha estrela.",
+ "close_exoplanets_1": "Quizais alguén atope sinais de vida nun deles mentres ti vivas.",
+ "topic_star_signs": "os signos do zodíaco",
+ "talk_star_signs_1": "Ao longo do ano, o sol parece moverse amodo entre as estrelas. As constelacións por diante das que pasa forman o zodíaco.",
+ "talk_star_signs_2": "Os doce signos recibiron o nome por elas hai máis de 2000 anos. Pero o eixe da Terra bambea amodo, así que hoxe o sol está case unha constelación máis alá – e ademais pasa por unha décimo terceira, Ofiuco.",
+ "talk_star_signs_3": "A astroloxía di que os signos contan como es e o que vai pasar. É unha tradición antiga, e a moita xente gústalle o seu horóscopo – pero non é ciencia. Cando se puxo a proba, as estrelas non dixeron nada sobre as persoas.",
+ "q_sign_matches": "O teu signo do calendario coincide sempre coa constelación na que estaba o sol cando naciches: {first} ou {second}?",
+ "step_why_sign_matches": "Non – case sempre é a constelación do lado, porque o ceo se desprazou desde que os signos recibiron o nome. Pregúntame «onde está o sol entre as estrelas?» e dígoche a de hoxe.",
+ "q_astrology_science": "A astroloxía é ciencia: {first} ou {second}?",
+ "step_why_astrology_science": "Non. É unha tradición e unha crenza, e podes gozala se queres. Pero nas probas, os signos non puideron dicir nada certo sobre as persoas.",
+ "hint_star_signs": "Pensa no eixe da Terra, que bambea amodo.",
+ "close_star_signs_1": "A astronomía trata de onde están de verdade as estrelas. E iso xa é abondo emocionante.",
+ "topic_sky_coordinates": "orientarse no ceo",
+ "talk_sky_coordinates_1": "Cada estrela ten un enderezo no ceo: ascensión recta e declinación – unha especie de lonxitude e latitude no propio ceo.",
+ "talk_sky_coordinates_2": "Onde a ves desde o teu xardín é, en cambio, altura e dirección: cantos graos sobre o horizonte e cara a que lado. Iso cambia durante a noite mentres xira a Terra.",
+ "talk_sky_coordinates_3": "A túa man é unha regra: un puño co brazo estirado tapa uns dez graos, un dedo máis ou menos un. Desde o horizonte ata xusto enriba da cabeza hai noventa graos.",
+ "talk_sky_coordinates_4": "Cuns prismáticos comézase por unha estrela brillante que coñezas e sáltase de estrela en estrela ata o que buscas. Así se orienta a maioría.",
+ "q_sky_address": "Que usan os astrónomos como enderezo dunha estrela no ceo: {first} ou {second}?",
+ "opt_ra_dec": "ascensión recta e declinación",
+ "opt_street_address": "a dirección desde a túa casa",
+ "step_why_sky_address": "Ascensión recta e declinación. Son as mesmas para unha estrela esteas onde esteas, mentres que a dirección e a altura cambian co lugar e a hora.",
+ "q_fist_degrees": "Canto ceo tapa un puño co brazo estirado: {first} ou {second}?",
+ "opt_ten_degrees": "uns dez graos",
+ "opt_one_degree": "máis ou menos un grao",
+ "step_why_fist_degrees": "Uns dez graos. Un dedo é máis ou menos un grao – o dobre de ancho ca a lúa chea.",
+ "hint_sky_coordinates": "Estira o brazo e mira.",
+ "close_sky_coordinates_1": "A próxima vez que che diga que algo está a media altura, son uns catro ou cinco puños sobre o horizonte.",
+ "topic_how_computed": "como calculo o ceo",
+ "talk_how_computed_1": "Non busco nada en internet. Calculo o ceo aquí, no aparello, cunha pequena biblioteca que se chama Astronomy Engine.",
+ "talk_how_computed_2": "Coñece as órbitas dos planetas como longas series de números que calcularon os astrónomos – modelos como VSOP87 – e suma onde está cada planeta no momento en que preguntas.",
+ "talk_how_computed_3": "Despois calculo onde o verías desde o teu sitio: o xiro da Terra, a súa inclinación, mesmo como o aire dobra a luz preto do horizonte.",
+ "talk_how_computed_4": "As estrelas veñen do Yale Bright Star Catalogue, e as constelacións debuxámolas nós.",
+ "q_where_from": "Como sei onde están os planetas: {first} ou {second}?",
+ "opt_calculates": "calcúloo a partir das súas órbitas",
+ "opt_internet": "pregúntollo a internet",
+ "step_why_where_from": "Calcúloo a partir das súas órbitas, aquí mesmo. Por iso funciona sen internet, e nada sobre onde estás sae do aparello.",
+ "q_how_exact": "Que precisión ten: {first} ou {second}?",
+ "opt_arcminute": "máis ou menos un minuto de arco – moito mellor do que ve o ollo",
+ "opt_rough": "só aproximada – máis ou menos un punto cardinal enteiro",
+ "step_why_how_exact": "Máis ou menos un minuto de arco – a trixésima parte do ancho da Lúa. Arredondo cando cho digo, porque «baixo ao suroeste» é máis doado de usar fóra.",
+ "hint_how_computed": "Pensa no que pasa cando non hai internet.",
+ "close_how_computed_1": "Ese mesmo tipo de cálculo manda sondas a Marte e predí eclipses con centos de anos de antelación.",
+ "topic_light_pollution": "a contaminación lumínica e o ceo escuro",
+ "talk_light_pollution_1": "Nunha cidade, as farolas e os letreiros luminosos fan brillar o ceo, e a maioría das estrelas desaparecen.",
+ "talk_light_pollution_2": "Baixo un ceo de verdade escuro podes ver uns miles de estrelas e a Vía Láctea. Nunha gran cidade, quizais unhas poucas ducias.",
+ "talk_light_pollution_3": "Os ollos tamén precisan tempo: tardan uns vinte minutos ás escuras en ver as estrelas febles. Unha ollada a un móbil brillante e volves comezar – a luz vermella é máis suave para eles.",
+ "q_stars_city": "Nunha cidade vense {first} ou {second} estrelas?",
+ "opt_fewer": "menos",
+ "opt_more": "máis",
+ "step_why_stars_city": "Menos. A luz da cidade ilumina o aire, e as estrelas febles afogan nela.",
+ "q_dark_eyes": "Canto tardan os ollos en afacerse á escuridade: {first} ou {second}?",
+ "opt_twenty_minutes": "uns vinte minutos",
+ "step_why_dark_eyes": "Uns vinte minutos – e seguen mellorando un pouco durante máis tempo.",
+ "hint_light_pollution": "Pensa nunha noite no campo e noutra na cidade.",
+ "close_light_pollution_1": "Paga a pena coidar un ceo escuro: polas estrelas e polos animais que precisan a noite.",
+ "topic_myth_fact": "mito ou realidade",
+ "talk_myth_fact_1": "Dinse moitas cousas sobre o espazo. Algunhas son verdade, e outras son mitos.",
+ "talk_myth_fact_2": "Eu digo algo, e ti dime: mito ou realidade?",
+ "opt_myth": "mito",
+ "opt_fact": "realidade",
+ "hint_myth_fact": "Pensa se de verdade pode ser así.",
+ "q_myth_dark_side": "A Lúa ten unha cara escura que nunca recibe luz do sol. {first} ou {second}?",
+ "step_why_myth_dark_side": "Mito. A Lúa ten unha cara que nunca vemos desde a Terra, pero recibe tanta luz do sol coma a outra.",
+ "q_myth_great_wall": "A Gran Muralla Chinesa vese desde a Lúa. {first} ou {second}?",
+ "step_why_myth_great_wall": "Mito. A muralla é longa, pero moi estreita. Mesmo desde a estación espacial aos astronautas cústalles vela – e a Lúa está mil veces máis lonxe.",
+ "q_myth_seasons_distance": "É verán porque a Terra está máis preto do sol. {first} ou {second}?",
+ "step_why_myth_seasons_distance": "Mito. É porque a Terra está inclinada. De feito, a Terra está máis preto do sol a principios de xaneiro.",
+ "q_myth_sun_star": "O sol é unha estrela. {first} ou {second}?",
+ "step_why_myth_sun_star": "Realidade. O sol é unha estrela normal e corrente – só parece moito máis grande porque está moi preto.",
+ "q_myth_same_face": "A Lúa ensínanos sempre a mesma cara. {first} ou {second}?",
+ "step_why_myth_same_face": "Realidade. A Lúa dá unha volta sobre si mesma por cada volta que lle dá á Terra, así que sempre nos mira a mesma cara.",
+ "q_myth_space_silent": "No espazo non hai son. {first} ou {second}?",
+ "step_why_myth_space_silent": "Realidade. O son precisa aire ou algo polo que viaxar, e o espazo está case baleiro. As explosións das películas engádense para darlle emoción.",
+ "q_myth_sign_personality": "O teu signo do zodíaco decide como es. {first} ou {second}?",
+ "step_why_myth_sign_personality": "Mito. A moita xente gústanlle os horóscopos, pero cando se puxo a proba, os signos non din nada de como son as persoas.",
+ "q_myth_black_hole_vacuum": "Os buratos negros tragan todo o que teñen arredor coma un aspirador. {first} ou {second}?",
+ "step_why_myth_black_hole_vacuum": "Mito. Lonxe dun burato negro, atrae igual ca unha estrela que pese o mesmo. As cousas poden xirar arredor del sen problema – hai que achegarse moitísimo para caer dentro.",
+ "q_myth_twinkle_air": "As estrelas escintilan por culpa do aire. {first} ou {second}?",
+ "step_why_myth_twinkle_air": "Realidade. O aire que temos enriba móvese todo o tempo e dobra un pouco a luz das estrelas. Vistas desde o espazo, as estrelas non escintilan.",
+ "q_myth_venus_hotter": "Venus está máis quente ca Mercurio, aínda que Mercurio está máis preto do sol. {first} ou {second}?",
+ "step_why_myth_venus_hotter": "Realidade. O aire mesto de dióxido de carbono de Venus garda a calor – alí fai máis de 460 graos, de día e de noite.",
+ "q_myth_north_star_brightest": "A estrela Polar é a estrela máis brillante do ceo. {first} ou {second}?",
+ "step_why_myth_north_star_brightest": "Mito. A Polar ten un brillo bastante normal. É famosa porque fica quieta no norte, non porque brille máis – esa é Sirio.",
+ "q_myth_old_light": "Cando miras unha estrela, vela como era hai moito tempo. {first} ou {second}?",
+ "step_why_myth_old_light": "Realidade. A luz viaxou durante anos, ás veces miles de anos. Estás a mirar ao pasado.",
+ "close_myth_fact_1": "Ben pensado! Sempre paga a pena preguntar: como o sabemos?"
+})
+F.update({
+ "q_sun_sign.voc": [
+  "signo do zodíaco",
+  "o meu signo",
+  "zodíaco",
+  "onde está o sol entre as estrelas",
+  "en que constelación está o sol",
+  "horóscopo"
+ ],
+ "topic_star_lives.voc": [
+  "a vida das estrelas",
+  "vida das estrelas",
+  "como nacen as estrelas",
+  "supernovas",
+  "ananas brancas"
+ ],
+ "topic_galaxies.voc": [
+  "as galaxias e os anos luz",
+  "as galaxias",
+  "galaxias",
+  "a vía láctea",
+  "anos luz",
+  "andrómeda"
+ ],
+ "topic_black_holes.voc": [
+  "os buratos negros",
+  "buratos negros",
+  "burato negro"
+ ],
+ "topic_big_bang.voc": [
+  "o big bang",
+  "big bang",
+  "o universo"
+ ],
+ "topic_exoplanets.voc": [
+  "os planetas doutras estrelas",
+  "exoplanetas",
+  "exoplaneta",
+  "vida no espazo"
+ ],
+ "topic_star_signs.voc": [
+  "os signos do zodíaco",
+  "signos do zodíaco",
+  "zodíaco",
+  "astroloxía",
+  "horóscopos"
+ ],
+ "topic_sky_coordinates.voc": [
+  "orientarse no ceo",
+  "coordenadas",
+  "prismáticos",
+  "telescopio"
+ ],
+ "topic_how_computed.voc": [
+  "como calculas o ceo",
+  "como calculas",
+  "astronomy engine"
+ ],
+ "topic_light_pollution.voc": [
+  "a contaminación lumínica",
+  "contaminación lumínica",
+  "ceo escuro"
+ ],
+ "topic_myth_fact.voc": [
+  "mito ou realidade",
+  "os mitos",
+  "mitos",
+  "mito"
+ ],
+ "opt_in_clouds.voc": [
+  "en nubes",
+  "nubes",
+  "gas e po"
+ ],
+ "opt_from_planets.voc": [
+  "a partir de planetas",
+  "planetas"
+ ],
+ "opt_white_dwarf.voc": [
+  "unha anana branca",
+  "anana branca"
+ ],
+ "opt_black_hole.voc": [
+  "un burato negro",
+  "burato negro"
+ ],
+ "opt_a_distance.voc": [
+  "unha distancia",
+  "distancia"
+ ],
+ "opt_a_time.voc": [
+  "un tempo",
+  "tempo"
+ ],
+ "opt_hundreds_of_billions.voc": [
+  "centos de miles de millóns",
+  "miles de millóns"
+ ],
+ "opt_a_few_thousand.voc": [
+  "uns poucos miles",
+  "poucos miles"
+ ],
+ "opt_shadow.voc": [
+  "a súa sombra",
+  "a sombra",
+  "sombra",
+  "gas brillante"
+ ],
+ "opt_inside.voc": [
+  "por dentro",
+  "dentro"
+ ],
+ "opt_about_14_billion.voc": [
+  "14 000 millóns",
+  "catorce mil millóns",
+  "millóns de anos"
+ ],
+ "opt_about_6000.voc": [
+  "6000",
+  "seis mil",
+  "6000 anos"
+ ],
+ "opt_getting_bigger.voc": [
+  "máis grande",
+  "faise máis grande",
+  "expándese"
+ ],
+ "opt_staying_same.voc": [
+  "o mesmo tamaño",
+  "mesmo tamaño"
+ ],
+ "opt_planet_other_star.voc": [
+  "un planeta arredor doutra estrela",
+  "un planeta",
+  "planeta"
+ ],
+ "opt_new_star.voc": [
+  "unha estrela nova",
+  "estrela nova"
+ ],
+ "opt_star_dims.voc": [
+  "apágase",
+  "a estrela apágase",
+  "menos brillante"
+ ],
+ "opt_photo_easy.voc": [
+  "unha foto",
+  "foto"
+ ],
+ "opt_ra_dec.voc": [
+  "ascensión recta",
+  "declinación",
+  "ascensión recta e declinación"
+ ],
+ "opt_street_address.voc": [
+  "a dirección desde a túa casa",
+  "dirección",
+  "casa"
+ ],
+ "opt_ten_degrees.voc": [
+  "dez graos",
+  "10 graos",
+  "dez"
+ ],
+ "opt_one_degree.voc": [
+  "un grao",
+  "1 grao"
+ ],
+ "opt_calculates.voc": [
+  "calcúlalo",
+  "calculas",
+  "calcular",
+  "órbitas"
+ ],
+ "opt_internet.voc": [
+  "internet",
+  "pregúntaslle a internet"
+ ],
+ "opt_arcminute.voc": [
+  "un minuto de arco",
+  "minuto de arco",
+  "moi preciso",
+  "moito mellor"
+ ],
+ "opt_rough.voc": [
+  "aproximada",
+  "só aproximada"
+ ],
+ "opt_fewer.voc": [
+  "menos"
+ ],
+ "opt_more.voc": [
+  "máis"
+ ],
+ "opt_twenty_minutes.voc": [
+  "vinte minutos",
+  "20 minutos",
+  "minutos"
+ ],
+ "opt_myth.voc": [
+  "mito",
+  "un mito",
+  "falso",
+  "non é verdade"
+ ],
+ "opt_fact.voc": [
+  "realidade",
+  "verdade",
+  "é verdade",
+  "un feito"
+ ],
+ "sign.intent": [
+  "cal é o meu signo do zodíaco",
+  "que signo é agora",
+  "onde está o sol entre as estrelas",
+  "en que constelación está o sol",
+  "fálame dos signos do zodíaco",
+  "que signo do zodíaco toca agora"
+ ],
+ "find.intent": [
+  "que podo atopar no ceo esta noite",
+  "imos saír a buscar algo no ceo",
+  "axúdame a atopar algo no ceo",
+  "que teño que buscar esta noite",
+  "imos ver as estrelas"
+ ]
+})
+
+# every way of asking for the star sign is also heard as the question
+F["q_sun_sign.voc"] = list(dict.fromkeys(F["q_sun_sign.voc"] + F["sign.intent"]))
+# horoscopes are the horoscope skill's – the star sign question never takes them
+F["q_sun_sign.voc"] = [x for x in F["q_sun_sign.voc"] if "horo" not in x]

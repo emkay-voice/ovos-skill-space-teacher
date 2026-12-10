@@ -1,6 +1,9 @@
 {"utterance": "quando é o próximo eclipse", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "quando é o próximo eclipse do sol", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
 {"utterance": "quando é o próximo eclipse da lua", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "o que posso encontrar no céu esta noite", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "vamos lá fora encontrar alguma coisa no céu", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "ajuda-me a encontrar alguma coisa no céu", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
 {"utterance": "ensina-me sobre o espaço", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "ensina-me astronomia", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
 {"utterance": "começa o professor do espaço", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
@@ -18,6 +21,9 @@
 {"utterance": "posso ver júpiter esta noite", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "planets.intent", "machine_generated": true}
 {"utterance": "o que vimos com o professor do espaço", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
 {"utterance": "o que aprendi sobre o espaço", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "qual é o meu signo", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sign.intent", "machine_generated": true}
+{"utterance": "que signo é agora", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sign.intent", "machine_generated": true}
+{"utterance": "onde está o sol entre as estrelas", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sign.intent", "machine_generated": true}
 {"utterance": "a que horas se põe o sol", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
 {"utterance": "a que horas nasce o sol", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}
 {"utterance": "quando é o pôr do sol", "lang": "pt-PT", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "sun.intent", "machine_generated": true}

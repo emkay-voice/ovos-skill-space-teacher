@@ -8,7 +8,7 @@ Rumlæreren er en af Emkays lærere. Den er bygget på ovos-teacher-core og
 virker på enhver OpenVoiceOS. Den skal ikke stille mange skoleopgaver. Den
 skal fortælle om himlen – og især om *din* himmel, i aften, dér hvor du bor.
 
-## Hvad den kan nu (milepæl 1–3)
+## Hvad den kan nu (milepæl 1–4)
 
 - **"Hvad kan jeg se på himlen i aften?"** – hvornår det bliver mørkt, månens
   fase, og om Månen er oppe, hvilke planeter man kan se med det blotte øje
@@ -49,14 +49,40 @@ eleven ikke har hørt.
   og hvor gammel man ville være på Mars. Plus legen **"Hvilken planet?"**: et
   spor – rust, ringe, den varmeste, den der ligger på siden – og tre planeter
   at vælge imellem.
+- **Niveau 3 – universet** (fra 13 år): stjernernes liv, galakser og lysår,
+  sorte huller og billedet fra Event Horizon Telescope, Big Bang, planeter om
+  andre stjerner og stjernetegn.
+- **Niveau 4 – for voksne og nysgerrige:** at finde vej på himlen
+  (rektascension og deklination, knytnæven som lineal, at hoppe fra stjerne
+  til stjerne med kikkert), hvordan læreren regner himlen ud, lysforurening og
+  mørk himmel.
+- **"Myte eller fakta?"** fra niveau 2: noget, man tit hører – "Månen har en
+  mørk side", "sorte huller suger alt ind" – og om det passer.
 
 Svarene i lektionerne skal gennemses som alt andet: de står alle på
 gennemsynsarket.
 
+## Stjernetegn
+
+"Hvad er mit stjernetegn?" eller "hvor står Solen blandt stjernerne?" siger,
+hvilket stjernebillede Solen virkelig står i i dag, og hvilket tegn
+kalenderen siger. De er gledet næsten et helt tegn fra hinanden, fordi Jordens
+akse langsomt slingrer (præcession), og Solen går også gennem Slangebæreren,
+som ikke er et af de tolv. Svaret slutter altid ens: horoskoper er en gammel
+tradition, som mange hygger sig med, men ikke videnskab – stjernerne
+bestemmer ikke, hvem du er. Det bliver sagt venligt og gør aldrig grin med
+nogen.
+
+## Gå ud og find det
+
+"Hvad kan jeg finde på himlen i aften?" vælger op til tre ting, der er oppe,
+når det er mørkt – Månen, den klareste planet, et let stjernebillede – siger,
+hvor man skal kigge, spørger "fandt du den?" og giver et tip, hvis ikke.
+
 ## Hvad der kommer
 
-4. Niveau 3 og 4 (universet, sorte huller, for voksne og nysgerrige),
-   stjernetegn, billeder fra NASA og stjernehimlen som rolig skærm.
+4. Billeder fra NASA (krediteret, uden logoer) og stjernehimlen som rolig
+   skærm.
 5. Den Internationale Rumstation (valgfri, kræver netværk).
 
 ## Hvad den ikke er

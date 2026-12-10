@@ -758,3 +758,411 @@ F.update({
 })
 
 PANEL["space.intro"] = "Himmelen der du er. Spør «hva kan jeg se på himmelen i kveld?», «når går solen ned?», «når er det fullmåne?», «kan jeg se Jupiter i kveld?», «når er det stjerneskudd?» eller «når er neste formørkelse?». Alt regnes ut på denne enheten for dens sted og tiden akkurat nå – ingenting hentes fra internett. Si «vis meg stjernekartet» for å se himmelen over deg, og «lær meg om verdensrommet» for leksjoner og små gjettelekar om dag og natt, månen, planetene, stjernene og hvor stort alt er."
+
+
+# Milestone 4: levels 3 and 4, star signs, myth or fact, find it tonight – machine translated from English, not reviewed
+TJ.update({
+ "title_sign": "Solen og stjernetegnene",
+ "sign_sun_in": "I dag står solen foran {con}.",
+ "sign_same": "Det er også kalenderens stjernetegn akkurat nå: {con}.",
+ "sign_calendar": "Kalenderens stjernetegn er nå {con}.",
+ "sign_why": "De stemmer ikke overens, fordi jordaksen sakte slingrer som en snurrebass. Siden stjernetegnene fikk navnene sine for over 2000 år siden, har himmelen gledet nesten et helt tegn.",
+ "sign_oph": "Slangebæreren er ikke engang et av de tolv stjernetegnene, selv om solen går gjennom den hvert år i slutten av november og i desember.",
+ "sign_astrology": "Horoskoper bygger på stjernetegnene. Det er en gammel tradisjon som mange kjenner og koser seg med, men det er ikke vitenskap: stjernene bestemmer ikke hvem du er eller hva som skjer med deg.",
+ "title_find": "Finn det på himmelen",
+ "find_intro_now": "La oss gå ut og finne noe på himmelen akkurat nå.",
+ "find_intro_later": "I kveld klokka {time}, når det er mørkt, kan du gå ut og finne disse.",
+ "find_eyes": "Still deg et mørkt sted, bort fra lamper, og gi øynene noen minutter til å venne seg til mørket.",
+ "find_nothing": "Det er ikke mye som er lett å finne i kveld. Prøv en annen kveld – og spør meg hva som er på himmelen.",
+ "find_moon": "Først månen: se {height} mot {dir}.",
+ "find_planet": "Så {planet}: et klart punkt som ikke blinker, {height} mot {dir}.",
+ "find_figure": "Og så {con}: se {height} mot {dir}.",
+ "find_found_q": "Fant du den?",
+ "find_yes": "Bra jobbet!",
+ "find_hint_moon": "Den er kanskje bak et hus eller et tre. Prøv å flytte deg litt, eller se igjen senere i kveld.",
+ "find_hint_planet": "{Planet} er klarere enn stjernene rundt, og lyset er rolig mens stjernene blinker.",
+ "find_hint_figure": "Se først etter de klareste stjernene i den retningen og så etter mønsteret mellom dem. Stjernekartet kan hjelpe – be meg bare vise det.",
+ "find_done": "Det var kveldens himmel. Kos deg der ute!",
+ "topic_star_lives": "stjernenes liv",
+ "talk_star_lives_1": "Stjerner blir født i kjempestore skyer av gass og støv. Der skyen er tettest, trekker tyngdekraften den sammen til det er så varmt i midten at stjernen begynner å lyse.",
+ "talk_star_lives_2": "En stjerne som solen lyser i omtrent ti milliarder år. Vår sol er omtrent halvveis.",
+ "talk_star_lives_3": "Til slutt sveller solen opp til en rød kjempe, kaster av seg de ytterste lagene og etterlater en liten, varm kjerne: en hvit dverg.",
+ "talk_star_lives_4": "Bare stjerner som er mye tyngre enn solen, ender i en kjempeeksplosjon, en supernova – og de aller tyngste etterlater et svart hull.",
+ "q_star_born": "Hvor blir stjerner født: {first} eller {second}?",
+ "opt_in_clouds": "i skyer av gass og støv",
+ "opt_from_planets": "ut av planeter",
+ "step_why_star_born": "I skyer av gass og støv. Tyngdekraften trekker gassen sammen til det i midten er så varmt og tett at hydrogen begynner å smelte sammen til helium – og stjernen lyser.",
+ "q_sun_end": "Hva blir solen vår til helt til slutt: {first} eller {second}?",
+ "opt_white_dwarf": "en hvit dverg",
+ "opt_black_hole": "et svart hull",
+ "step_why_sun_end": "En hvit dverg. Solen er altfor lett til å bli et svart hull – det krever en stjerne som er mange ganger tyngre. Og det skjer først om omtrent fem milliarder år.",
+ "hint_star_lives": "Tenk på hvor tung solen er sammenlignet med de største stjernene.",
+ "close_star_lives_1": "Jernet i blodet ditt og kalsiumet i knoklene dine ble laget i stjerner som døde lenge før solen ble født. Du er laget av stjernestøv.",
+ "topic_galaxies": "galakser og lysår",
+ "talk_galaxies_1": "Solen er én av flere hundre milliarder stjerner i galaksen vår, Melkeveien – en kjempestor, flat spiral som vi bor inni.",
+ "talk_galaxies_2": "En mørk natt kan du se den som et blekt bånd over himmelen. Båndet er lyset fra milliarder av stjerner, altfor langt unna til å se hver for seg.",
+ "talk_galaxies_3": "Avstander der ute måles i lysår: hvor langt lyset kommer på et år – nesten ti billioner kilometer.",
+ "talk_galaxies_4": "Den nærmeste store galaksen, Andromeda, er to og en halv million lysår unna. Fra et mørkt sted kan du se den med det blotte øye som en svak liten flekk.",
+ "q_light_year": "Er et lysår {first} eller {second}?",
+ "opt_a_distance": "en avstand",
+ "opt_a_time": "en tid",
+ "step_why_light_year": "En avstand – hvor langt lyset kommer på ett år. Ordet år er der bare for å si hvor lenge lyset har reist.",
+ "q_milky_way_stars": "Hvor mange stjerner er det i Melkeveien: {first} eller {second}?",
+ "opt_hundreds_of_billions": "flere hundre milliarder",
+ "opt_a_few_thousand": "et par tusen",
+ "step_why_milky_way_stars": "Flere hundre milliarder. Med det blotte øye kan du høyst se et par tusen en mørk natt – en bitteliten del av dem.",
+ "hint_galaxies": "Tenk på hvor langt lyset kan komme på et helt år.",
+ "close_galaxies_1": "Og Melkeveien er bare én av kanskje to billioner galakser i det universet vi kan se.",
+ "topic_black_holes": "svarte hull",
+ "talk_black_holes_1": "Et svart hull er et sted der så mye stoff er presset sammen at tyngdekraften ikke slipper noe ut – ikke engang lys.",
+ "talk_black_holes_2": "Kanten man ikke kan komme tilbake fra, heter hendelseshorisonten. Utenfor den trekker et svart hull akkurat som alt annet som er tungt.",
+ "talk_black_holes_3": "I 2019 viste Event Horizon Telescope – radioteleskoper over hele jorden som jobber sammen – det første bildet av skyggen til et svart hull: en mørk midte med en glødende ring av varm gass rundt.",
+ "talk_black_holes_4": "Midt i vår egen galakse er det et svart hull som er fire millioner ganger tyngre enn solen. Det er langt unna, og vi er helt trygge.",
+ "q_bh_light": "Kan lys slippe ut fra innsiden av et svart hull: {first} eller {second}?",
+ "step_why_bh_light": "Nei. Innenfor hendelseshorisonten blir til og med lyset holdt tilbake – derfor er det svart.",
+ "q_bh_picture": "Hva viser det berømte bildet av et svart hull: {first} eller {second}?",
+ "opt_shadow": "den mørke skyggen med glødende gass rundt",
+ "opt_inside": "hvordan det ser ut inni",
+ "step_why_bh_picture": "Skyggen med den glødende gassen rundt. Ingen kan se inn i et svart hull – det kommer ikke noe lys ut av det.",
+ "hint_black_holes": "Hva sier ordet svart om lyset?",
+ "close_black_holes_1": "Hvis solen ble byttet ut med et svart hull som veier det samme, ville jorden fortsatt gått rundt det på samme måte – det ville bare vært mørkt og kaldt.",
+ "topic_big_bang": "big bang",
+ "talk_big_bang_1": "For omtrent 13,8 milliarder år siden var hele det universet vi kan se, presset sammen, utrolig varmt og tett. Siden har det utvidet seg og blitt kaldere.",
+ "talk_big_bang_2": "Det vet vi fordi fjerne galakser beveger seg bort fra oss – jo lenger unna, jo fortere – og fordi vi fortsatt kan fange opp den svake ettergløden fra den varme begynnelsen, overalt på himmelen.",
+ "talk_big_bang_3": "Big bang var ikke en eksplosjon på ett sted. Det er selve rommet som strekker seg, overalt på en gang.",
+ "q_universe_age": "Hvor gammelt er universet: {first} eller {second}?",
+ "opt_about_14_billion": "omtrent 14 milliarder år",
+ "opt_about_6000": "omtrent 6000 år",
+ "step_why_universe_age": "Omtrent 13,8 milliarder år. Jorden er omtrent 4,5 milliarder år – en tredjedel av det.",
+ "q_expanding": "Hva stemmer om universet: {first} eller {second}?",
+ "opt_getting_bigger": "det blir større",
+ "opt_staying_same": "det er like stort hele tiden",
+ "step_why_expanding": "Det blir større. Galaksene beveger seg bort fra hverandre fordi rommet mellom dem strekker seg.",
+ "hint_big_bang": "Tenk på galaksene som beveger seg bort fra oss.",
+ "close_big_bang_1": "Når du ser på Andromeda, ser du lys som forlot den for to og en halv million år siden. Å se langt ut er å se tilbake i tid.",
+ "topic_exoplanets": "planeter rundt andre stjerner",
+ "talk_exoplanets_1": "Mange stjerner har også planeter. Vi kaller dem eksoplaneter, og over fem tusen er funnet.",
+ "talk_exoplanets_2": "De er altfor små og svake til å se ved siden av den klare stjernen sin. De fleste blir funnet fordi stjernen blir en bitte liten smule svakere hver gang en planet går foran den, eller fordi stjernen slingrer litt når planeten drar i den.",
+ "talk_exoplanets_3": "Noen er kanskje akkurat i riktig avstand fra stjernen sin til at vann kan være flytende. Om noe lever der, vet ingen ennå.",
+ "q_exo_what": "Hva er en eksoplanet: {first} eller {second}?",
+ "opt_planet_other_star": "en planet rundt en annen stjerne",
+ "opt_new_star": "en ny stjerne",
+ "step_why_exo_what": "En planet rundt en annen stjerne enn solen – ekso betyr utenfor.",
+ "q_exo_found": "Hvordan blir de fleste eksoplaneter funnet: {first} eller {second}?",
+ "opt_star_dims": "stjernen blir litt svakere når planeten går foran",
+ "opt_photo_easy": "man tar bare et bilde av planeten",
+ "step_why_exo_found": "Stjernen blir litt svakere når planeten går foran. Selve planeten er altfor svak til å se ved siden av stjernen sin.",
+ "hint_exoplanets": "En planet er bitteliten og mørk ved siden av en stjerne.",
+ "close_exoplanets_1": "Kanskje finner noen tegn på liv på en av dem mens du lever.",
+ "topic_star_signs": "stjernetegn",
+ "talk_star_signs_1": "Gjennom året ser solen ut til å flytte seg sakte mellom stjernene. Stjernebildene den går foran, er dyrekretsen.",
+ "talk_star_signs_2": "De tolv stjernetegnene fikk navn etter dem for over 2000 år siden. Men jordaksen slingrer sakte, så i dag står solen nesten et helt stjernebilde lenger fram – og den går også gjennom et trettende, Slangebæreren.",
+ "talk_star_signs_3": "Astrologien sier at tegnene forteller hvordan man er og hva som skal skje. Det er en gammel tradisjon, og mange koser seg med horoskopet sitt – men det er ikke vitenskap. Når det har blitt testet, har stjernene ikke fortalt noe om mennesker.",
+ "q_sign_matches": "Passer stjernetegnet ditt i kalenderen alltid med stjernebildet solen sto i da du ble født: {first} eller {second}?",
+ "step_why_sign_matches": "Nei – oftest er det stjernebildet ved siden av, fordi himmelen har gledet siden tegnene fikk navn. Spør meg «hvor står solen blant stjernene?», så sier jeg deg dagens.",
+ "q_astrology_science": "Er astrologi vitenskap: {first} eller {second}?",
+ "step_why_astrology_science": "Nei. Det er en tradisjon og en tro, og du må gjerne kose deg med den. Men i forsøk har stjernetegn ikke kunnet si noe sant om mennesker.",
+ "hint_star_signs": "Tenk på jordaksen som sakte slingrer.",
+ "close_star_signs_1": "Astronomi handler om hvor stjernene virkelig står. Og det er spennende nok.",
+ "topic_sky_coordinates": "å finne fram på himmelen",
+ "talk_sky_coordinates_1": "Hver stjerne har en adresse på himmelen: rektascensjon og deklinasjon – en slags lengde- og breddegrad på selve himmelen.",
+ "talk_sky_coordinates_2": "Der du ser den fra hagen din, er i stedet høyde og retning: hvor mange grader over horisonten, og hvilken vei. Det endrer seg gjennom natten mens jorden snurrer.",
+ "talk_sky_coordinates_3": "Hånden din er en linjal: en knyttneve i strak arm dekker omtrent ti grader, en finger omtrent én. Fra horisonten og rett opp er det nitti grader.",
+ "talk_sky_coordinates_4": "Med en kikkert starter man fra en klar stjerne man kjenner, og hopper fra stjerne til stjerne bort til det man leter etter. Slik finner de fleste fram.",
+ "q_sky_address": "Hva bruker astronomer som en stjernes adresse på himmelen: {first} eller {second}?",
+ "opt_ra_dec": "rektascensjon og deklinasjon",
+ "opt_street_address": "retningen fra huset ditt",
+ "step_why_sky_address": "Rektascensjon og deklinasjon. De er de samme for en stjerne uansett hvor du er, mens retning og høyde endrer seg med stedet og klokka.",
+ "q_fist_degrees": "Hvor mye av himmelen dekker en knyttneve i strak arm: {first} eller {second}?",
+ "opt_ten_degrees": "omtrent ti grader",
+ "opt_one_degree": "omtrent én grad",
+ "step_why_fist_degrees": "Omtrent ti grader. En finger er omtrent én grad – dobbelt så bred som fullmånen.",
+ "hint_sky_coordinates": "Strekk ut armen og se.",
+ "close_sky_coordinates_1": "Neste gang jeg sier at noe står halvveis oppe, er det omtrent fire-fem knyttnever over horisonten.",
+ "topic_how_computed": "hvordan jeg regner ut himmelen",
+ "talk_how_computed_1": "Jeg slår ikke opp noe på internett. Jeg regner ut himmelen her på enheten, med et lite bibliotek som heter Astronomy Engine.",
+ "talk_how_computed_2": "Det kjenner planetenes baner som lange tallrekker som astronomer har regnet ut – modeller som VSOP87 – og legger sammen hvor hver planet er i det øyeblikket du spør.",
+ "talk_how_computed_3": "Så regner jeg om til hvor du ville sett den fra stedet ditt: jordens snurring, hellingen, ja, til og med hvordan lufta bøyer lyset nede ved horisonten.",
+ "talk_how_computed_4": "Stjernene kommer fra Yale Bright Star Catalogue, og stjernebildene har vi tegnet selv.",
+ "q_where_from": "Hvordan vet jeg hvor planetene står: {first} eller {second}?",
+ "opt_calculates": "jeg regner det ut fra banene deres",
+ "opt_internet": "jeg spør internett",
+ "step_why_where_from": "Jeg regner det ut fra banene deres, akkurat her. Derfor virker det uten internett, og ingenting om hvor du er, forlater enheten.",
+ "q_how_exact": "Hvor nøyaktig er det: {first} eller {second}?",
+ "opt_arcminute": "omtrent et bueminutt – mye bedre enn øyet kan se",
+ "opt_rough": "bare omtrent – omtrent et helt verdenshjørne",
+ "step_why_how_exact": "Omtrent et bueminutt – en trettiendedel av månens bredde. Jeg runder av når jeg forteller det, fordi «lavt mot sørvest» er lettere å bruke ute.",
+ "hint_how_computed": "Tenk på hva som skjer når det ikke er internett.",
+ "close_how_computed_1": "Den samme typen regning sender romsonder til Mars og forteller oss om formørkelser hundrevis av år fram i tid.",
+ "topic_light_pollution": "lysforurensning og mørk himmel",
+ "talk_light_pollution_1": "I en by får gatelys og opplyste skilt himmelen til å gløde, og de fleste stjernene forsvinner i det.",
+ "talk_light_pollution_2": "Under en virkelig mørk himmel kan du se et par tusen stjerner og Melkeveien. I en storby kanskje et par dusin.",
+ "talk_light_pollution_3": "Øynene trenger også tid: det tar omtrent tjue minutter i mørket før de ser de svake stjernene. Ett blikk på en lys telefon, og du må begynne på nytt – rødt lys er snillere.",
+ "q_stars_city": "Ser man {first} eller {second} stjerner i en by?",
+ "opt_fewer": "færre",
+ "opt_more": "flere",
+ "step_why_stars_city": "Færre. Lyset fra byen lyser opp lufta, og de svake stjernene drukner i det.",
+ "q_dark_eyes": "Hvor lang tid bruker øynene på å venne seg til mørket: {first} eller {second}?",
+ "opt_twenty_minutes": "omtrent tjue minutter",
+ "step_why_dark_eyes": "Omtrent tjue minutter – og de fortsetter å bli litt bedre enda lenger.",
+ "hint_light_pollution": "Tenk på en natt på landet og en i byen.",
+ "close_light_pollution_1": "En mørk himmel er verdt å ta vare på: for stjernenes skyld og for dyrene som trenger natten.",
+ "topic_myth_fact": "myte eller fakta",
+ "talk_myth_fact_1": "Folk sier mye om verdensrommet. Noe er sant, og noe er myter.",
+ "talk_myth_fact_2": "Jeg sier noe, og så sier du: myte eller fakta?",
+ "opt_myth": "myte",
+ "opt_fact": "fakta",
+ "hint_myth_fact": "Tenk over om det virkelig kan være slik.",
+ "q_myth_dark_side": "Månen har en mørk side som aldri får sollys. {first} eller {second}?",
+ "step_why_myth_dark_side": "Myte. Månen har en bakside vi aldri ser fra jorden, men den får like mye sollys som forsiden.",
+ "q_myth_great_wall": "Man kan se Den kinesiske mur fra månen. {first} eller {second}?",
+ "step_why_myth_great_wall": "Myte. Muren er lang, men veldig smal. Selv fra romstasjonen kan astronautene nesten ikke se den – og månen er tusen ganger lenger unna.",
+ "q_myth_seasons_distance": "Det er sommer fordi jorden er nærmere solen. {first} eller {second}?",
+ "step_why_myth_seasons_distance": "Myte. Det er fordi jorden heller. Jorden er faktisk nærmest solen i begynnelsen av januar.",
+ "q_myth_sun_star": "Solen er en stjerne. {first} eller {second}?",
+ "step_why_myth_sun_star": "Fakta. Solen er en helt vanlig stjerne – den ser bare mye større ut fordi den er så nær.",
+ "q_myth_same_face": "Månen viser oss alltid den samme siden. {first} eller {second}?",
+ "step_why_myth_same_face": "Fakta. Månen snurrer én gang rundt seg selv for hver gang den går rundt jorden, så den samme siden vender alltid mot oss.",
+ "q_myth_space_silent": "Det er ingen lyd i verdensrommet. {first} eller {second}?",
+ "step_why_myth_space_silent": "Fakta. Lyd trenger luft eller noe annet å bevege seg gjennom, og verdensrommet er nesten tomt. Smellene i filmer er lagt på for moro skyld.",
+ "q_myth_sign_personality": "Stjernetegnet ditt bestemmer hvordan du er. {first} eller {second}?",
+ "step_why_myth_sign_personality": "Myte. Mange koser seg med horoskoper, men når det har blitt testet, sier stjernetegn ingenting om hvordan mennesker er.",
+ "q_myth_black_hole_vacuum": "Svarte hull suger inn alt rundt seg som en støvsuger. {first} eller {second}?",
+ "step_why_myth_black_hole_vacuum": "Myte. Langt fra et svart hull trekker det akkurat som en stjerne som veier det samme. Ting kan fint gå rundt det – man må veldig nær for å falle inn.",
+ "q_myth_twinkle_air": "Stjerner blinker på grunn av lufta. {first} eller {second}?",
+ "step_why_myth_twinkle_air": "Fakta. Lufta over oss beveger seg hele tiden og bøyer stjernelyset litt. Sett fra verdensrommet blinker ikke stjernene.",
+ "q_myth_venus_hotter": "Venus er varmere enn Merkur, selv om Merkur er nærmere solen. {first} eller {second}?",
+ "step_why_myth_venus_hotter": "Fakta. Den tykke lufta av karbondioksid på Venus holder på varmen – det er over 460 grader der, dag og natt.",
+ "q_myth_north_star_brightest": "Polarstjernen er den klareste stjernen på himmelen. {first} eller {second}?",
+ "step_why_myth_north_star_brightest": "Myte. Polarstjernen er ganske vanlig å se på. Den er berømt fordi den står stille i nord, ikke fordi den lyser klarest – det gjør Sirius.",
+ "q_myth_old_light": "Når du ser på en stjerne, ser du den slik den så ut for lenge siden. {first} eller {second}?",
+ "step_why_myth_old_light": "Fakta. Lyset har reist i årevis, noen ganger i tusenvis av år. Du ser tilbake i tid.",
+ "close_myth_fact_1": "Godt tenkt! Det er alltid lurt å spørre: hvordan vet vi det?"
+})
+F.update({
+ "q_sun_sign.voc": [
+  "stjernetegn",
+  "stjernetegnet",
+  "dyrekretsen",
+  "hvor står solen blant stjernene",
+  "hvilket stjernebilde står solen i",
+  "horoskop"
+ ],
+ "topic_star_lives.voc": [
+  "stjernenes liv",
+  "hvordan stjerner blir født",
+  "supernovaer",
+  "hvite dverger"
+ ],
+ "topic_galaxies.voc": [
+  "galakser og lysår",
+  "galakser",
+  "melkeveien",
+  "lysår",
+  "andromeda"
+ ],
+ "topic_black_holes.voc": [
+  "svarte hull",
+  "svart hull"
+ ],
+ "topic_big_bang.voc": [
+  "big bang",
+  "universet"
+ ],
+ "topic_exoplanets.voc": [
+  "planeter rundt andre stjerner",
+  "eksoplaneter",
+  "eksoplanet",
+  "liv i verdensrommet"
+ ],
+ "topic_star_signs.voc": [
+  "stjernetegn",
+  "dyrekretsen",
+  "astrologi",
+  "horoskoper"
+ ],
+ "topic_sky_coordinates.voc": [
+  "å finne fram på himmelen",
+  "finne fram på himmelen",
+  "koordinater",
+  "kikkert",
+  "teleskop"
+ ],
+ "topic_how_computed.voc": [
+  "hvordan du regner ut himmelen",
+  "hvordan du regner",
+  "astronomy engine"
+ ],
+ "topic_light_pollution.voc": [
+  "lysforurensning",
+  "mørk himmel"
+ ],
+ "topic_myth_fact.voc": [
+  "myte eller fakta",
+  "myter",
+  "myte"
+ ],
+ "opt_in_clouds.voc": [
+  "i skyer",
+  "skyer",
+  "gass og støv"
+ ],
+ "opt_from_planets.voc": [
+  "ut av planeter",
+  "planeter"
+ ],
+ "opt_white_dwarf.voc": [
+  "en hvit dverg",
+  "hvit dverg"
+ ],
+ "opt_black_hole.voc": [
+  "et svart hull",
+  "svart hull"
+ ],
+ "opt_a_distance.voc": [
+  "en avstand",
+  "avstand"
+ ],
+ "opt_a_time.voc": [
+  "en tid",
+  "tid"
+ ],
+ "opt_hundreds_of_billions.voc": [
+  "flere hundre milliarder",
+  "milliarder"
+ ],
+ "opt_a_few_thousand.voc": [
+  "et par tusen",
+  "tusen"
+ ],
+ "opt_shadow.voc": [
+  "skyggen",
+  "skygge",
+  "glødende gass"
+ ],
+ "opt_inside.voc": [
+  "inni",
+  "hvordan det ser ut inni"
+ ],
+ "opt_about_14_billion.voc": [
+  "14 milliarder",
+  "fjorten milliarder",
+  "milliarder år"
+ ],
+ "opt_about_6000.voc": [
+  "6000",
+  "seks tusen",
+  "6000 år"
+ ],
+ "opt_getting_bigger.voc": [
+  "det blir større",
+  "større",
+  "utvider seg"
+ ],
+ "opt_staying_same.voc": [
+  "like stort",
+  "det er like stort"
+ ],
+ "opt_planet_other_star.voc": [
+  "en planet rundt en annen stjerne",
+  "en planet",
+  "planet"
+ ],
+ "opt_new_star.voc": [
+  "en ny stjerne",
+  "ny stjerne"
+ ],
+ "opt_star_dims.voc": [
+  "svakere",
+  "stjernen blir svakere"
+ ],
+ "opt_photo_easy.voc": [
+  "et bilde",
+  "bilde",
+  "tar et bilde"
+ ],
+ "opt_ra_dec.voc": [
+  "rektascensjon",
+  "deklinasjon",
+  "rektascensjon og deklinasjon"
+ ],
+ "opt_street_address.voc": [
+  "retningen fra huset ditt",
+  "retningen",
+  "huset"
+ ],
+ "opt_ten_degrees.voc": [
+  "ti grader",
+  "10 grader",
+  "ti"
+ ],
+ "opt_one_degree.voc": [
+  "én grad",
+  "en grad",
+  "1 grad"
+ ],
+ "opt_calculates.voc": [
+  "du regner det ut",
+  "regner det ut",
+  "regner",
+  "baner"
+ ],
+ "opt_internet.voc": [
+  "internett",
+  "du spør internett"
+ ],
+ "opt_arcminute.voc": [
+  "et bueminutt",
+  "bueminutt",
+  "veldig nøyaktig",
+  "mye bedre"
+ ],
+ "opt_rough.voc": [
+  "omtrent",
+  "bare omtrent"
+ ],
+ "opt_fewer.voc": [
+  "færre",
+  "mindre"
+ ],
+ "opt_more.voc": [
+  "flere",
+  "mer"
+ ],
+ "opt_twenty_minutes.voc": [
+  "tjue minutter",
+  "20 minutter",
+  "minutter"
+ ],
+ "opt_myth.voc": [
+  "myte",
+  "en myte",
+  "usant",
+  "ikke sant"
+ ],
+ "opt_fact.voc": [
+  "fakta",
+  "sant",
+  "det er sant"
+ ],
+ "sign.intent": [
+  "hva er stjernetegnet mitt",
+  "hvilket stjernetegn er det nå",
+  "hvor står solen blant stjernene",
+  "hvilket stjernebilde står solen i",
+  "fortell om stjernetegnene",
+  "hvilket tegn er det nå"
+ ],
+ "find.intent": [
+  "hva kan jeg finne på himmelen i kveld",
+  "la oss gå ut og finne noe på himmelen",
+  "hjelp meg å finne noe på himmelen",
+  "hva skal jeg se etter i kveld",
+  "la oss se på stjerner"
+ ]
+})
+
+# every way of asking for the star sign is also heard as the question
+F["q_sun_sign.voc"] = list(dict.fromkeys(F["q_sun_sign.voc"] + F["sign.intent"]))
+# horoscopes are the horoscope skill's – the star sign question never takes them
+F["q_sun_sign.voc"] = [x for x in F["q_sun_sign.voc"] if "horo" not in x]

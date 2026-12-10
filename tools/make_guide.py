@@ -32,7 +32,7 @@ CPH = ZoneInfo("Europe/Copenhagen")
 SCENES = [
     ("kvistgaard", dt.datetime(2026, 12, 10, 20, 45, tzinfo=CPH),
      ["q_tonight", "q_sunset", "q_daylength", "q_moon_phase", "q_full_moon", "q_planets", "planet:jupiter",
-      "planet:mercury", "planet:uranus", "q_meteors", "q_eclipse", "q_map"]),
+      "planet:mercury", "planet:uranus", "q_meteors", "q_eclipse", "q_map", "q_sun_sign"]),
     ("kvistgaard", dt.datetime(2027, 6, 21, 23, 0, tzinfo=CPH), ["q_tonight", "q_sunrise"]),
     ("tromso", dt.datetime(2026, 12, 21, 12, 0, tzinfo=ZoneInfo("Europe/Oslo")), ["q_sunrise"]),
     ("none", dt.datetime(2026, 12, 10, 20, 45, tzinfo=CPH), ["q_tonight"]),

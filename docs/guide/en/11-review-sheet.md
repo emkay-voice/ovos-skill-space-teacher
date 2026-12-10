@@ -440,6 +440,182 @@ Every text in Danish and English, one line each. Write your name, your role (ast
 | `step_why_planet_would_float` | Det er Saturn – den er lettere end vand i forhold til sin størrelse. |  |  |
 | `hint_planet_would_float` | Den har store ringe. |  |  |
 | `close_which_planet_1` | Godt gættet! Spørg mig "kan jeg se Jupiter i aften?", så kan du måske se en af dem i virkeligheden. |  |  |
+| `title_sign` | Solen og stjernetegnene |  |  |
+| `sign_sun_in` | I dag står Solen foran {con}. |  |  |
+| `sign_same` | Det er også kalenderens stjernetegn lige nu: {con}. |  |  |
+| `sign_calendar` | Kalenderens stjernetegn er nu {con}. |  |  |
+| `sign_why` | De passer ikke sammen, fordi Jordens akse langsomt slingrer som en snurretop. Siden stjernetegnene fik deres navne for over 2000 år siden, er himlen gledet næsten et helt tegn. |  |  |
+| `sign_oph` | Slangebæreren er ikke engang et af de tolv stjernetegn, selv om Solen går igennem den hvert år sidst i november og i december. |  |  |
+| `sign_astrology` | Horoskoper bygger på stjernetegnene. Det er en gammel tradition, som mange kender og hygger sig med, men det er ikke videnskab: stjernerne bestemmer ikke, hvem du er, eller hvad der sker for dig. |  |  |
+| `title_find` | Find det på himlen |  |  |
+| `find_intro_now` | Lad os gå ud og finde noget på himlen lige nu. |  |  |
+| `find_intro_later` | I aften klokken {time}, når det er mørkt, kan du gå ud og finde de her. |  |  |
+| `find_eyes` | Stil dig et mørkt sted, væk fra lamper, og giv øjnene et par minutter til at vænne sig til mørket. |  |  |
+| `find_nothing` | Der er ikke meget let at finde i aften. Prøv en anden aften – og spørg mig, hvad der er på himlen. |  |  |
+| `find_moon` | Først Månen: kig {height} mod {dir}. |  |  |
+| `find_planet` | Så {planet}: en klar prik, der ikke blinker, {height} mod {dir}. |  |  |
+| `find_figure` | Og så {con}: kig {height} mod {dir}. |  |  |
+| `find_found_q` | Fandt du den? |  |  |
+| `find_yes` | Godt gået! |  |  |
+| `find_hint_moon` | Den er måske bag et hus eller et træ. Prøv at flytte dig lidt, eller kig igen senere i aften. |  |  |
+| `find_hint_planet` | {Planet} er klarere end stjernerne omkring den, og dens lys er roligt, mens stjernerne blinker. |  |  |
+| `find_hint_figure` | Kig først efter de klareste stjerner i den retning og så efter mønstret imellem dem. Stjernekortet kan hjælpe – bed mig bare om at vise det. |  |  |
+| `find_done` | Det var aftenens himmel. God fornøjelse derude! |  |  |
+| `topic_star_lives` | stjernernes liv |  |  |
+| `talk_star_lives_1` | Stjerner bliver født i kæmpestore skyer af gas og støv. Hvor skyen er tættest, trækker tyngdekraften den sammen, til det er så varmt i midten, at stjernen begynder at lyse. |  |  |
+| `talk_star_lives_2` | En stjerne som Solen lyser i omkring ti milliarder år. Vores sol er cirka halvvejs. |  |  |
+| `talk_star_lives_3` | Til sidst svulmer Solen op til en rød kæmpe, kaster sine yderste lag af og efterlader en lille, varm kerne: en hvid dværg. |  |  |
+| `talk_star_lives_4` | Kun stjerner, der er meget tungere end Solen, ender i en kæmpe eksplosion, en supernova – og de allertungeste efterlader et sort hul. |  |  |
+| `q_star_born` | Hvor bliver stjerner født: {first} eller {second}? |  |  |
+| `opt_in_clouds` | i skyer af gas og støv |  |  |
+| `opt_from_planets` | ud af planeter |  |  |
+| `step_why_star_born` | I skyer af gas og støv. Tyngdekraften trækker gassen sammen, til det i midten er så varmt og tæt, at brint begynder at smelte sammen til helium – og stjernen lyser. |  |  |
+| `q_sun_end` | Hvad bliver vores sol til helt til sidst: {first} eller {second}? |  |  |
+| `opt_white_dwarf` | en hvid dværg |  |  |
+| `opt_black_hole` | et sort hul |  |  |
+| `step_why_sun_end` | En hvid dværg. Solen er alt for let til at blive et sort hul – det kræver en stjerne, der er mange gange tungere. Og det sker først om omkring fem milliarder år. |  |  |
+| `hint_star_lives` | Tænk på, hvor tung Solen er i forhold til de største stjerner. |  |  |
+| `close_star_lives_1` | Jernet i dit blod og kalken i dine knogler blev lavet i stjerner, der døde længe før Solen blev født. Du er lavet af stjernestøv. |  |  |
+| `topic_galaxies` | galakser og lysår |  |  |
+| `talk_galaxies_1` | Solen er én af flere hundrede milliarder stjerner i vores galakse, Mælkevejen – en kæmpe, flad spiral, som vi bor inde i. |  |  |
+| `talk_galaxies_2` | En mørk nat kan du se den som et blegt bånd hen over himlen. Båndet er lyset fra milliarder af stjerner, alt for langt væk til at se hver for sig. |  |  |
+| `talk_galaxies_3` | Afstande derude måles i lysår: hvor langt lyset når på et år – næsten ti billioner kilometer. |  |  |
+| `talk_galaxies_4` | Den nærmeste store galakse, Andromeda, er to en halv million lysår væk. Fra et mørkt sted kan du se den med det blotte øje som en svag lille tåge. |  |  |
+| `q_light_year` | Er et lysår {first} eller {second}? |  |  |
+| `opt_a_distance` | en afstand |  |  |
+| `opt_a_time` | en tid |  |  |
+| `step_why_light_year` | En afstand – hvor langt lyset når på ét år. Ordet år er der kun for at sige, hvor længe lyset har rejst. |  |  |
+| `q_milky_way_stars` | Hvor mange stjerner er der i Mælkevejen: {first} eller {second}? |  |  |
+| `opt_hundreds_of_billions` | flere hundrede milliarder |  |  |
+| `opt_a_few_thousand` | et par tusind |  |  |
+| `step_why_milky_way_stars` | Flere hundrede milliarder. Med det blotte øje kan du højst se et par tusind en mørk nat – en lillebitte del af dem. |  |  |
+| `hint_galaxies` | Tænk på, hvor langt lyset kan nå på et helt år. |  |  |
+| `close_galaxies_1` | Og Mælkevejen er bare én af måske to billioner galakser i det univers, vi kan se. |  |  |
+| `topic_black_holes` | sorte huller |  |  |
+| `talk_black_holes_1` | Et sort hul er et sted, hvor så meget stof er presset sammen, at tyngdekraften ikke slipper noget ud – ikke engang lys. |  |  |
+| `talk_black_holes_2` | Kanten, man ikke kan komme tilbage fra, hedder begivenhedshorisonten. Uden for den trækker et sort hul ligesom alt andet, der er tungt. |  |  |
+| `talk_black_holes_3` | I 2019 viste Event Horizon Telescope – radioteleskoper over hele Jorden, der arbejder sammen – det første billede af et sort huls skygge: en mørk midte med en glødende ring af varm gas omkring. |  |  |
+| `talk_black_holes_4` | Midt i vores egen galakse er der et sort hul, der er fire millioner gange tungere end Solen. Det er langt væk, og vi er helt i sikkerhed. |  |  |
+| `q_bh_light` | Kan lys slippe ud inde fra et sort hul: {first} eller {second}? |  |  |
+| `step_why_bh_light` | Nej. Inden for begivenhedshorisonten bliver selv lyset holdt tilbage – derfor er det sort. |  |  |
+| `q_bh_picture` | Hvad viser det berømte billede af et sort hul: {first} eller {second}? |  |  |
+| `opt_shadow` | dets mørke skygge med glødende gas omkring |  |  |
+| `opt_inside` | hvordan der ser ud indeni |  |  |
+| `step_why_bh_picture` | Skyggen med den glødende gas omkring. Ingen kan se ind i et sort hul – der kommer intet lys ud af det. |  |  |
+| `hint_black_holes` | Hvad siger ordet sort om lyset? |  |  |
+| `close_black_holes_1` | Hvis Solen blev byttet ud med et sort hul, der vejer det samme, ville Jorden blive ved med at køre rundt om det på samme måde – det ville bare være mørkt og koldt. |  |  |
+| `topic_big_bang` | Big Bang |  |  |
+| `talk_big_bang_1` | For omkring 13,8 milliarder år siden var hele det univers, vi kan se, presset sammen, utroligt varmt og tæt. Siden har det udvidet sig og er blevet koldere. |  |  |
+| `talk_big_bang_2` | Det ved vi, fordi fjerne galakser bevæger sig væk fra os – jo længere væk, jo hurtigere – og fordi vi stadig kan opfange det svage efterskær fra den varme begyndelse, overalt på himlen. |  |  |
+| `talk_big_bang_3` | Big Bang var ikke en eksplosion ét sted. Det er selve rummet, der strækker sig, overalt på én gang. |  |  |
+| `q_universe_age` | Hvor gammelt er universet: {first} eller {second}? |  |  |
+| `opt_about_14_billion` | omkring 14 milliarder år |  |  |
+| `opt_about_6000` | omkring 6000 år |  |  |
+| `step_why_universe_age` | Omkring 13,8 milliarder år. Jorden er omkring 4,5 milliarder år – en tredjedel af det. |  |  |
+| `q_expanding` | Hvad passer på universet: {first} eller {second}? |  |  |
+| `opt_getting_bigger` | det bliver større |  |  |
+| `opt_staying_same` | det er lige stort hele tiden |  |  |
+| `step_why_expanding` | Det bliver større. Galakserne bevæger sig væk fra hinanden, fordi rummet imellem dem strækker sig. |  |  |
+| `hint_big_bang` | Tænk på galakserne, der bevæger sig væk fra os. |  |  |
+| `close_big_bang_1` | Når du kigger på Andromeda, ser du lys, der forlod den for to en halv million år siden. At se langt ud er at se tilbage i tiden. |  |  |
+| `topic_exoplanets` | planeter om andre stjerner |  |  |
+| `talk_exoplanets_1` | Mange stjerner har også planeter. Vi kalder dem exoplaneter, og der er fundet mere end fem tusind. |  |  |
+| `talk_exoplanets_2` | De er alt for små og svage til at se ved siden af deres klare stjerne. De fleste bliver fundet, fordi stjernen bliver en lille smule svagere, hver gang en planet går foran den, eller fordi stjernen slingrer lidt, når planeten trækker i den. |  |  |
+| `talk_exoplanets_3` | Nogle er måske lige i den rigtige afstand fra deres stjerne til, at vand kan være flydende. Om der lever noget, ved ingen endnu. |  |  |
+| `q_exo_what` | Hvad er en exoplanet: {first} eller {second}? |  |  |
+| `opt_planet_other_star` | en planet om en anden stjerne |  |  |
+| `opt_new_star` | en ny stjerne |  |  |
+| `step_why_exo_what` | En planet om en anden stjerne end Solen – exo betyder uden for. |  |  |
+| `q_exo_found` | Hvordan bliver de fleste exoplaneter fundet: {first} eller {second}? |  |  |
+| `opt_star_dims` | stjernen bliver lidt svagere, når planeten går foran |  |  |
+| `opt_photo_easy` | man tager bare et billede af planeten |  |  |
+| `step_why_exo_found` | Stjernen bliver lidt svagere, når planeten går foran. Selve planeten er alt for svag til at se ved siden af sin stjerne. |  |  |
+| `hint_exoplanets` | En planet er lillebitte og mørk ved siden af en stjerne. |  |  |
+| `close_exoplanets_1` | Måske finder nogen tegn på liv på en af dem, mens du lever. |  |  |
+| `topic_star_signs` | stjernetegn |  |  |
+| `talk_star_signs_1` | I løbet af året ser Solen ud til at flytte sig langsomt mellem stjernerne. De stjernebilleder, den går foran, er dyrekredsen. |  |  |
+| `talk_star_signs_2` | De tolv stjernetegn fik navn efter dem for over 2000 år siden. Men Jordens akse slingrer langsomt, så i dag står Solen næsten et helt stjernebillede længere fremme – og den går også gennem et trettende, Slangebæreren. |  |  |
+| `talk_star_signs_3` | Astrologi siger, at tegnene fortæller, hvordan man er, og hvad der skal ske. Det er en gammel tradition, og mange hygger sig med deres horoskop – men det er ikke videnskab. Når det er blevet testet, har stjernerne intet fortalt om mennesker. |  |  |
+| `q_sign_matches` | Passer dit stjernetegn fra kalenderen altid med det stjernebillede, Solen stod i, da du blev født: {first} eller {second}? |  |  |
+| `step_why_sign_matches` | Nej – oftest er det stjernebilledet ved siden af, fordi himlen er gledet, siden tegnene fik navn. Spørg mig "hvor står Solen blandt stjernerne?", så siger jeg dig dagens. |  |  |
+| `q_astrology_science` | Er astrologi videnskab: {first} eller {second}? |  |  |
+| `step_why_astrology_science` | Nej. Det er en tradition og en tro, og du må gerne hygge dig med den. Men i forsøg har stjernetegn ikke kunnet sige noget sandt om mennesker. |  |  |
+| `hint_star_signs` | Tænk på Jordens akse, der langsomt slingrer. |  |  |
+| `close_star_signs_1` | Astronomi handler om, hvor stjernerne virkelig står. Og det er spændende nok. |  |  |
+| `topic_sky_coordinates` | at finde vej på himlen |  |  |
+| `talk_sky_coordinates_1` | Hver stjerne har en adresse på himlen: rektascension og deklination – en slags længde- og breddegrad på selve himlen. |  |  |
+| `talk_sky_coordinates_2` | Hvor du ser den fra din have, er i stedet højde og retning: hvor mange grader over horisonten, og hvilken vej. Det ændrer sig hen over natten, mens Jorden drejer. |  |  |
+| `talk_sky_coordinates_3` | Din hånd er en lineal: en knytnæve i strakt arm dækker omkring ti grader, en finger omkring én. Fra horisonten og lige op er der halvfems grader. |  |  |
+| `talk_sky_coordinates_4` | Med en kikkert starter man fra en klar stjerne, man kender, og hopper fra stjerne til stjerne hen til det, man leder efter. Sådan finder de fleste vej. |  |  |
+| `q_sky_address` | Hvad bruger astronomer som en stjernes adresse på himlen: {first} eller {second}? |  |  |
+| `opt_ra_dec` | rektascension og deklination |  |  |
+| `opt_street_address` | retningen fra dit hus |  |  |
+| `step_why_sky_address` | Rektascension og deklination. De er de samme for en stjerne, hvor du end er, mens retning og højde skifter med stedet og klokken. |  |  |
+| `q_fist_degrees` | Hvor meget af himlen dækker en knytnæve i strakt arm: {first} eller {second}? |  |  |
+| `opt_ten_degrees` | omkring ti grader |  |  |
+| `opt_one_degree` | omkring én grad |  |  |
+| `step_why_fist_degrees` | Omkring ti grader. En finger er omkring én grad – dobbelt så bred som fuldmånen. |  |  |
+| `hint_sky_coordinates` | Ræk armen frem og se efter. |  |  |
+| `close_sky_coordinates_1` | Næste gang jeg siger, at noget står halvt oppe, er det omkring fire-fem knytnæver over horisonten. |  |  |
+| `topic_how_computed` | hvordan jeg regner himlen ud |  |  |
+| `talk_how_computed_1` | Jeg slår ikke noget op på internettet. Jeg regner himlen ud her på enheden, med et lille bibliotek, der hedder Astronomy Engine. |  |  |
+| `talk_how_computed_2` | Det kender planeternes baner som lange talrækker, som astronomer har regnet ud – modeller som VSOP87 – og lægger sammen, hvor hver planet er i det øjeblik, du spørger. |  |  |
+| `talk_how_computed_3` | Så regner jeg om til, hvor du ville se den fra dit sted: Jordens drejning, hældningen, ja, selv hvordan luften bøjer lyset nede ved horisonten. |  |  |
+| `talk_how_computed_4` | Stjernerne kommer fra Yale Bright Star Catalogue, og stjernebillederne har vi selv tegnet. |  |  |
+| `q_where_from` | Hvordan ved jeg, hvor planeterne står: {first} eller {second}? |  |  |
+| `opt_calculates` | jeg regner det ud fra deres baner |  |  |
+| `opt_internet` | jeg spørger internettet |  |  |
+| `step_why_where_from` | Jeg regner det ud fra deres baner, lige her. Derfor virker det uden internet, og intet om, hvor du er, forlader enheden. |  |  |
+| `q_how_exact` | Hvor præcist er det: {first} eller {second}? |  |  |
+| `opt_arcminute` | omkring et bueminut – langt bedre end øjet kan se |  |  |
+| `opt_rough` | kun nogenlunde – omkring et helt verdenshjørne |  |  |
+| `step_why_how_exact` | Omkring et bueminut – en tredivtedel af Månens bredde. Jeg runder af, når jeg fortæller dig det, fordi "lavt mod sydvest" er nemmere at bruge udenfor. |  |  |
+| `hint_how_computed` | Tænk på, hvad der sker, når der ikke er internet. |  |  |
+| `close_how_computed_1` | Den samme slags regning sender rumsonder til Mars og fortæller os om formørkelser hundreder af år frem. |  |  |
+| `topic_light_pollution` | lysforurening og mørk himmel |  |  |
+| `talk_light_pollution_1` | I en by får gadelys og oplyste skilte himlen til at gløde, og de fleste stjerner forsvinder i det. |  |  |
+| `talk_light_pollution_2` | Under en rigtig mørk himmel kan du se et par tusind stjerner og Mælkevejen. I en storby måske et par dusin. |  |  |
+| `talk_light_pollution_3` | Øjnene skal også have tid: det tager omkring tyve minutter i mørke, før de ser de svage stjerner. Ét kig på en lys telefon, og du starter forfra – rødt lys er mere skånsomt. |  |  |
+| `q_stars_city` | Ser man {first} eller {second} stjerner i en by? |  |  |
+| `opt_fewer` | færre |  |  |
+| `opt_more` | flere |  |  |
+| `step_why_stars_city` | Færre. Lyset fra byen lyser luften op, og de svage stjerner drukner i det. |  |  |
+| `q_dark_eyes` | Hvor længe er øjnene om at vænne sig til mørket: {first} eller {second}? |  |  |
+| `opt_twenty_minutes` | omkring tyve minutter |  |  |
+| `step_why_dark_eyes` | Omkring tyve minutter – og de bliver ved med at blive lidt bedre i længere tid end det. |  |  |
+| `hint_light_pollution` | Tænk på en nat på landet og en i byen. |  |  |
+| `close_light_pollution_1` | En mørk himmel er værd at passe på: for stjernernes skyld og for dyrene, der har brug for natten. |  |  |
+| `topic_myth_fact` | myte eller fakta |  |  |
+| `talk_myth_fact_1` | Folk siger mange ting om rummet. Noget er sandt, og noget er myter. |  |  |
+| `talk_myth_fact_2` | Jeg siger noget, og så siger du: myte eller fakta? |  |  |
+| `opt_myth` | myte |  |  |
+| `opt_fact` | fakta |  |  |
+| `hint_myth_fact` | Tænk over, om det virkelig kan være sådan. |  |  |
+| `q_myth_dark_side` | Månen har en mørk side, der aldrig får sollys. {first} eller {second}? |  |  |
+| `step_why_myth_dark_side` | Myte. Månen har en bagside, vi aldrig ser fra Jorden, men den får lige så meget sollys som forsiden. |  |  |
+| `q_myth_great_wall` | Man kan se Den Kinesiske Mur fra Månen. {first} eller {second}? |  |  |
+| `step_why_myth_great_wall` | Myte. Muren er lang, men meget smal. Selv fra rumstationen kan astronauterne næsten ikke se den – og Månen er tusind gange længere væk. |  |  |
+| `q_myth_seasons_distance` | Det er sommer, fordi Jorden er tættere på Solen. {first} eller {second}? |  |  |
+| `step_why_myth_seasons_distance` | Myte. Det skyldes, at Jorden hælder. Jorden er faktisk tættest på Solen i starten af januar. |  |  |
+| `q_myth_sun_star` | Solen er en stjerne. {first} eller {second}? |  |  |
+| `step_why_myth_sun_star` | Fakta. Solen er en helt almindelig stjerne – den ser bare meget større ud, fordi den er så tæt på. |  |  |
+| `q_myth_same_face` | Månen viser os altid den samme side. {first} eller {second}? |  |  |
+| `step_why_myth_same_face` | Fakta. Månen drejer én gang om sig selv for hver gang, den kører rundt om Jorden, så den samme side vender altid mod os. |  |  |
+| `q_myth_space_silent` | Der er ingen lyd i rummet. {first} eller {second}? |  |  |
+| `step_why_myth_space_silent` | Fakta. Lyd skal bruge luft eller noget andet at bevæge sig igennem, og rummet er næsten tomt. Bragene i film er lagt på for sjov. |  |  |
+| `q_myth_sign_personality` | Dit stjernetegn bestemmer, hvordan du er. {first} eller {second}? |  |  |
+| `step_why_myth_sign_personality` | Myte. Mange hygger sig med horoskoper, men når det er blevet testet, siger stjernetegn intet om, hvordan mennesker er. |  |  |
+| `q_myth_black_hole_vacuum` | Sorte huller suger alt omkring sig ind som en støvsuger. {first} eller {second}? |  |  |
+| `step_why_myth_black_hole_vacuum` | Myte. Langt fra et sort hul trækker det ligesom en stjerne, der vejer det samme. Ting kan sagtens køre rundt om det – man skal meget tæt på for at falde ind. |  |  |
+| `q_myth_twinkle_air` | Stjerner blinker på grund af luften. {first} eller {second}? |  |  |
+| `step_why_myth_twinkle_air` | Fakta. Luften over os bevæger sig hele tiden og bøjer stjernelyset en smule. Set fra rummet blinker stjerner ikke. |  |  |
+| `q_myth_venus_hotter` | Venus er varmere end Merkur, selv om Merkur er tættere på Solen. {first} eller {second}? |  |  |
+| `step_why_myth_venus_hotter` | Fakta. Venus' tykke luft af kuldioxid holder på varmen – der er over 460 grader, dag og nat. |  |  |
+| `q_myth_north_star_brightest` | Nordstjernen er den klareste stjerne på himlen. {first} eller {second}? |  |  |
+| `step_why_myth_north_star_brightest` | Myte. Nordstjernen er ret almindelig at se på. Den er berømt, fordi den står stille mod nord, ikke fordi den lyser klarest – det gør Sirius. |  |  |
+| `q_myth_old_light` | Når du kigger på en stjerne, ser du den, som den så ud for længe siden. {first} eller {second}? |  |  |
+| `step_why_myth_old_light` | Fakta. Lyset har rejst i årevis, nogle gange i tusinder af år. Du kigger tilbage i tiden. |  |  |
+| `close_myth_fact_1` | Godt tænkt! Det er altid værd at spørge: hvordan ved vi det? |  |  |
 
 ## en-US
 
@@ -879,3 +1055,179 @@ Every text in Danish and English, one line each. Write your name, your role (ast
 | `step_why_planet_would_float` | It's Saturn – it's lighter than water for its size. |  |  |
 | `hint_planet_would_float` | It has big rings. |  |  |
 | `close_which_planet_1` | Well guessed! Ask me "can I see Jupiter tonight?", and maybe you can see one of them for real. |  |  |
+| `title_sign` | The Sun and the star signs |  |  |
+| `sign_sun_in` | Today the Sun stands in front of {con}. |  |  |
+| `sign_same` | That's also the calendar's star sign right now: {con}. |  |  |
+| `sign_calendar` | The calendar's star sign right now is {con}, though. |  |  |
+| `sign_why` | They don't match, because the Earth's axis slowly wobbles like a spinning top. Since the signs were named more than 2,000 years ago, the sky has slipped almost a whole sign. |  |  |
+| `sign_oph` | Ophiuchus isn't even one of the twelve signs, although the Sun passes through it every year at the end of November and in December. |  |  |
+| `sign_astrology` | Horoscopes are built on the star signs. It's an old tradition that many people know and enjoy, but it isn't science: the stars don't decide who you are or what will happen to you. |  |  |
+| `title_find` | Find it in the sky |  |  |
+| `find_intro_now` | Let's go out and find something in the sky right now. |  |  |
+| `find_intro_later` | Tonight at {time}, when it's dark, you can go out and find these. |  |  |
+| `find_eyes` | Stand somewhere dark, away from lamps, and give your eyes a few minutes to get used to the dark. |  |  |
+| `find_nothing` | There isn't much easy to find tonight. Try again another evening – and ask me what's in the sky. |  |  |
+| `find_moon` | First the Moon: look {height} in the {dir}. |  |  |
+| `find_planet` | Then {planet}: a bright dot that doesn't twinkle, {height} in the {dir}. |  |  |
+| `find_figure` | And then {con}: look {height} in the {dir}. |  |  |
+| `find_found_q` | Did you find it? |  |  |
+| `find_yes` | Well done! |  |  |
+| `find_hint_moon` | It may be behind a house or a tree. Try moving a little, or look again later tonight. |  |  |
+| `find_hint_planet` | {Planet} is brighter than the stars around it, and its light is calm while the stars twinkle. |  |  |
+| `find_hint_figure` | Look for the brightest stars in that direction first, and then the pattern between them. The star map can help – just ask me to show it. |  |  |
+| `find_done` | That's tonight's sky. Clear skies! |  |  |
+| `topic_star_lives` | the lives of the stars |  |  |
+| `talk_star_lives_1` | Stars are born in huge clouds of gas and dust. Where the cloud is thickest, gravity pulls it together until it's so hot in the middle that the star starts to shine. |  |  |
+| `talk_star_lives_2` | A star like the Sun shines for about ten billion years. Our Sun is about halfway. |  |  |
+| `talk_star_lives_3` | At the end, the Sun will swell into a red giant, throw off its outer layers and leave a small, hot core: a white dwarf. |  |  |
+| `talk_star_lives_4` | Only stars much heavier than the Sun end in a huge explosion, a supernova – and the very heaviest leave a black hole behind. |  |  |
+| `q_star_born` | Where are stars born: {first} or {second}? |  |  |
+| `opt_in_clouds` | in clouds of gas and dust |  |  |
+| `opt_from_planets` | from planets |  |  |
+| `step_why_star_born` | In clouds of gas and dust. Gravity pulls the gas together until it's so hot and dense in the middle that hydrogen starts to fuse into helium – and the star shines. |  |  |
+| `q_sun_end` | What will our Sun become at the very end: {first} or {second}? |  |  |
+| `opt_white_dwarf` | a white dwarf |  |  |
+| `opt_black_hole` | a black hole |  |  |
+| `step_why_sun_end` | A white dwarf. The Sun is far too light to become a black hole – that takes a star many times heavier. And it won't happen for about five billion years. |  |  |
+| `hint_star_lives` | Think of how heavy the Sun is compared with the biggest stars. |  |  |
+| `close_star_lives_1` | The iron in your blood and the calcium in your bones were made in stars that died long before the Sun was born. You're made of stardust. |  |  |
+| `topic_galaxies` | galaxies and light years |  |  |
+| `talk_galaxies_1` | The Sun is one of hundreds of billions of stars in our galaxy, the Milky Way – a huge, flat spiral that we live inside. |  |  |
+| `talk_galaxies_2` | On a dark night you can see it as a pale band across the sky. That band is the light of billions of stars, far too far away to see one by one. |  |  |
+| `talk_galaxies_3` | Distances out there are measured in light years: how far light travels in a year – almost ten trillion kilometres. |  |  |
+| `talk_galaxies_4` | The nearest big galaxy, Andromeda, is two and a half million light years away. From a dark place you can see it with your own eyes as a faint smudge. |  |  |
+| `q_light_year` | Is a light year {first} or {second}? |  |  |
+| `opt_a_distance` | a distance |  |  |
+| `opt_a_time` | a time |  |  |
+| `step_why_light_year` | A distance – how far light goes in one year. The word 'year' is just there to tell how long light has been travelling. |  |  |
+| `q_milky_way_stars` | How many stars are there in the Milky Way: {first} or {second}? |  |  |
+| `opt_hundreds_of_billions` | hundreds of billions |  |  |
+| `opt_a_few_thousand` | a few thousand |  |  |
+| `step_why_milky_way_stars` | Hundreds of billions. With your own eyes you can see a few thousand at most on a dark night – a tiny part of them. |  |  |
+| `hint_galaxies` | Think of how far light could travel in a whole year. |  |  |
+| `close_galaxies_1` | And the Milky Way is only one of perhaps two trillion galaxies in the universe we can see. |  |  |
+| `topic_black_holes` | black holes |  |  |
+| `talk_black_holes_1` | A black hole is a place where so much matter is squeezed together that gravity won't let anything out – not even light. |  |  |
+| `talk_black_holes_2` | The edge you can't come back from is called the event horizon. Outside it, a black hole pulls just like any other heavy thing. |  |  |
+| `talk_black_holes_3` | In 2019 the Event Horizon Telescope – radio telescopes all over the Earth working together – showed the first picture of a black hole's shadow: a dark middle with a glowing ring of hot gas around it. |  |  |
+| `talk_black_holes_4` | In the middle of our own galaxy there's a black hole four million times heavier than the Sun. It's far away, and we're quite safe. |  |  |
+| `q_bh_light` | Can light escape from inside a black hole: {first} or {second}? |  |  |
+| `step_why_bh_light` | No. Inside the event horizon even light is held back – that's why it's black. |  |  |
+| `q_bh_picture` | What does the famous picture of a black hole show: {first} or {second}? |  |  |
+| `opt_shadow` | its dark shadow with glowing gas around it |  |  |
+| `opt_inside` | what it looks like inside |  |  |
+| `step_why_bh_picture` | The shadow with the glowing gas around it. Nobody can see inside a black hole – no light comes out of it. |  |  |
+| `hint_black_holes` | What does 'black' tell you about light? |  |  |
+| `close_black_holes_1` | If the Sun were swapped for a black hole of the same weight, the Earth would go on round it just the same – only it would be dark and cold. |  |  |
+| `topic_big_bang` | the Big Bang |  |  |
+| `talk_big_bang_1` | About 13.8 billion years ago the whole universe we can see was packed together, unbelievably hot and dense. Since then it has been expanding and cooling. |  |  |
+| `talk_big_bang_2` | We know because far-away galaxies are moving away from us – the farther, the faster – and because we can still pick up the faint afterglow of the hot beginning, everywhere in the sky. |  |  |
+| `talk_big_bang_3` | The Big Bang wasn't an explosion in one place. Space itself is stretching, everywhere at once. |  |  |
+| `q_universe_age` | How old is the universe: {first} or {second}? |  |  |
+| `opt_about_14_billion` | about 14 billion years |  |  |
+| `opt_about_6000` | about 6,000 years |  |  |
+| `step_why_universe_age` | About 13.8 billion years. The Earth is about 4.5 billion years old – a third of that. |  |  |
+| `q_expanding` | Which is true of the universe: {first} or {second}? |  |  |
+| `opt_getting_bigger` | it's getting bigger |  |  |
+| `opt_staying_same` | it stays the same size |  |  |
+| `step_why_expanding` | Getting bigger. The galaxies are moving away from each other because the space between them stretches. |  |  |
+| `hint_big_bang` | Think of the galaxies moving away from us. |  |  |
+| `close_big_bang_1` | When you look at Andromeda, you see light that left it two and a half million years ago. Looking far out is looking back in time. |  |  |
+| `topic_exoplanets` | planets around other stars |  |  |
+| `talk_exoplanets_1` | Many stars have planets too. We call them exoplanets, and more than five thousand have been found. |  |  |
+| `talk_exoplanets_2` | They're far too small and faint to see next to their bright star. Most are found because the star gets a tiny bit dimmer each time a planet passes in front of it, or because the star wobbles a little as the planet pulls it. |  |  |
+| `talk_exoplanets_3` | Some may be just the right distance from their star for water to be liquid. Whether anything lives there, nobody knows yet. |  |  |
+| `q_exo_what` | What is an exoplanet: {first} or {second}? |  |  |
+| `opt_planet_other_star` | a planet around another star |  |  |
+| `opt_new_star` | a new star |  |  |
+| `step_why_exo_what` | A planet around another star than the Sun – 'exo' means outside. |  |  |
+| `q_exo_found` | How are most exoplanets found: {first} or {second}? |  |  |
+| `opt_star_dims` | the star gets a little dimmer when the planet passes in front |  |  |
+| `opt_photo_easy` | you just take a photo of the planet |  |  |
+| `step_why_exo_found` | The star gets a little dimmer when the planet passes in front. The planet itself is far too faint to see next to its star. |  |  |
+| `hint_exoplanets` | A planet is tiny and dark next to a star. |  |  |
+| `close_exoplanets_1` | Perhaps someone will find signs of life on one of them in your lifetime. |  |  |
+| `topic_star_signs` | star signs |  |  |
+| `talk_star_signs_1` | Through the year, the Sun seems to move slowly against the stars. The constellations it passes in front of are the zodiac. |  |  |
+| `talk_star_signs_2` | The twelve star signs were named after them more than 2,000 years ago. But the Earth's axis wobbles slowly, so today the Sun stands almost a whole constellation further on – and it also passes through a thirteenth, Ophiuchus. |  |  |
+| `talk_star_signs_3` | Astrology says the signs tell what you're like and what will happen. It's an old tradition, and many people enjoy their horoscope – but it isn't science. When it has been tested, the stars told nothing about people. |  |  |
+| `q_sign_matches` | Does your calendar star sign always match the constellation the Sun stood in when you were born: {first} or {second}? |  |  |
+| `step_why_sign_matches` | No – mostly it's the constellation next to it, because the sky has slipped since the signs were named. Ask me 'where is the Sun among the stars?' and I'll tell you today's. |  |  |
+| `q_astrology_science` | Is astrology science: {first} or {second}? |  |  |
+| `step_why_astrology_science` | No. It's a tradition and a belief, and you're welcome to enjoy it. But in tests, star signs haven't been able to say anything true about people. |  |  |
+| `hint_star_signs` | Think of the slow wobble of the Earth's axis. |  |  |
+| `close_star_signs_1` | Astronomy is about where the stars really are. And that's exciting enough. |  |  |
+| `topic_sky_coordinates` | finding your way in the sky |  |  |
+| `talk_sky_coordinates_1` | Every star has an address in the sky: right ascension and declination – a kind of longitude and latitude on the sky itself. |  |  |
+| `talk_sky_coordinates_2` | Where you see it from your garden is altitude and direction instead: how many degrees above the horizon, and which way. That changes through the night as the Earth turns. |  |  |
+| `talk_sky_coordinates_3` | Your hand is a ruler: a fist at arm's length covers about ten degrees, a finger about one. From the horizon straight up is ninety degrees. |  |  |
+| `talk_sky_coordinates_4` | With binoculars, start from a bright star you know and 'hop' from star to star to what you're looking for. That's how most people find their way. |  |  |
+| `q_sky_address` | What do astronomers use as a star's address in the sky: {first} or {second}? |  |  |
+| `opt_ra_dec` | right ascension and declination |  |  |
+| `opt_street_address` | the direction from your house |  |  |
+| `step_why_sky_address` | Right ascension and declination. They stay the same for a star wherever you are, while direction and height change with the place and the hour. |  |  |
+| `q_fist_degrees` | How much of the sky does a fist at arm's length cover: {first} or {second}? |  |  |
+| `opt_ten_degrees` | about ten degrees |  |  |
+| `opt_one_degree` | about one degree |  |  |
+| `step_why_fist_degrees` | About ten degrees. A finger is about one degree – twice the width of the full Moon. |  |  |
+| `hint_sky_coordinates` | Hold out your arm and look. |  |  |
+| `close_sky_coordinates_1` | Next time I tell you something is 'halfway up', that's about four or five fists above the horizon. |  |  |
+| `topic_how_computed` | how I work out the sky |  |  |
+| `talk_how_computed_1` | I don't look anything up on the internet. I work out the sky here on the device, with a small library called Astronomy Engine. |  |  |
+| `talk_how_computed_2` | It knows the planets' orbits as long series of numbers worked out by astronomers – models like VSOP87 – and adds up where each planet is at the moment you ask. |  |  |
+| `talk_how_computed_3` | Then I turn it into where you'd see it from your place: the Earth's spin, the tilt, even how the air bends the light near the horizon. |  |  |
+| `talk_how_computed_4` | The stars come from the Yale Bright Star Catalogue, and the constellation lines are drawn by us. |  |  |
+| `q_where_from` | How do I know where the planets are: {first} or {second}? |  |  |
+| `opt_calculates` | I work it out from their orbits |  |  |
+| `opt_internet` | I ask the internet |  |  |
+| `step_why_where_from` | I work it out from their orbits, right here. That's why it works offline, and nothing about where you are leaves the device. |  |  |
+| `q_how_exact` | How exact is it: {first} or {second}? |  |  |
+| `opt_arcminute` | about an arcminute – far better than the eye can see |  |  |
+| `opt_rough` | only roughly – about a whole compass direction |  |  |
+| `step_why_how_exact` | About an arcminute – a thirtieth of the Moon's width. I round it off when I tell you, because 'low in the south-west' is easier to use outside. |  |  |
+| `hint_how_computed` | Think of what happens when there's no internet. |  |  |
+| `close_how_computed_1` | The same kind of arithmetic sends spacecraft to Mars and tells us eclipses hundreds of years ahead. |  |  |
+| `topic_light_pollution` | light pollution and dark skies |  |  |
+| `talk_light_pollution_1` | In a town, street lights and lit-up signs make the sky glow, and most stars disappear in it. |  |  |
+| `talk_light_pollution_2` | Under a really dark sky you can see a few thousand stars and the Milky Way. In a big city, perhaps a few dozen. |  |  |
+| `talk_light_pollution_3` | Your eyes need time too: it takes about twenty minutes in the dark before they see the faint stars. One look at a bright phone and you start over – a red light is kinder to them. |  |  |
+| `q_stars_city` | Do you see {first} or {second} stars in a city? |  |  |
+| `opt_fewer` | fewer |  |  |
+| `opt_more` | more |  |  |
+| `step_why_stars_city` | Fewer. The light from the city lights up the air, and the faint stars drown in it. |  |  |
+| `q_dark_eyes` | How long do your eyes take to get used to the dark: {first} or {second}? |  |  |
+| `opt_twenty_minutes` | about twenty minutes |  |  |
+| `step_why_dark_eyes` | About twenty minutes – and they keep getting a little better for longer than that. |  |  |
+| `hint_light_pollution` | Think of a night in the countryside and one in town. |  |  |
+| `close_light_pollution_1` | Dark skies are worth looking after: for the stars, and for the animals that need the night. |  |  |
+| `topic_myth_fact` | myth or fact |  |  |
+| `talk_myth_fact_1` | People say lots of things about space. Some are true, and some are myths. |  |  |
+| `talk_myth_fact_2` | I'll say something, and you tell me: myth or fact? |  |  |
+| `opt_myth` | myth |  |  |
+| `opt_fact` | fact |  |  |
+| `hint_myth_fact` | Think about whether it could really be like that. |  |  |
+| `q_myth_dark_side` | The Moon has a dark side that never gets any sunlight. {first} or {second}? |  |  |
+| `step_why_myth_dark_side` | Myth. The Moon has a far side we never see from Earth, but it gets just as much sunlight as the near side. |  |  |
+| `q_myth_great_wall` | You can see the Great Wall of China from the Moon. {first} or {second}? |  |  |
+| `step_why_myth_great_wall` | Myth. The wall is long but very narrow. Even from the space station, astronauts can hardly make it out – and the Moon is a thousand times farther away. |  |  |
+| `q_myth_seasons_distance` | It's summer because the Earth is closer to the Sun. {first} or {second}? |  |  |
+| `step_why_myth_seasons_distance` | Myth. It's because the Earth is tilted. The Earth is actually closest to the Sun in early January. |  |  |
+| `q_myth_sun_star` | The Sun is a star. {first} or {second}? |  |  |
+| `step_why_myth_sun_star` | Fact. The Sun is an ordinary star – it just looks so much bigger because it's so close. |  |  |
+| `q_myth_same_face` | The Moon always shows us the same side. {first} or {second}? |  |  |
+| `step_why_myth_same_face` | Fact. The Moon turns once on its own axis for every time it goes round the Earth, so the same side always faces us. |  |  |
+| `q_myth_space_silent` | There's no sound in space. {first} or {second}? |  |  |
+| `step_why_myth_space_silent` | Fact. Sound needs air or something else to travel through, and space is almost empty. The bangs in films are added for fun. |  |  |
+| `q_myth_sign_personality` | Your star sign decides what you're like. {first} or {second}? |  |  |
+| `step_why_myth_sign_personality` | Myth. Many people enjoy horoscopes, but when it has been tested, star signs say nothing about what people are like. |  |  |
+| `q_myth_black_hole_vacuum` | Black holes suck in everything around them like a vacuum cleaner. {first} or {second}? |  |  |
+| `step_why_myth_black_hole_vacuum` | Myth. Far from a black hole, it pulls just like a star of the same weight. Things can go round it safely – you have to come very close to fall in. |  |  |
+| `q_myth_twinkle_air` | Stars twinkle because of the air. {first} or {second}? |  |  |
+| `step_why_myth_twinkle_air` | Fact. The air above us moves all the time and bends the starlight a little. Seen from space, stars don't twinkle. |  |  |
+| `q_myth_venus_hotter` | Venus is hotter than Mercury, even though Mercury is closer to the Sun. {first} or {second}? |  |  |
+| `step_why_myth_venus_hotter` | Fact. Venus's thick air of carbon dioxide holds the heat in – it's over 460 degrees there, day and night. |  |  |
+| `q_myth_north_star_brightest` | The North Star is the brightest star in the sky. {first} or {second}? |  |  |
+| `step_why_myth_north_star_brightest` | Myth. The North Star is quite ordinary in brightness. It's famous because it stays still in the north, not because it shines brightest – that's Sirius. |  |  |
+| `q_myth_old_light` | When you look at a star, you see it as it was long ago. {first} or {second}? |  |  |
+| `step_why_myth_old_light` | Fact. The light has been travelling for years, sometimes thousands of years. You're looking back in time. |  |  |
+| `close_myth_fact_1` | Good thinking! It's always worth asking: how do we know? |  |  |

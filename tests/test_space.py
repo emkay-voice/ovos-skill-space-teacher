@@ -135,12 +135,14 @@ QUESTIONS = {
               "hvornår er perseiderne": "q_meteors", "hvornår er den næste formørkelse": "q_eclipse",
               "hvornår er der solformørkelse": "q_eclipse_sun", "hvornår er den næste måneformørkelse": "q_eclipse_moon",
               "vis mig stjernekortet": "q_map", "hvilke stjernebilleder kan jeg se": "q_map",
+              "hvad er mit stjernetegn": "q_sun_sign", "hvor står solen blandt stjernerne": "q_sun_sign",
               "hvordan bliver vejret i morgen": None, "hvad er klokken": None},
     "en-US": {"what can I see in the sky tonight": "q_tonight", "when does the sun set": "q_sunset",
               "when is sunrise tomorrow": "q_sunrise", "what phase is the moon in": "q_moon_phase",
               "when is the next full moon": "q_full_moon", "which planets can I see tonight": "q_planets",
               "can I see Saturn tonight": "planet:saturn", "when are there shooting stars": "q_meteors",
               "when is the next solar eclipse": "q_eclipse_sun", "when is the next lunar eclipse": "q_eclipse_moon",
+              "what is my star sign": "q_sun_sign",
               "what's the weather like tomorrow": None, "what time is it": None},
 }
 
@@ -157,7 +159,7 @@ def test_every_question_is_answered_in_every_language(skill, lang):
     skill.state["lang"] = lang
     kinds = ["q_tonight", "q_sunset", "q_sunrise", "q_daylength", "q_moon_phase", "q_moon", "q_full_moon",
              "q_new_moon", "q_planets", "planet:jupiter", "planet:mercury", "planet:uranus", "planet:earth",
-             "q_meteors", "q_eclipse", "q_eclipse_sun", "q_eclipse_moon", "q_map"]
+             "q_meteors", "q_eclipse", "q_eclipse_sun", "q_eclipse_moon", "q_map", "q_sun_sign"]
     for at in (dt.datetime(2026, 12, 10, 12, tzinfo=CPH), dt.datetime(2026, 12, 10, 20, 45, tzinfo=CPH),
                dt.datetime(2026, 12, 24, 3, tzinfo=CPH), dt.datetime(2027, 6, 21, 23, tzinfo=CPH)):
         skill.clock = at
@@ -319,7 +321,7 @@ def test_the_golden_utterances_are_understood(skill, lang):
         rows = [json.loads(line) for line in f if line.strip()]
     assert rows
     for row in rows:
-        if row["intent_label"] in ("lesson.intent", "progress.intent"):
+        if row["intent_label"] in ("lesson.intent", "progress.intent", "find.intent"):
             # lessons are intents, not questions about the sky: the sentence is in the intent file
             with open(join(ROOT, "locale", lang, row["intent_label"]), encoding="utf-8") as f:
                 assert row["utterance"] in [line.strip().lower() for line in f], (lang, row["utterance"])
@@ -379,3 +381,68 @@ def test_the_map_is_offered_after_tonight(skill):
 def test_which_constellation_a_planet_is_in(skill):
     said = skill.sky_answer("kan jeg se jupiter i aften").said
     assert "står Jupiter i stjernebilledet" in said
+
+
+# ---- levels 3 and 4, star signs, myth or fact, go out and find it (milestone 4) ----------
+
+def test_where_the_sun_is_and_the_calendars_star_sign():
+    # 10 December: the Sun is in Ophiuchus, the calendar says Sagittarius
+    s = sky.sun_sign(dt.datetime(2026, 12, 10, 12, tzinfo=dt.timezone.utc))
+    assert (s.constellation, s.sign) == ("Oph", "Sgr") and not s.same
+    s = sky.sun_sign(dt.datetime(2026, 3, 25, 12, tzinfo=dt.timezone.utc))
+    assert (s.constellation, s.sign) == ("Psc", "Ari")
+
+
+@pytest.mark.parametrize("lang", OWN)
+def test_the_star_sign_answer_says_astrology_isnt_science(skill, lang):
+    skill.state["lang"] = lang
+    q = {"da-DK": "hvad er mit stjernetegn", "en-US": "what is my star sign"}[lang]
+    a = skill.sky_answer(q)
+    assert a.kind == "q_sun_sign"
+    said = a.said
+    assert {"da-DK": "Slangebæreren", "en-US": "Ophiuchus"}[lang] in said
+    assert {"da-DK": "ikke videnskab", "en-US": "isn't science"}[lang] in said
+    assert a.lines[-1] == skill._teacher().renderer.pair("sign_astrology")
+
+
+def test_the_star_sign_answer_needs_no_place(skill):
+    skill.state["loc"] = {}
+    assert "Slangebæreren" in skill.sky_answer("hvilket stjernebillede står solen i").said
+
+
+def test_go_out_and_find_it(skill):
+    when, found = skill.find_targets(KVISTGAARD, skill.clock)
+    kinds = [k for k, *_ in found]
+    assert "planet" in kinds and "figure" in kinds
+    skill.answers = ["yes", "no", "yes"]
+    skill.handle_find(Message("x", {"utterance": "hvad kan jeg finde på himlen i aften"}))
+    text = " ".join(t for t in skill.said if t)
+    assert "Godt gået" in text and "God fornøjelse derude" in text
+
+
+def test_go_out_and_find_it_needs_a_place(skill):
+    skill.state["loc"] = {}
+    skill.handle_find(Message("x", {"utterance": "lad os gå ud og finde noget på himlen"}))
+    assert any("Jeg ved ikke, hvor du er" in t for t in skill.said if t)
+
+
+def test_the_levels_by_grade():
+    from ovos_skill_space_teacher.engines import level_for, level_of, MythFact
+    assert [level_for(g) for g in ("p4", "g2", "g3", "g6", "g7", "g10", "a")] == [1, 1, 2, 2, 3, 3, 4]
+    assert level_of(MythFact(), "g4").id == "level_2" and level_of(MythFact(), "g8").id == "level_3"
+    assert level_of(MythFact(), "a").id == "level_3"
+
+
+def test_the_first_lessons_for_teenagers_and_grown_ups(skill):
+    assert skill.choose({"name": "Asta", "grade": "g8"})[0] == "star_lives"
+    assert skill.choose({"name": "Kim", "grade": "a"})[0] == "sky_coordinates"
+
+
+def test_myth_or_fact(skill):
+    text = _talk(skill, "myte eller fakta", ["jeg hedder Ida", "jeg er ti år", "myte", "fakta", "myte", "fakta"])
+    assert "myte eller fakta" in text.lower() and "Tak fordi du talte med mig, Ida" in text
+
+
+def test_black_holes_for_a_teenager(skill):
+    text = _talk(skill, "sorte huller", ["jeg hedder Asta", "jeg er fjorten år", "nej", "skyggen"])
+    assert "begivenhedshorisonten" in text and "Event Horizon Telescope" in text

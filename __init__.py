@@ -37,12 +37,12 @@ from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
 
 from . import board, sky, starmap
-from .engines import ASK, ORDER, TOPICS, all_engines, level_for
+from .engines import ASK, ORDER, TOPICS, all_engines, level_for, level_of
 
 #: the questions, most particular first: the first whose phrases are in the
 #: sentence answers it ("when is the next full moon" is about the full moon,
 #: not the Moon in general)
-ASKS = ("q_eclipse_sun", "q_eclipse_moon", "q_eclipse", "q_meteors", "q_full_moon", "q_new_moon",
+ASKS = ("q_sun_sign", "q_eclipse_sun", "q_eclipse_moon", "q_eclipse", "q_meteors", "q_full_moon", "q_new_moon",
         "q_moon_phase", "q_moon", "q_sunrise", "q_sunset", "q_daylength", "q_map", "q_planets", "q_tonight")
 FAINT = ("uranus", "neptune")
 #: how sure the teacher is that a question is its own – high: the sky here is
@@ -108,8 +108,9 @@ class SpaceTeacherSkill(TeacherSkill):
     def initialize(self):
         super().initialize()
         self.clock = None           # a fixed "now" for tests, the guide and demos
-        for name in ("tonight", "sun", "moon", "planets", "meteors", "eclipse", "map"):
+        for name in ("tonight", "sun", "moon", "planets", "meteors", "eclipse", "map", "sign"):
             self.register_intent_file(f"{name}.intent", self.handle_sky)
+        self.register_intent_file("find.intent", self.handle_find)
 
     # ---- where and when ---------------------------------------------------------
     def place(self) -> Optional[sky.Place]:
@@ -271,6 +272,9 @@ class SpaceTeacherSkill(TeacherSkill):
             return None
         r = self._teacher().renderer
         place = self.place()
+        if place is None and kind == "q_sun_sign":
+            # where the Sun stands among the stars is the same from everywhere on Earth
+            place = sky.Place(0.0, 0.0, dt.timezone.utc, "")
         if place is None:
             a = Answer(r.pair("title_no_place")[1])
             return a.add(r.pair("no_place"))
@@ -284,6 +288,8 @@ class SpaceTeacherSkill(TeacherSkill):
             return self.planet_answer(kind.split(":", 1)[1], place, now, r)
         if kind == "q_map":
             return self.map_answer(place, now, r)
+        if kind == "q_sun_sign":
+            return self.sign_answer(place, now, r)
         if kind == "q_tonight":
             return self.tonight(place, now, r)
         if kind == "q_planets":
@@ -509,6 +515,70 @@ class SpaceTeacherSkill(TeacherSkill):
                 shown += 1
         return a
 
+    # star signs: where the Sun really is, and the calendar's sign
+    def sign_answer(self, place, now, r) -> Answer:
+        today = now.date()
+        s = sky.sun_sign(now)
+        a = Answer(r.pair("title_sign")[1], place.name)
+        a.add(self.line(r, "sign_sun_in", {"con": s.constellation}, today))
+        if s.same:
+            a.add(self.line(r, "sign_same", {"con": s.sign}, today))
+        else:
+            a.add(self.line(r, "sign_calendar", {"con": s.sign}, today))
+            a.add(self.line(r, "sign_why", {}, today))
+        if s.constellation == "Oph":
+            a.add(self.line(r, "sign_oph", {}, today))
+        return a.add(self.line(r, "sign_astrology", {}, today))
+
+    # "what will you see tonight?": go out and find it
+    def find_targets(self, place, now):
+        """Up to three things to go out and find tonight, easiest first: the
+        Moon, the brightest planet, an easy constellation – with where to look."""
+        n = sky.night(place, now)
+        when = now if (n is None or n.started) else self.about(n.start + dt.timedelta(minutes=30))
+        m = starmap.make(place, when)
+        found = []
+        if m.moon and m.moon[3] > 8:
+            found.append(("moon", None, m.moon[3], m.moon[4]))
+        planets = [p for p in m.planets if p[3] > 8 and p[2] not in FAINT]
+        if planets:
+            x, y, p, alt, az, mag = min(planets, key=lambda q: q[5])
+            found.append(("planet", p, alt, az))
+        for abbr in starmap.EASY:
+            if abbr in m.figures and m.figures[abbr][0] > 20:
+                found.append(("figure", abbr, *m.figures[abbr][:2]))
+                break
+        return when, found
+
+    def handle_find(self, message):
+        r = self._teacher().renderer
+        place = self.place()
+        if place is None:
+            self.say_answer(Answer(r.pair("title_no_place")[1]).add(r.pair("no_place")))
+            return
+        now = self.now(place)
+        today = now.date()
+        when, found = self.find_targets(place, now)
+        a = Answer(r.pair("title_find")[1], place.name)
+        a.add(self.line(r, "find_intro_now" if when == now else "find_intro_later", {"time": when}, today))
+        if not found:
+            self.say_answer(a.add(self.line(r, "find_nothing", {}, today)))
+            return
+        a.add(self.line(r, "find_eyes", {}, today))
+        self.say_answer(a)
+        for kind, what, alt, az in found:
+            data = {"planet": what, "con": what, "dir": sky.direction(az), "height": sky.height(alt)}
+            b = Answer(r.pair("title_find")[1], place.name).add(self.line(r, f"find_{kind}", data, today))
+            self.say_answer(b)
+            got = self.ask_yesno(r.line("find_found_q"))
+            if got == "yes":
+                self._say("find_yes")
+            elif got == "no":
+                self._say(f"find_hint_{kind}", data)
+            else:
+                break
+        self._say("find_done")
+
     # shooting stars
     def meteors_answer(self, place, now, r, shower_id=None) -> Answer:
         today = now.date()
@@ -594,8 +664,8 @@ class SpaceTeacherSkill(TeacherSkill):
         if not kind:
             # the intent knew it was about the sky, the phrases didn't: tonight's sky
             kind = {"sun": "q_sunset", "moon": "q_moon", "planets": "q_planets", "meteors": "q_meteors",
-                    "eclipse": "q_eclipse", "map": "q_map"}.get(message.msg_type.split(":")[-1].split(".")[0],
-                                                                 "q_tonight")
+                    "eclipse": "q_eclipse", "map": "q_map", "sign": "q_sun_sign"}.get(
+                message.msg_type.split(":")[-1].split(".")[0], "q_tonight")
         a = self.sky_answer(utterance, kind)
         self.say_answer(a)
         self.offer_map(a)
@@ -670,7 +740,7 @@ class SpaceTeacherSkill(TeacherSkill):
         if eid not in ASK:
             return None
         e = self.engines[eid]
-        lvl = e.levels[min(level_for(learner.get("grade")), len(e.levels)) - 1]
+        lvl = level_of(e, learner.get("grade"))
         rng = random.Random()
         items = rng.sample(lvl.params["questions"], min(ASK[eid], len(lvl.params["questions"])))
         return [e.problem(i, rng) for i in items]
