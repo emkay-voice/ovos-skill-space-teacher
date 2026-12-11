@@ -24,6 +24,7 @@ sys.path.insert(0, join(ROOT, "tools"))
 
 import transcript                       # noqa: E402
 from ovos_skill_space_teacher import board   # noqa: E402
+from ovos_teacher_core.speech import FullDate, time_value   # noqa: E402
 
 LANGS = {"da": "da-DK", "en": "en-US"}
 CPH = ZoneInfo("Europe/Copenhagen")
@@ -125,7 +126,7 @@ def answers_page(short, L):
         s = transcript.make(lang, place, when)
         r = s._teacher().renderer
         name = transcript.PLACES[place][0] if place in transcript.PLACES else L["no_place"]
-        stamp = s.date_words(when.date(), r, dt.date(1, 1, 1)).written + " · " + s.clock_words(when, r).written
+        stamp = time_value(r, FullDate(when.date(), year=True)).written + " · " + time_value(r, when).written
         out += [f"## {L['scene'].format(place=name, when=stamp)}", ""]
         for kind in kinds:
             a = s.sky_answer("", kind)

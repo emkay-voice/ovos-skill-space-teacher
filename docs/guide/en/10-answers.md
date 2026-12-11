@@ -103,7 +103,7 @@ This is what the teacher answers – worked out by the teacher itself for fixed 
 **Question: "What's happening in the sky?"**
 
 > This is what's happening in the sky in the next 31 days.  
-> Monday, December 14, the Geminids shooting stars are at their best.  
+> Monday, the Geminids shooting stars are at their best.  
 > Monday, December 21 is the solstice and the shortest day of the year here – from then on the days get longer.  
 > Thursday, December 24, the full moon is a supermoon – closer than usual, about 357 000 kilometres away, and a little bigger and brighter.  
 > Sunday, December 27, the Moon is right next to Jupiter.  

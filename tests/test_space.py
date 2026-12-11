@@ -184,7 +184,8 @@ def test_far_north_and_south(skill):
     skill.state["loc"] = loc("Sydney", -33.87, 151.21, "Australia/Sydney", "AU", "NSW")
     skill.clock = dt.datetime(2026, 12, 19, 21, tzinfo=ZoneInfo("Australia/Sydney"))
     a = skill.sky_answer("hvilken fase er månen i")
-    assert a.drawing["south"] is True and "scale(-1 1)" in board.svg(a.board())
+    assert a.drawing["kind"] == "svg" and "scale(-1 1)" in a.drawing["svg"]
+    assert board.svg(a.board()).startswith("<svg")
 
 
 @pytest.mark.parametrize("where", [{}, OVOS_DEFAULT, {"city": {"name": "Somewhere"}}])
@@ -207,17 +208,19 @@ def test_kvistgaard_tonight_in_danish(skill):
 
 
 def test_times_said_and_written(skill):
+    # teacher-core's words, the way the answers use them
+    from ovos_teacher_core.speech import FullDate, time_value
     r = skill._teacher().renderer
     t = dt.datetime(2026, 12, 10, 15, 35, 40, tzinfo=CPH)
-    c = skill.clock_words(t, r)
+    c = time_value(r, t)
     assert (c.said, c.written) == ("15 36", "15.36")
-    c = skill.clock_words(dt.datetime(2026, 12, 10, 8, 5, tzinfo=CPH), r)
+    c = time_value(r, dt.datetime(2026, 12, 10, 8, 5, tzinfo=CPH))
     assert (c.said, c.written) == ("8 nul 5", "8.05")
     skill.state["lang"] = "en-US"
     r = skill._teacher().renderer
-    c = skill.clock_words(t, r)
+    c = time_value(r, t)
     assert (c.said, c.written) == ("3:36 PM", "3:36 PM")
-    d = skill.date_words(dt.date(2026, 12, 14), r, dt.date(2026, 12, 10))
+    d = time_value(r, FullDate(dt.date(2026, 12, 14), year=False))
     assert (d.said, d.written) == ("Monday, December fourteenth", "Monday, December 14")
 
 
@@ -229,12 +232,13 @@ def test_the_eclipse_of_the_sun_always_warns_about_looking(skill):
 
 
 def test_common_query(skill):
-    data = skill.answer_question("hvornår er det fuldmåne")
-    assert data["conf"] >= 0.9 and "24." in " ".join(data["board"]["lines"])
+    a = skill.answer_question("hvornår er det fuldmåne")
+    assert a.conf >= 0.9 and "24." in " ".join(w for _, w in a.lines)
     assert skill.answer_question("hvem var H.C. Andersen") is None
-    msg = Message("question:action", {"skill_id": skill.skill_id, "callback_data": {"kind": "own", **data}})
+    data = skill.quick_answer("hvornår er det fuldmåne")
+    msg = Message("question:action", {"skill_id": skill.skill_id, "callback_data": data})
     skill.handle_question_action(msg)
-    assert skill.boards and skill.said == [data["answer"]]
+    assert skill.boards and skill.said == [s for s, _ in a.lines]
 
 
 def test_intents(skill):
@@ -381,9 +385,9 @@ def test_the_map_is_offered_after_tonight(skill):
     r = skill._teacher().renderer
     assert r.line("qa_offer_map") in skill.said
     assert skill.boards[-1]["drawing"]["kind"] == "map"
-    data = skill.answer_question("hvilke planeter kan jeg se i aften")
-    assert data["offer"] == "qa_offer_map" and data["then"] == "map"
-    assert "offer" not in skill.answer_question("hvornår går solen ned")
+    a = skill.answer_question("hvilke planeter kan jeg se i aften")
+    assert a.offer == "qa_offer_map" and a.then == "map"
+    assert skill.answer_question("hvornår går solen ned").offer is None
 
 
 def test_which_constellation_a_planet_is_in(skill):
@@ -466,7 +470,7 @@ def test_the_pictures_are_there_credited_and_shown(skill):
         assert f"`{pid}.jpg`" in credits and PICTURE_CREDITS[pid] in credits
         assert PICTURE_CREDITS[pid] in ("NASA", "NASA/JPL", "NASA/JPL-Caltech")    # nothing by a third party
     skill.has_screen = lambda: True
-    skill.show_picture("day_night")
+    skill.before_talk("day_night")
     b = skill.boards[-1]
     assert b["drawing"]["kind"] == "picture" and b["drawing"]["credit"] == "Billede: NASA"
     assert "data:image/jpeg;base64," in board.svg(b) and "Apollo 17" in skill.said[-1]
@@ -474,7 +478,7 @@ def test_the_pictures_are_there_credited_and_shown(skill):
 
 def test_no_picture_without_a_screen(skill):
     skill.has_screen = lambda: False
-    skill.show_picture("day_night")
+    skill.before_talk("day_night")
     assert skill.boards == [] and skill.said == []
 
 
@@ -482,11 +486,11 @@ def test_the_calm_starry_screen(skill):
     skill.has_screen = lambda: True
     skill.handle_calm(Message("x", {"utterance": "vis mig stjernehimlen"}))
     b = skill.boards[-1]
-    assert b["drawing"]["kind"] == "calm" and len(b["drawing"]["stars"]) > 500
-    assert board.svg(b).count("<text") == 0          # only the sky – no words on it
-    skill._calm_tick()
+    assert b["drawing"]["kind"] == "full" and b["drawing"]["svg"].count("<circle") > 500
+    assert b["drawing"]["svg"].count("<text") == 0 and board.svg(b).count("<text") == 0   # only the sky
+    skill._repeat_tick()
     assert len(skill.boards) == 2
-    assert skill.stop() and skill._calm_left == 0
+    assert skill.stop() and skill._repeating is None
 
 
 def test_the_calm_screen_needs_a_screen(skill):

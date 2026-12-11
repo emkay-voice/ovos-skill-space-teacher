@@ -103,7 +103,7 @@ Her er, hvad læreren svarer – regnet ud af læreren selv for faste steder og 
 **Spørgsmål: "Hvad sker der på himlen den næste tid?"**
 
 > Det her sker på himlen de næste 31 dage.  
-> Mandag den 14. december er stjerneskudssværmen geminiderne på sit højeste.  
+> Mandag er stjerneskudssværmen geminiderne på sit højeste.  
 > Mandag den 21. december er der solhverv og årets korteste dag her – derefter bliver dagene længere.  
 > Torsdag den 24. december er fuldmånen en supermåne – tættere på end ellers, omkring 357 000 kilometer væk, og lidt større og klarere.  
 > Søndag den 27. december står Månen lige ved siden af Jupiter.  

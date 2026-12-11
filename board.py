@@ -1,18 +1,15 @@
-"""The screen: the answer written as it is said, on the dark board – and the
-Moon drawn in its phase, as it looks from here tonight.
+"""The teacher's own drawings: the Moon in its phase (beside an answer on
+teacher-core's board), the star map (its own board, the text on its right) and
+the starry sky with nothing else (the calm screen, the whole of the board).
 
-Emkay's colours, as teacher-core's board (emkay-voice/design). A board::
-
-    {"title": "Himlen i aften", "place": "Kvistgård",
-     "lines": ["Solen gik ned kl. 15.35 …", "…"], "current": "…",
-     "drawing": {"kind": "moon", "angle": 19.4, "lit": 3}}
+Emkay's colours, as teacher-core's board (emkay-voice/design).
 """
 import math
 from html import escape
-from os.path import dirname, join
 from textwrap import wrap
 
-from ovos_teacher_core.board import ACCENT, BACKGROUND, CARD, DIM, LINE, TEXT
+from ovos_teacher_core import board as core
+from ovos_teacher_core.board import ACCENT, BACKGROUND, DIM, LINE, TEXT
 
 FONT = 'font-family="DejaVu Sans, Arial, sans-serif"'
 MOONLIGHT = "#f1ead2"
@@ -112,75 +109,27 @@ def map_svg(board: dict, width: int = 960, height: int = 600) -> str:
     return "".join(out)
 
 
-def calm_svg(board: dict, width: int = 960, height: int = 600) -> str:
+def moon_svg(angle: float, south: bool = False, label: str = "") -> str:
+    """The Moon in its phase with what it says under it – the drawing beside an
+    answer. South of the equator it is seen the other way up: it grows from the left."""
+    cx, cy, r = 150, 140, 110
+    drawn = moon(cx, cy, r, float(angle))
+    if south:
+        drawn = f'<g transform="translate({2 * cx} 0) scale(-1 1)">{drawn}</g>'
+    text = (f'<text x="{cx}" y="{cy + r + 44}" {FONT} font-size="26" fill="{DIM}" '
+            f'text-anchor="middle">{escape(label)}</text>') if label else ""
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">{drawn}{text}</svg>'
+
+
+def calm_svg(d: dict, width: int = 960, height: int = 600) -> str:
     """The starry sky over you and nothing else – a calm screen for the evening."""
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">'
             f'<rect width="{width}" height="{height}" fill="#000"/>'
-            f'{sky_map(board["drawing"], width / 2, height / 2, height / 2 - 12)}</svg>')
-
-
-def picture(drawing: dict, x: float, y: float, w: float, h: float) -> str:
-    """A picture from pictures/ fitted in a box, with its credit under it."""
-    import base64
-    path = join(dirname(__file__), "pictures", f'{drawing["id"]}.jpg')
-    with open(path, "rb") as f:
-        data = base64.b64encode(f.read()).decode("ascii")
-    return (f'<image x="{x}" y="{y}" width="{w}" height="{h - 30}" preserveAspectRatio="xMidYMid meet" '
-            f'href="data:image/jpeg;base64,{data}"/>'
-            f'<text x="{x + w / 2}" y="{y + h - 6}" {FONT} font-size="18" fill="{DIM}" '
-            f'text-anchor="middle">{escape(drawing.get("credit") or "")}</text>')
+            f'{sky_map(d, width / 2, height / 2, height / 2 - 12)}</svg>')
 
 
 def svg(board: dict, width: int = 960, height: int = 600) -> str:
-    kind = (board.get("drawing") or {}).get("kind")
-    if kind == "map":
+    """The star map on its own board; everything else on teacher-core's."""
+    if (board.get("drawing") or {}).get("kind") == "map":
         return map_svg(board, width, height)
-    if kind == "calm":
-        return calm_svg(board, width, height)
-    pad = 40
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">',
-           f'<rect width="{width}" height="{height}" fill="{BACKGROUND}"/>',
-           f'<rect x="16" y="16" width="{width - 32}" height="{height - 32}" rx="28" fill="{CARD}" '
-           f'stroke="{LINE}" stroke-width="3"/>']
-    drawing = board.get("drawing") or {}
-    right = {"moon": 300, "picture": 400}.get(drawing.get("kind"), 0)
-    y = pad + 56
-    title = board.get("title") or ""
-    if title:
-        size = 56 if len(title) <= 24 else max(34, int(56 * 24 / len(title)))
-        out.append(f'<text x="{pad + 20}" y="{y}" {FONT} font-size="{size}" font-weight="bold" '
-                   f'fill="{TEXT}">{escape(title)}</text>')
-    if board.get("place"):
-        y += 36
-        out.append(f'<text x="{pad + 22}" y="{y}" {FONT} font-size="26" fill="{DIM}">{escape(board["place"])}</text>')
-    y += 22
-    out.append(f'<line x1="{pad + 20}" y1="{y}" x2="{width - pad - 20}" y2="{y}" stroke="{LINE}" stroke-width="3"/>')
-    if drawing.get("kind") == "picture":
-        out.append(picture(drawing, width - pad - right, y + 20, right - 10, height - y - pad - 20))
-    elif right:
-        cx, cy, r = width - pad - right / 2, y + 40 + (height - y - 2 * pad) / 2 - 20, 110
-        drawn = moon(cx, cy, r, float(drawing.get("angle", 0)))
-        if drawing.get("south"):
-            # south of the equator the Moon is seen the other way up: it grows from the left
-            drawn = f'<g transform="translate({2 * cx} 0) scale(-1 1)">{drawn}</g>'
-        out.append(drawn)
-        if drawing.get("label"):
-            out.append(f'<text x="{cx}" y="{cy + r + 44}" {FONT} font-size="26" fill="{DIM}" '
-                       f'text-anchor="middle">{escape(drawing["label"])}</text>')
-    lines = board.get("lines") or []
-    current = board.get("current")
-    size = 30 if len(" ".join(lines)) < 260 else 25
-    chars = int((width - 2 * pad - 40 - right) / (size * 0.55))
-    rows = []
-    for line in lines:
-        for part in wrap(line, chars) or [""]:
-            rows.append((part, line == current))
-    room = int((height - y - pad - 10) / (size * 1.35))
-    for text, now in rows[-room:]:
-        y += int(size * 1.35)
-        colour = ACCENT if now else DIM
-        weight = ' font-weight="bold"' if now else ""
-        out.append(f'<text x="{pad + 20}" y="{y}" {FONT} font-size="{size}"{weight} fill="{colour}">'
-                   f'{escape(text)}</text>')
-    out.append("</svg>")
-    return "".join(out)
+    return core.svg(board, width, height)

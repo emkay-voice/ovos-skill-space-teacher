@@ -9,42 +9,7 @@ Every text in Danish and English, one line each. Write your name, your role (ast
 | `subject` | Rumlæreren |  |  |
 | `title_no_place` | Hvor er du? |  |  |
 | `no_place` | Jeg ved ikke, hvor du er, så jeg kan ikke regne din himmel ud – himlen ser forskellig ud fra hvert sted på Jorden. Sæt din by i kontrolpanelet under Placering, så kan jeg fortælle dig det. |  |  |
-| `clock_said` | {hour} {mm}{ampm} |  |  |
-| `clock_said_hour` | {hour}{ampm} |  |  |
-| `clock_said_low` | {hour} nul {m}{ampm} |  |  |
-| `clock_written` | {hour}.{mm}{ampm} |  |  |
-| `clock_am` |  |  |  |
-| `clock_pm` |  |  |  |
-| `date_today` | i dag |  |  |
-| `date_tomorrow` | i morgen |  |  |
 | `date` | {weekday} den {day}. {month} |  |  |
-| `date_said` | {weekday} den {day} {month} |  |  |
-| `date_year` | {weekday} den {day}. {month} {year} |  |  |
-| `date_year_said` | {weekday} den {day} {month} {year} |  |  |
-| `day_ordinals` | første,anden,tredje,fjerde,femte,sjette,syvende,ottende,niende,tiende,ellevte,tolvte,trettende,fjortende,femtende,sekstende,syttende,attende,nittende,tyvende,enogtyvende,toogtyvende,treogtyvende,fireogtyvende,femogtyvende,seksogtyvende,syvogtyvende,otteogtyvende,niogtyvende,tredivte,enogtredivte |  |  |
-| `weekday_0` | mandag |  |  |
-| `weekday_1` | tirsdag |  |  |
-| `weekday_2` | onsdag |  |  |
-| `weekday_3` | torsdag |  |  |
-| `weekday_4` | fredag |  |  |
-| `weekday_5` | lørdag |  |  |
-| `weekday_6` | søndag |  |  |
-| `month_1` | januar |  |  |
-| `month_2` | februar |  |  |
-| `month_3` | marts |  |  |
-| `month_4` | april |  |  |
-| `month_5` | maj |  |  |
-| `month_6` | juni |  |  |
-| `month_7` | juli |  |  |
-| `month_8` | august |  |  |
-| `month_9` | september |  |  |
-| `month_10` | oktober |  |  |
-| `month_11` | november |  |  |
-| `month_12` | december |  |  |
-| `dur_hour` | {n} time |  |  |
-| `dur_hours` | {n} timer |  |  |
-| `dur_minute` | {n} minut |  |  |
-| `dur_minutes` | {n} minutter |  |  |
 | `dir_n` | nord |  |  |
 | `dir_ne` | nordøst |  |  |
 | `dir_e` | øst |  |  |
@@ -157,7 +122,6 @@ Every text in Danish and English, one line each. Write your name, your role (ast
 | `eclipse_sun_total` | Den næste solformørkelse, man kan se herfra, er {day}: omkring klokken {time} dækker Månen hele Solen, og i et par minutter bliver dagen til nat. |  |  |
 | `eclipse_sun_safe` | Kig aldrig direkte på Solen – heller ikke med solbriller. Brug rigtige solformørkelsesbriller, eller lav en hulkamera af en papkasse. |  |  |
 | `eclipse_sun_none` | Der er ingen solformørkelse at se herfra de næste {years} år. |  |  |
-| `clock_hours` | 24 |  |  |
 | `title_map` | Stjernekortet |  |  |
 | `map_n` | N |  |  |
 | `map_e` | Ø |  |  |
@@ -699,42 +663,7 @@ Every text in Danish and English, one line each. Write your name, your role (ast
 | `subject` | Space Teacher |  |  |
 | `title_no_place` | Where are you? |  |  |
 | `no_place` | I don't know where you are, so I can't work out your sky – the sky looks different from every place on Earth. Set your town in the control panel under Location, and then I can tell you. |  |  |
-| `clock_said` | {hour}:{mm} {ampm} |  |  |
-| `clock_said_hour` | {hour} {ampm} |  |  |
-| `clock_said_low` | {hour}:0{m} {ampm} |  |  |
-| `clock_written` | {hour}:{mm} {ampm} |  |  |
-| `clock_am` | AM |  |  |
-| `clock_pm` | PM |  |  |
-| `date_today` | today |  |  |
-| `date_tomorrow` | tomorrow |  |  |
 | `date` | {weekday}, {month} {day} |  |  |
-| `date_said` | {weekday}, {month} {day} |  |  |
-| `date_year` | {weekday}, {month} {day}, {year} |  |  |
-| `date_year_said` | {weekday}, {month} {day}, {year} |  |  |
-| `day_ordinals` | first,second,third,fourth,fifth,sixth,seventh,eighth,ninth,tenth,eleventh,twelfth,thirteenth,fourteenth,fifteenth,sixteenth,seventeenth,eighteenth,nineteenth,twentieth,twenty-first,twenty-second,twenty-third,twenty-fourth,twenty-fifth,twenty-sixth,twenty-seventh,twenty-eighth,twenty-ninth,thirtieth,thirty-first |  |  |
-| `weekday_0` | Monday |  |  |
-| `weekday_1` | Tuesday |  |  |
-| `weekday_2` | Wednesday |  |  |
-| `weekday_3` | Thursday |  |  |
-| `weekday_4` | Friday |  |  |
-| `weekday_5` | Saturday |  |  |
-| `weekday_6` | Sunday |  |  |
-| `month_1` | January |  |  |
-| `month_2` | February |  |  |
-| `month_3` | March |  |  |
-| `month_4` | April |  |  |
-| `month_5` | May |  |  |
-| `month_6` | June |  |  |
-| `month_7` | July |  |  |
-| `month_8` | August |  |  |
-| `month_9` | September |  |  |
-| `month_10` | October |  |  |
-| `month_11` | November |  |  |
-| `month_12` | December |  |  |
-| `dur_hour` | {n} hour |  |  |
-| `dur_hours` | {n} hours |  |  |
-| `dur_minute` | {n} minute |  |  |
-| `dur_minutes` | {n} minutes |  |  |
 | `dir_n` | north |  |  |
 | `dir_ne` | north-east |  |  |
 | `dir_e` | east |  |  |
@@ -847,7 +776,6 @@ Every text in Danish and English, one line each. Write your name, your role (ast
 | `eclipse_sun_total` | The next eclipse of the Sun you can see from here is {day}: at about {time} the Moon covers the whole Sun, and for a few minutes day turns to night. |  |  |
 | `eclipse_sun_safe` | Never look straight at the Sun – not even with sunglasses. Use real eclipse glasses, or make a pinhole viewer from a box. |  |  |
 | `eclipse_sun_none` | There's no eclipse of the Sun to see from here in the next {years} years. |  |  |
-| `clock_hours` | 12 |  |  |
 | `title_map` | Star map |  |  |
 | `map_n` | N |  |  |
 | `map_e` | E |  |  |
