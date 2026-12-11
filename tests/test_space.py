@@ -286,11 +286,10 @@ def test_how_big_with_numbers_and_mars_age(skill):
     p = HowBig().problem("mars_age", random.Random(3))
     assert p.answer == round(p.data["age"] / 1.88) and p.answer in p.choices
     assert skill.parse_answer(f"omkring {p.answer}", p, "da-DK") == p.answer
-    # the questions in a fixed order – a talk picks them at random
-    skill.talk_questions = lambda eid, learner: [HowBig().problem(q, random.Random(1))
-                                                 for q in ("earths_in_sun", "jupiter_earths", "walk_moon")]
-    text = _talk(skill, "hvor stort", ["jeg hedder Ida", "jeg er syv år", "en million", "elleve", "ni år"])
-    assert "Solen er 109 gange så bred som Jorden" in text or "elleve" in text
+    # one question: a talk asks its questions in an order of its own
+    skill.talk_questions = lambda eid, learner: [HowBig().problem("earths_in_sun", random.Random(1))]
+    text = _talk(skill, "hvor stort", ["jeg hedder Ida", "jeg er syv år", "en million"])
+    assert "Ja, det er rigtigt" in text and "Solen er 109 gange så bred som Jorden" in text
 
 
 def test_the_first_lesson_is_day_and_night_for_the_youngest(skill):
