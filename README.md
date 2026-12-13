@@ -258,6 +258,10 @@ not reviewed. Corrections go through OVOS Localize like every other skill.
 ## Tags
 #education #teacher #astronomy #space #sky #family
 
+## Questions and ideas
+
+Ask, share an idea or show what you made in [Teachers](https://github.com/orgs/emkay-voice/discussions/categories/teachers) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/ovos-skill-space-teacher/issues).
+
 ## License
 
 Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
