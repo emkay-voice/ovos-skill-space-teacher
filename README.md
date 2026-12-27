@@ -244,6 +244,36 @@ assistant, whether it writes on the screen, and whether it may fetch the
 space station's orbit, the news from space and the probes' distances – each on its own, all off to
 begin with.
 
+## Without the control panel
+
+The settings are in `~/.config/mycroft/skills/ovos-skill-space-teacher.emkay-voice/settings.json`:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `practice_count` | `6` | Questions or problems per lesson, 3–20 |
+| `explain` | `"normal"` | `"normal"`: a level the learner already knows starts with one done together. `"short"`: straight to practice |
+| `answer_seconds` | `60` | How long the teacher waits for an answer before asking again, 20–300 seconds |
+| `answer_questions` | `true` | Answer questions about the subject when they're asked of the assistant, before Wikipedia and others, and offer to show more |
+| `show_board` | `true` | Write on the screen while the teacher talks |
+| `demo_pause` | `2` | "Show me all the examples": the pause between them, in seconds |
+| `iss` | `false` | The space station's passes: fetches its orbit from [CelesTrak](https://celestrak.org) once a day |
+| `space_news` | `false` | Launches, landings and who is in space: fetched from [Launch Library 2](https://thespacedevs.com) |
+| `probes` | `false` | How far Voyager and the other probes are: fetched from NASA/JPL's [Horizons](https://ssd.jpl.nasa.gov/horizons/) once a day |
+| `learners_file` | not set | Another file for the learners and their progress than the one all the teachers share |
+
+For example, to let it find when the space station passes:
+
+```json
+{
+  "iss": true
+}
+```
+
+OpenVoiceOS makes the file the first time the skill runs: add your line inside its `{ }` and keep
+the rest. Changes work from the next lesson; restart OpenVoiceOS after changing `learners_file`.
+
+Nothing about the device or the place is sent to any of the three.
+
 ## Languages
 
 All 14 Emkay languages: ca-ES, da-DK, de-DE, en-US, es-ES, eu-ES, fr-FR,
