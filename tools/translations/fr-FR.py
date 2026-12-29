@@ -127,6 +127,7 @@ F = {
  "q_meteors.voc": ["étoile filante", "étoiles filantes", "pluie de météores", "météores", "géminides", "perséides",
                    "quadrantides", "lyrides", "orionides", "léonides", "ursides"],
  "q_eclipse.voc": ["éclipse", "éclipses"],
+ "q_explain.voc": ["qu'est-ce qu", "qu'est-ce que", "c'est quoi", "pourquoi", "comment se produit", "que se passe-t-il", "explique", "explique-moi"],
  "q_eclipse_sun.voc": ["éclipse de soleil", "éclipse solaire", "éclipses de soleil"],
  "q_eclipse_moon.voc": ["éclipse de lune", "éclipse lunaire", "lune de sang", "éclipses de lune"],
  "day_today.voc": ["aujourd'hui", "ce soir"],
@@ -148,7 +149,7 @@ F = {
  "meteors.intent": ["quand y a-t-il des étoiles filantes", "quand est la prochaine pluie de météores",
                     "y a-t-il des étoiles filantes cette nuit", "quand sont les (géminides|perséides|quadrantides|lyrides|orionides|léonides)"],
  "eclipse.intent": ["quand est la prochaine éclipse", "quand est la prochaine éclipse de soleil", "quand est la prochaine éclipse de lune",
-                    "quand puis-je voir une éclipse", "quand y a-t-il une lune de sang"],
+                    "quand puis-je voir une éclipse", "quand y a-t-il une lune de sang", "qu'est-ce qu'une éclipse de soleil", "qu'est-ce qu'une éclipse de lune", "c'est quoi une éclipse", "pourquoi y a-t-il une éclipse de soleil"],
 }
 
 

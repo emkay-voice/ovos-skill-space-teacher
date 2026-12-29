@@ -42,6 +42,7 @@ in the evening. Earthrise: NASA.
 - "Which planets can I see tonight?", "Can I see Jupiter tonight?"
 - "When are there shooting stars?", "When are the Perseids?"
 - "When is the next eclipse?", "When is the next solar eclipse?"
+- "What is a solar eclipse?", "Why is there an eclipse of the Moon?" – explained in a few sentences, with a drawing that moves
 - "What's my star sign?", "Where is the Sun among the stars?"
 - "What can I find in the sky tonight?"
 - "What's happening in the sky?" – the next month's oppositions, planets close together, the Moon next to a planet, supermoons, equinoxes and solstices, eclipses and shooting stars, worked out on the device

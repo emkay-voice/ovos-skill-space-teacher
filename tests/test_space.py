@@ -144,7 +144,7 @@ QUESTIONS = {
               "when is sunrise tomorrow": "q_sunrise", "what phase is the moon in": "q_moon_phase",
               "when is the next full moon": "q_full_moon", "which planets can I see tonight": "q_planets",
               "can I see Saturn tonight": "planet:saturn", "when are there shooting stars": "q_meteors",
-              "when is the next solar eclipse": "q_eclipse_sun", "when is the next lunar eclipse": "q_eclipse_moon",
+              "when is the next solar eclipse": "q_eclipse_sun", "what is the next eclipse": "q_eclipse", "when is the next lunar eclipse": "q_eclipse_moon",
               "what is my star sign": "q_sun_sign", "when can I see the space station": "q_iss",
               "who is in space right now": "q_people", "when is the next rocket launch": "q_launches",
               "what's on nasa tv": "q_live", "where is voyager 1": "q_probes",
@@ -222,6 +222,26 @@ def test_times_said_and_written(skill):
     assert (c.said, c.written) == ("3:36 PM", "3:36 PM")
     d = time_value(r, FullDate(dt.date(2026, 12, 14), year=False))
     assert (d.said, d.written) == ("Monday, December fourteenth", "Monday, December 14")
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_what_an_eclipse_is_is_explained_and_drawn(skill, lang):
+    """"What is a solar eclipse?" is not "when is the next one?" – and needs no place."""
+    import xml.etree.ElementTree as ET
+    from pathlib import Path
+    skill.state["lang"] = lang
+    skill.sky_place = lambda: None
+    golden = Path(__file__).parents[1] / "test" / "end2end" / f"golden_utterances_{lang}.jsonl"
+    asked = [json.loads(x)["utterance"] for x in golden.read_text(encoding="utf-8").splitlines() if x.strip()][-2:]
+    r = skill._teacher().renderer
+    for q, kind, line in zip(asked, ("q_eclipse_sun", "q_eclipse_moon"), ("talk_eclipses_3", "talk_eclipses_2")):
+        a = skill.answer_question(q)
+        assert a.kind == kind and a.lines[1][0] == r.line(line), (lang, q)
+        for i in range(len(a.lines)):
+            svg = skill.draw_board(json.loads(json.dumps(a.board(i))))
+            assert svg.startswith("<svg") and "<animate" in svg or "glasses" == a.drawing_at(i)["scene"]
+            ET.fromstring(svg)
+    assert skill.answer_question(asked[0]).lines[-1][0] == r.line("eclipse_sun_safe")
 
 
 def test_the_eclipse_of_the_sun_always_warns_about_looking(skill):

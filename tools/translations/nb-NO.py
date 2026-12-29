@@ -123,6 +123,7 @@ F = {
  "q_meteors.voc": ["stjerneskudd", "meteorsverm", "meteorer", "geminidene", "perseidene", "kvadrantidene", "lyridene",
                    "orionidene", "leonidene", "ursidene"],
  "q_eclipse.voc": ["formørkelse", "formørkelser"],
+ "q_explain.voc": ["hva er en", "hva er", "hva skjer", "hvorfor", "hvordan oppstår", "forklar"],
  "q_eclipse_sun.voc": ["solformørkelse", "solformørkelser"],
  "q_eclipse_moon.voc": ["måneformørkelse", "måneformørkelser", "blodmåne"],
  "day_today.voc": ["i dag", "i kveld"],
@@ -143,7 +144,7 @@ F = {
  "meteors.intent": ["når er det stjerneskudd", "når er neste meteorsverm", "er det stjerneskudd i natt",
                     "når er (geminidene|perseidene|kvadrantidene|lyridene|orionidene|leonidene)"],
  "eclipse.intent": ["når er neste formørkelse", "når er neste solformørkelse", "når er neste måneformørkelse",
-                    "når kan jeg se en formørkelse", "når er det blodmåne"],
+                    "når kan jeg se en formørkelse", "når er det blodmåne", "hva er en solformørkelse", "hva er en måneformørkelse", "hvorfor blir det solformørkelse", "hvordan oppstår en måneformørkelse"],
 }
 
 

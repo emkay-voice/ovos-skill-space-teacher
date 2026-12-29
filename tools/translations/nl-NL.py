@@ -124,6 +124,7 @@ F = {
  "q_meteors.voc": ["vallende ster", "vallende sterren", "meteorenzwerm", "meteoren", "geminiden", "perseïden", "perseiden",
                    "quadrantiden", "lyriden", "orioniden", "leoniden", "ursiden"],
  "q_eclipse.voc": ["verduistering", "verduisteringen", "eclips"],
+ "q_explain.voc": ["wat is een", "wat is", "wat gebeurt er", "waarom", "hoe ontstaat", "leg uit"],
  "q_eclipse_sun.voc": ["zonsverduistering", "zonsverduisteringen"],
  "q_eclipse_moon.voc": ["maansverduistering", "maansverduisteringen", "bloedmaan"],
  "day_today.voc": ["vandaag", "vanavond"],
@@ -144,7 +145,7 @@ F = {
  "meteors.intent": ["wanneer zijn er vallende sterren", "wanneer is de volgende meteorenzwerm", "zijn er vannacht vallende sterren",
                     "wanneer zijn de (geminiden|perseïden|quadrantiden|lyriden|orioniden|leoniden)"],
  "eclipse.intent": ["wanneer is de volgende verduistering", "wanneer is de volgende zonsverduistering",
-                    "wanneer is de volgende maansverduistering", "wanneer kan ik een verduistering zien", "wanneer is er een bloedmaan"],
+                    "wanneer is de volgende maansverduistering", "wanneer kan ik een verduistering zien", "wanneer is er een bloedmaan", "wat is een zonsverduistering", "wat is een maansverduistering", "waarom is er een zonsverduistering", "hoe ontstaat een maansverduistering"],
 }
 
 

@@ -122,6 +122,7 @@ F = {
  "q_meteors.voc": ["stella cadente", "stelle cadenti", "sciame meteorico", "pioggia di stelle", "meteore", "geminidi",
                    "perseidi", "quadrantidi", "liridi", "orionidi", "leonidi", "ursidi", "lacrime di san lorenzo"],
  "q_eclipse.voc": ["eclissi"],
+ "q_explain.voc": ["che cos'è", "cos'è", "che cosa è", "cosa succede", "perché", "come avviene", "come si forma", "spiega", "spiegami"],
  "q_eclipse_sun.voc": ["eclissi di sole", "eclissi solare"],
  "q_eclipse_moon.voc": ["eclissi di luna", "eclissi lunare", "luna di sangue"],
  "day_today.voc": ["oggi", "stasera"],
@@ -142,7 +143,7 @@ F = {
  "meteors.intent": ["quando ci sono le stelle cadenti", "quando è il prossimo sciame meteorico", "ci sono stelle cadenti stanotte",
                     "quando ci sono le (geminidi|perseidi|quadrantidi|liridi|orionidi|leonidi)"],
  "eclipse.intent": ["quando è la prossima eclissi", "quando è la prossima eclissi di sole", "quando è la prossima eclissi di luna",
-                    "quando posso vedere un'eclissi", "quando c'è la luna di sangue"],
+                    "quando posso vedere un'eclissi", "quando c'è la luna di sangue", "che cos'è un'eclissi di sole", "che cos'è un'eclissi di luna", "perché c'è un'eclissi di sole", "come avviene un'eclissi di luna"],
 }
 
 

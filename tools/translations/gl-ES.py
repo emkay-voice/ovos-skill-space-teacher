@@ -123,6 +123,7 @@ F = {
  "q_meteors.voc": ["estrela fugaz", "estrelas fugaces", "chuvia de estrelas", "chuvia de meteoros", "meteoros", "xemínidas",
                    "perseidas", "cuadrántidas", "líridas", "oriónidas", "leónidas", "úrsidas"],
  "q_eclipse.voc": ["eclipse", "eclipses"],
+ "q_explain.voc": ["que é", "que pasa", "por que", "como se produce", "como ocorre", "explica", "explícame"],
  "q_eclipse_sun.voc": ["eclipse de sol", "eclipse solar", "eclipses de sol"],
  "q_eclipse_moon.voc": ["eclipse de lúa", "eclipse lunar", "lúa de sangue", "eclipses de lúa"],
  "day_today.voc": ["hoxe", "esta noitiña"],
@@ -143,7 +144,7 @@ F = {
  "meteors.intent": ["cando hai estrelas fugaces", "cando é a próxima chuvia de estrelas", "hai estrelas fugaces esta noite",
                     "cando son as (xemínidas|perseidas|cuadrántidas|líridas|oriónidas|leónidas)"],
  "eclipse.intent": ["cando é a próxima eclipse", "cando é a próxima eclipse de sol", "cando é a próxima eclipse de lúa",
-                    "cando podo ver unha eclipse", "cando hai lúa de sangue"],
+                    "cando podo ver unha eclipse", "cando hai lúa de sangue", "que é unha eclipse de sol", "que é unha eclipse de lúa", "por que hai unha eclipse de sol", "como se produce unha eclipse de lúa"],
 }
 
 

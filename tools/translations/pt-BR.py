@@ -92,8 +92,9 @@ F.update({
                     "quando são as (gemínidas|perseidas|quadrântidas|líridas|oriônidas|leônidas)"],
  "moon.intent": ["em que fase está a lua", "quando é lua cheia", "quando é a próxima lua cheia", "quando é lua nova",
                  "onde está a lua", "quando a lua nasce", "hoje é lua cheia"],
+ "q_explain.voc": ["o que é", "o que acontece", "por que", "como acontece", "como ocorre", "explique", "explica"],
  "eclipse.intent": ["quando é o próximo eclipse", "quando é o próximo eclipse do sol", "quando é o próximo eclipse da lua",
-                    "quando eu posso ver um eclipse", "quando tem lua de sangue"],
+                    "quando eu posso ver um eclipse", "quando tem lua de sangue", "o que é um eclipse do sol", "o que é um eclipse da lua", "por que acontece um eclipse do sol", "como acontece um eclipse da lua"],
 })
 
 

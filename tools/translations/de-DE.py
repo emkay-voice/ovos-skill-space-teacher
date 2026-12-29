@@ -125,6 +125,7 @@ F = {
  "q_meteors.voc": ["sternschnuppe", "sternschnuppen", "meteorschauer", "meteore", "geminiden", "perseiden", "quadrantiden",
                    "lyriden", "orioniden", "leoniden", "ursiden"],
  "q_eclipse.voc": ["finsternis", "finsternisse"],
+ "q_explain.voc": ["was ist eine", "was ist", "was passiert", "warum", "wie entsteht", "wie entstehen", "erkläre", "erklär"],
  "q_eclipse_sun.voc": ["sonnenfinsternis", "sonnenfinsternisse"],
  "q_eclipse_moon.voc": ["mondfinsternis", "mondfinsternisse", "blutmond"],
  "day_today.voc": ["heute", "heute abend"],
@@ -145,7 +146,7 @@ F = {
  "meteors.intent": ["wann gibt es sternschnuppen", "wann ist der nächste meteorschauer", "gibt es heute nacht sternschnuppen",
                     "wann sind die (geminiden|perseiden|quadrantiden|lyriden|orioniden|leoniden)"],
  "eclipse.intent": ["wann ist die nächste finsternis", "wann ist die nächste sonnenfinsternis", "wann ist die nächste mondfinsternis",
-                    "wann kann ich eine finsternis sehen", "wann gibt es einen blutmond"],
+                    "wann kann ich eine finsternis sehen", "wann gibt es einen blutmond", "was ist eine sonnenfinsternis", "was ist eine mondfinsternis", "warum gibt es eine sonnenfinsternis", "wie entsteht eine mondfinsternis"],
 }
 
 

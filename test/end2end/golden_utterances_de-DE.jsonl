@@ -51,3 +51,5 @@
 {"utterance": "was kann ich heute abend am himmel sehen", "lang": "de-DE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
 {"utterance": "was ist heute abend am himmel", "lang": "de-DE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
 {"utterance": "erzähl mir vom himmel heute abend", "lang": "de-DE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
+{"utterance": "was ist eine sonnenfinsternis", "lang": "de-DE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "was ist eine mondfinsternis", "lang": "de-DE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}

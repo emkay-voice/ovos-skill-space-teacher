@@ -51,3 +51,5 @@
 {"utterance": "zer ikus dezaket zeruan gaur gauean", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
 {"utterance": "zer dago zeruan gaur gauean", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
 {"utterance": "hitz egin gaur gaueko zeruaz", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
+{"utterance": "zer da eguzki eklipsea", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "zer da ilargi eklipsea", "lang": "eu-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
