@@ -51,3 +51,5 @@
 {"utterance": "qu'est-ce que je peux voir dans le ciel ce soir", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
 {"utterance": "qu'y a-t-il dans le ciel ce soir", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
 {"utterance": "parle-moi du ciel ce soir", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
+{"utterance": "qu'est-ce qu'une éclipse de soleil", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "qu'est-ce qu'une éclipse de lune", "lang": "fr-FR", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}

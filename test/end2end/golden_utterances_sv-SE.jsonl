@@ -51,3 +51,5 @@
 {"utterance": "vad kan jag se på himlen i kväll", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
 {"utterance": "vad finns på himlen i kväll", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
 {"utterance": "berätta om himlen i kväll", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
+{"utterance": "vad är en solförmörkelse", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "vad är en månförmörkelse", "lang": "sv-SE", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}

@@ -51,3 +51,5 @@
 {"utterance": "que podo ver no ceo esta noite", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
 {"utterance": "que hai no ceo esta noite", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
 {"utterance": "fálame do ceo desta noite", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "tonight.intent", "machine_generated": true}
+{"utterance": "que é unha eclipse de sol", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}
+{"utterance": "que é unha eclipse de lúa", "lang": "gl-ES", "skill_id": "ovos-skill-space-teacher.emkay-voice", "intent_label": "eclipse.intent", "machine_generated": true}

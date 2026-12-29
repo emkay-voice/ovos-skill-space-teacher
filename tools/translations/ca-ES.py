@@ -124,6 +124,7 @@ F = {
  "q_meteors.voc": ["estel fugaç", "estels fugaços", "pluja d'estels", "pluja de meteors", "meteors", "gemínides", "perseides",
                    "quadràntides", "lírides", "oriònides", "leònides", "úrsides"],
  "q_eclipse.voc": ["eclipsi", "eclipsis"],
+ "q_explain.voc": ["què és", "què passa", "per què", "com es produeix", "com passa", "explica", "explica'm"],
  "q_eclipse_sun.voc": ["eclipsi de sol", "eclipsi solar", "eclipsis de sol"],
  "q_eclipse_moon.voc": ["eclipsi de lluna", "eclipsi lunar", "lluna de sang", "eclipsis de lluna"],
  "day_today.voc": ["avui", "aquest vespre"],
@@ -144,7 +145,7 @@ F = {
  "meteors.intent": ["quan hi ha estels fugaços", "quan és la propera pluja d'estels", "hi ha estels fugaços aquesta nit",
                     "quan són les (gemínides|perseides|quadràntides|lírides|oriònides|leònides)"],
  "eclipse.intent": ["quan és el proper eclipsi", "quan és el proper eclipsi de sol", "quan és el proper eclipsi de lluna",
-                    "quan puc veure un eclipsi", "quan hi ha lluna de sang"],
+                    "quan puc veure un eclipsi", "quan hi ha lluna de sang", "què és un eclipsi de sol", "què és un eclipsi de lluna", "per què hi ha un eclipsi de sol", "com es produeix un eclipsi de lluna"],
 }
 
 

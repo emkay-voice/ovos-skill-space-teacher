@@ -123,6 +123,7 @@ F = {
  "q_meteors.voc": ["izar iheskorra", "izar iheskorrak", "meteoro zaparrada", "meteoroak", "geminidak", "perseidak",
                    "kuadrantidak", "liridak", "orionidak", "leonidak", "ursidak"],
  "q_eclipse.voc": ["eklipsea", "eklipseak"],
+ "q_explain.voc": ["zer da", "zer gertatzen da", "zergatik", "nola gertatzen da", "nola sortzen da", "azaldu"],
  "q_eclipse_sun.voc": ["eguzki eklipsea", "eguzki eklipseak"],
  "q_eclipse_moon.voc": ["ilargi eklipsea", "ilargi eklipseak", "odol ilargia"],
  "day_today.voc": ["gaur", "gaur arratsaldean"],
@@ -143,7 +144,7 @@ F = {
  "meteors.intent": ["noiz daude izar iheskorrak", "noiz da hurrengo meteoro zaparrada", "izar iheskorrak daude gaur gauean",
                     "noiz dira (geminidak|perseidak|kuadrantidak|liridak|orionidak|leonidak)"],
  "eclipse.intent": ["noiz da hurrengo eklipsea", "noiz da hurrengo eguzki eklipsea", "noiz da hurrengo ilargi eklipsea",
-                    "noiz ikus dezaket eklipse bat", "noiz da odol ilargia"],
+                    "noiz ikus dezaket eklipse bat", "noiz da odol ilargia", "zer da eguzki eklipsea", "zer da ilargi eklipsea", "zergatik gertatzen da eguzki eklipsea", "nola gertatzen da ilargi eklipsea"],
 }
 
 

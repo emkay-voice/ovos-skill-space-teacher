@@ -199,6 +199,8 @@ class SpaceTeacherSkill(TeacherSkill):
         if not kind:
             return None
         r = self._teacher().renderer
+        if kind.startswith("q_eclipse") and self._found(_norm(utterance), "q_explain", self.lang):
+            return self.eclipse_explained(kind, r)         # the same from everywhere: no place, no date
         place = self.sky_place()
         if place is None and kind == "q_sun_sign":
             # where the Sun stands among the stars is the same from everywhere on Earth
@@ -713,6 +715,19 @@ class SpaceTeacherSkill(TeacherSkill):
             return tempfile.gettempdir()
 
     # eclipses
+    def eclipse_explained(self, kind, r) -> Answer:
+        """"What is a solar eclipse?" – told in the lesson's own words and drawn while it is said."""
+        def drawn(scene):
+            return {"kind": "eclipse", "scene": scene}
+        bodies = {"q_eclipse_sun": ("sun",), "q_eclipse_moon": ("moon",)}.get(kind, ("sun", "moon"))
+        a = Answer(r.pair("title_eclipse")[1], drawing=drawn(f"line_{bodies[0]}"))
+        a.kind, a.conf = kind, CONF
+        a.add(r.pair("talk_eclipses_1"))
+        for body in bodies:
+            a.add(r.pair("talk_eclipses_3" if body == "sun" else "talk_eclipses_2"), drawn(f"seen_{body}"))
+        a.add(r.pair(f"eclipse_{bodies[0]}_safe"), drawn("glasses" if bodies[0] == "sun" else "seen_moon"))
+        return a
+
     def eclipse_answer(self, kind, place, now, r) -> Answer:
         a = Answer(r.pair("title_eclipse")[1], place.name)
         found = []
